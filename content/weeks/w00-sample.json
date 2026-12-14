@@ -1,0 +1,362 @@
+{
+ "week": 0,
+ "sample": true,
+ "title": "範例週：頁面骨架與連結",
+ "start": "2026-01-01",
+ "handout": "（範例，不是真的講義）",
+ "concepts": [
+  "HTML 文件骨架",
+  "a 標籤與 href",
+  "相對與絕對路徑",
+  "img 與 alt"
+ ],
+ "practice": {
+  "id": "wk00-practice",
+  "title": "範例週・平常練習",
+  "questions": [
+   {
+    "id": "wk00-p1",
+    "title": "連結要用哪個標籤？",
+    "type": "quiz",
+    "qtype": "definition",
+    "difficulty": 1,
+    "tags": [
+     "html",
+     "link"
+    ],
+    "prompt": "連結要用哪個標籤？",
+    "format": "choice",
+    "options": [
+     "<a href=…>",
+     "<link href=…>",
+     "<url src=…>",
+     "<go to=…>"
+    ],
+    "answer": 0,
+    "explain": "a 標籤搭配 href 屬性建立超連結；link 是放在 head 引入資源用的。",
+    "tests": [],
+    "source": "範例",
+    "origin": "week",
+    "review": "sample",
+    "hints": {
+     "H1": "先回想講義這一段的重點。",
+     "H2": "把選項裡明顯不合的先刪掉。",
+     "H3": "注意「它負責什麼」而不是「它長什麼樣」。",
+     "H4": "答案是第 1 個選項。",
+     "H5": "說明：a 標籤搭配 href 屬性建立超連結；link 是放在 head 引入資源用的。"
+    }
+   },
+   {
+    "id": "wk00-p2",
+    "title": "圖片的 alt 屬性是做什麼用的？",
+    "type": "quiz",
+    "qtype": "definition",
+    "difficulty": 1,
+    "tags": [
+     "html",
+     "img"
+    ],
+    "prompt": "圖片的 alt 屬性是做什麼用的？",
+    "format": "choice",
+    "options": [
+     "圖片載入失敗或使用螢幕閱讀器時的替代文字",
+     "設定圖片寬度",
+     "設定圖片邊框",
+     "設定圖片連結"
+    ],
+    "answer": 0,
+    "explain": "alt 是替代文字，對無障礙與圖片載入失敗都很重要。",
+    "tests": [],
+    "source": "範例",
+    "origin": "week",
+    "review": "sample",
+    "hints": {
+     "H1": "先回想講義這一段的重點。",
+     "H2": "把選項裡明顯不合的先刪掉。",
+     "H3": "注意「它負責什麼」而不是「它長什麼樣」。",
+     "H4": "答案是第 1 個選項。",
+     "H5": "說明：alt 是替代文字，對無障礙與圖片載入失敗都很重要。"
+    }
+   },
+   {
+    "id": "wk00-p3",
+    "title": "相對路徑",
+    "type": "quiz",
+    "qtype": "execution_tracing",
+    "difficulty": 2,
+    "tags": [
+     "html",
+     "path"
+    ],
+    "prompt": "網頁在 site/index.html，圖片在 site/img/cat.png。img 的 src 用相對路徑要怎麼寫？（不要加 ./）",
+    "format": "short",
+    "answer": "img/cat.png",
+    "verify": "manual",
+    "tests": [],
+    "explain": "同層資料夾 img 裡的檔案，直接寫 img/cat.png。",
+    "source": "範例",
+    "origin": "week",
+    "review": "sample",
+    "hints": {
+     "H1": "src 是從「這個網頁所在的資料夾」往下找。",
+     "H2": "圖片在 img 資料夾裡。",
+     "H3": "路徑用斜線分隔。",
+     "H4": "格式：資料夾/檔名",
+     "H5": "完整答案：img/cat.png"
+    }
+   },
+   {
+    "id": "wk00-p4",
+    "title": "寫出一個連結",
+    "type": "code",
+    "qtype": "coding_scratch",
+    "difficulty": 1,
+    "tags": [
+     "html",
+     "link"
+    ],
+    "prompt": "寫一個連結，文字是「首頁」，指向 index.html。",
+    "format": "code",
+    "lang": "html",
+    "starter": "",
+    "tests": [
+     {
+      "kind": "dom",
+      "selector": "a[href='index.html']",
+      "text": "首頁"
+     }
+    ],
+    "explain": "<a href=\"index.html\">首頁</a>",
+    "source": "範例",
+    "origin": "week",
+    "review": "sample",
+    "hints": {
+     "H1": "連結的標籤是 a。",
+     "H2": "目的地寫在 href 屬性。",
+     "H3": "文字放在開始與結束標籤中間。",
+     "H4": "<a href=\"…\">…</a>",
+     "H5": "完整答案：<a href=\"index.html\">首頁</a>"
+    }
+   }
+  ]
+ },
+ "quiz": {
+  "id": "wk00-quiz",
+  "title": "範例週・課堂小考",
+  "questions": [
+   {
+    "id": "wk00-q1",
+    "title": "href 後面的值代表什麼？",
+    "type": "quiz",
+    "qtype": "definition",
+    "difficulty": 1,
+    "tags": [
+     "html",
+     "link"
+    ],
+    "prompt": "href 後面的值代表什麼？",
+    "format": "choice",
+    "options": [
+     "連結要前往的位址",
+     "連結顯示的文字",
+     "連結的顏色",
+     "連結的標題"
+    ],
+    "answer": 0,
+    "explain": "href 是 hypertext reference，指向目的地。",
+    "tests": [],
+    "source": "範例",
+    "origin": "week",
+    "review": "sample",
+    "hints": {
+     "H1": "先回想講義這一段的重點。",
+     "H2": "把選項裡明顯不合的先刪掉。",
+     "H3": "注意「它負責什麼」而不是「它長什麼樣」。",
+     "H4": "答案是第 1 個選項。",
+     "H5": "說明：href 是 hypertext reference，指向目的地。"
+    }
+   },
+   {
+    "id": "wk00-q2",
+    "title": "head 和 body 的差別，哪個說法正確？",
+    "type": "quiz",
+    "qtype": "definition",
+    "difficulty": 1,
+    "tags": [
+     "html",
+     "structure"
+    ],
+    "prompt": "head 和 body 的差別，哪個說法正確？",
+    "format": "choice",
+    "options": [
+     "head 放網頁資訊，body 放使用者看得到的內容",
+     "head 放內容，body 放網頁資訊",
+     "兩者完全一樣",
+     "head 只能放圖片"
+    ],
+    "answer": 0,
+    "explain": "head 是中繼資訊（標題、字元集、樣式連結等），body 是畫面內容。",
+    "tests": [],
+    "source": "範例",
+    "origin": "week",
+    "review": "sample",
+    "hints": {
+     "H1": "先回想講義這一段的重點。",
+     "H2": "把選項裡明顯不合的先刪掉。",
+     "H3": "注意「它負責什麼」而不是「它長什麼樣」。",
+     "H4": "答案是第 1 個選項。",
+     "H5": "說明：head 是中繼資訊（標題、字元集、樣式連結等），body 是畫面內容。"
+    }
+   },
+   {
+    "id": "wk00-q3",
+    "title": "絕對路徑與相對路徑，哪一個比較容易在搬動整個網站資料夾後仍然有效？",
+    "type": "quiz",
+    "qtype": "definition",
+    "difficulty": 2,
+    "tags": [
+     "html",
+     "path"
+    ],
+    "prompt": "絕對路徑與相對路徑，哪一個比較容易在搬動整個網站資料夾後仍然有效？",
+    "format": "choice",
+    "options": [
+     "相對路徑",
+     "絕對路徑",
+     "兩者一樣",
+     "都不行"
+    ],
+    "answer": 0,
+    "explain": "相對路徑只依賴檔案之間的位置，整個資料夾搬走關係不變。",
+    "tests": [],
+    "source": "範例",
+    "origin": "week",
+    "review": "sample",
+    "hints": {
+     "H1": "先回想講義這一段的重點。",
+     "H2": "把選項裡明顯不合的先刪掉。",
+     "H3": "注意「它負責什麼」而不是「它長什麼樣」。",
+     "H4": "答案是第 1 個選項。",
+     "H5": "說明：相對路徑只依賴檔案之間的位置，整個資料夾搬走關係不變。"
+    }
+   },
+   {
+    "id": "wk00-q4",
+    "title": "沒有 alt 的圖片，主要問題是？",
+    "type": "quiz",
+    "qtype": "definition",
+    "difficulty": 1,
+    "tags": [
+     "html",
+     "img"
+    ],
+    "prompt": "沒有 alt 的圖片，主要問題是？",
+    "format": "choice",
+    "options": [
+     "螢幕閱讀器與載入失敗時沒有替代說明",
+     "圖片會變很小",
+     "圖片不能點",
+     "瀏覽器會報錯並停止"
+    ],
+    "answer": 0,
+    "explain": "alt 的作用是替代文字，缺少會影響無障礙。",
+    "tests": [],
+    "source": "範例",
+    "origin": "week",
+    "review": "sample",
+    "hints": {
+     "H1": "先回想講義這一段的重點。",
+     "H2": "把選項裡明顯不合的先刪掉。",
+     "H3": "注意「它負責什麼」而不是「它長什麼樣」。",
+     "H4": "答案是第 1 個選項。",
+     "H5": "說明：alt 的作用是替代文字，缺少會影響無障礙。"
+    }
+   }
+  ]
+ },
+ "homework": {
+  "id": "wk00-hw",
+  "title": "範例作業：做一頁自我介紹",
+  "deadline": "2026-01-08T23:59:00+08:00",
+  "note": "這是範例，用來示範步驟與檢查的樣子；真正的作業由你提供說明後再生成。",
+  "steps": [
+   {
+    "id": "s1",
+    "name": "Step 1：頁面骨架",
+    "goal": "貼上一個完整的 HTML 文件骨架，含標題 h1 與一段介紹 p。",
+    "tests": [
+     {
+      "kind": "source",
+      "contains": "<!DOCTYPE html>",
+      "ignoreCase": true
+     },
+     {
+      "kind": "dom",
+      "selector": "head > title"
+     },
+     {
+      "kind": "dom",
+      "selector": "body h1"
+     },
+     {
+      "kind": "dom",
+      "selector": "body p"
+     }
+    ],
+    "manual": [
+     "我有把 title 改成自己的名字"
+    ],
+    "hints": {
+     "H1": "先想：一個 HTML 檔最外面是什麼？",
+     "H2": "head 放 title，body 放 h1 與 p。",
+     "H3": "第一行要宣告文件類型。",
+     "H4": "<!DOCTYPE html><html><head><title>…</title></head><body><h1>…</h1><p>…</p></body></html>"
+    }
+   },
+   {
+    "id": "s2",
+    "name": "Step 2：清單與連結",
+    "goal": "在 Step 1 的頁面加上興趣清單（至少 2 項）和一個外部連結。",
+    "tests": [
+     {
+      "kind": "dom",
+      "selector": "ul li"
+     },
+     {
+      "kind": "dom",
+      "selector": "a[href]"
+     }
+    ],
+    "manual": [
+     "連結點得到我預期的頁面"
+    ],
+    "hints": {
+     "H1": "清單分有序與無序，興趣用哪種都可以。",
+     "H2": "每個項目要放在 li 裡，li 要在 ul 或 ol 裡。",
+     "H3": "連結需要 href。",
+     "H4": "<ul><li>…</li><li>…</li></ul>　<a href=\"https://…\">…</a>"
+    }
+   },
+   {
+    "id": "s3",
+    "name": "Step 3：圖片",
+    "goal": "加上一張圖片，並寫出有意義的 alt。",
+    "tests": [
+     {
+      "kind": "dom",
+      "selector": "img[alt]:not([alt=''])"
+     }
+    ],
+    "manual": [
+     "我確認過圖片路徑是對的（相對路徑）"
+    ],
+    "hints": {
+     "H1": "圖片標籤是 img，沒有結束標籤。",
+     "H2": "src 放路徑、alt 放說明文字。",
+     "H3": "alt 不要留空，描述圖片內容。",
+     "H4": "<img src=\"img/me.png\" alt=\"我在營地的照片\">"
+    }
+   }
+  ]
+ }
+}

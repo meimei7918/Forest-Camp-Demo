@@ -1,0 +1,16 @@
+{
+ "weeks": [
+  {
+   "week": 0,
+   "file": "w00-sample.json"
+  },
+  {
+   "week": 8,
+   "file": "w08.json"
+  },
+  {
+   "week": 9,
+   "file": "w09.json"
+  }
+ ]
+}

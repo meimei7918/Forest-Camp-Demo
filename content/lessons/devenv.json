@@ -1,0 +1,225 @@
+{
+ "id": "devenv",
+ "title": "開發環境",
+ "date": "2026-10-08",
+ "pdf": null,
+ "pages": 21,
+ "packs": [],
+ "cards": [
+  {
+   "page": 1,
+   "title": "Web Geographic Information Syste",
+   "points": [
+    "Development environment Dr. Chiao-Ling Kuo, Associate Professor",
+    "Dept. of Geography, National Taiwan University",
+    "Oct. 8, 2026"
+   ],
+   "qs": []
+  },
+  {
+   "page": 2,
+   "title": "Tools",
+   "points": [
+    "Visual Studio",
+    "Code",
+    "Git",
+    "VS code is a",
+    "code editor.",
+    "Git is a version"
+   ],
+   "qs": []
+  },
+  {
+   "page": 3,
+   "title": "Architecture of development environment",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 4,
+   "title": "Visual Studio Code",
+   "points": [
+    "1. Visit https://code.visualstudio.com/ to downland and install",
+    "VS code.",
+    "Downland for macOS",
+    "Download for Windows."
+   ],
+   "qs": []
+  },
+  {
+   "page": 6,
+   "title": "2a Install Git (macOS)",
+   "points": [
+    "Install brew",
+    "1. Visit https://brew.sh",
+    "and copy the first line into",
+    "the terminal.",
+    "2. Type in your password",
+    "on the terminal."
+   ],
+   "qs": []
+  },
+  {
+   "page": 7,
+   "title": "2a Install Git (macOS)",
+   "points": [
+    "Install Git",
+    "1. brew install git.",
+    "2. Check if the installation",
+    "is successful.",
+    "git --version"
+   ],
+   "qs": []
+  },
+  {
+   "page": 8,
+   "title": "2b Install Git (Windows)",
+   "points": [
+    "1. Visit git-scm.com to download Windows/x64 Setup",
+    "and install it."
+   ],
+   "qs": []
+  },
+  {
+   "page": 9,
+   "title": "Git setting (for macOS and Windows)",
+   "points": [
+    "1. Set the user name",
+    "2. Set the email",
+    "3. Check the information"
+   ],
+   "qs": []
+  },
+  {
+   "page": 10,
+   "title": "3a Install Docker (macOS)",
+   "points": [
+    "1. Visit docker.co",
+    "to get Docker *.dmg and install it.",
+    "Download for Mac – Apple Silicon",
+    "2. Open Docker.app and skip Sign in.",
+    "3. Check if the Docker is running."
+   ],
+   "qs": []
+  },
+  {
+   "page": 11,
+   "title": "3b Install Docker (Windows)",
+   "points": [
+    "1. Install wsl (wsl is a virtual platform, 虛擬平台)(this is necessary before",
+    "installing docker).",
+    "2. Restart your computer."
+   ],
+   "qs": []
+  },
+  {
+   "page": 12,
+   "title": "3b Install Docker (Windows)",
+   "points": [
+    "3. Visit docker.co",
+    "to get Docker *.exe and install it.",
+    "Download for Windows – AMD64",
+    "4. Check Use WSL2 (Use WSL 2 instead of Hyper-V) and restart your PC.",
+    "5. Open Docker Desktop",
+    "Settings → General, make WSL 2 based engine checked."
+   ],
+   "qs": []
+  },
+  {
+   "page": 13,
+   "title": "3b Install Docker (Windows)",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 14,
+   "title": "3b Install Docker (Windows)",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 15,
+   "title": "Your first project",
+   "points": [
+    "1. Get the demo project",
+    "2. Build the Docker image for the project (docker build)",
+    "3. Run the project in a Docker container (docker run)",
+    "4. Modify the project -> repeat Steps 2 and 3."
+   ],
+   "qs": []
+  },
+  {
+   "page": 16,
+   "title": "Your first project",
+   "points": [
+    "1. git clone"
+   ],
+   "qs": []
+  },
+  {
+   "page": 17,
+   "title": "Demo project- structure",
+   "points": [
+    "folder name/project name",
+    "image folder: include all codes",
+    "and Dockerfile",
+    "(environmental requirements)",
+    "src folder: code",
+    "src folder/css"
+   ],
+   "qs": []
+  },
+  {
+   "page": 18,
+   "title": "Build an image",
+   "points": [
+    "docker build -t example image/",
+    "indicate : --tag",
+    "example is a image name",
+    "image/ is the folder path",
+    "* An image can have many tags.",
+    "(More information about docker build:"
+   ],
+   "qs": []
+  },
+  {
+   "page": 19,
+   "title": "Dockerfile",
+   "points": [
+    "php:8.2-cli is a base image",
+    "/ indicates root",
+    "/app indicates app folder under",
+    "root",
+    "(container)",
+    "copy data from src/ to /app"
+   ],
+   "qs": []
+  },
+  {
+   "page": 20,
+   "title": "Run docker",
+   "points": [
+    "docker run -i --rm --name example -p 21822:80 example",
+    "create a container and run it",
+    "image name",
+    "interactive",
+    "Automatically removes the",
+    "containers when it stops"
+   ],
+   "qs": []
+  },
+  {
+   "page": 21,
+   "title": "Docker command",
+   "points": [
+    "Image",
+    "docker images",
+    "陳列目前有哪些映像檔",
+    "docker images",
+    "docker rmi",
+    "刪除指定的映像檔"
+   ],
+   "qs": []
+  }
+ ]
+}

@@ -1,0 +1,4456 @@
+{
+ "generated": "tools/qbank/classify_qbank.mjs",
+ "note": "DEMO 2026-12-14 question-bank audit. cat = one of the five target categories; how = default (by qtype) | manual (hand-reviewed override) | authored (new question, category set by its author).",
+ "categories": {
+  "flow": "程式執行流程與順序",
+  "arch": "前後端架構與系統設計",
+  "concept": "觀念理解與比較",
+  "debug": "程式閱讀與除錯",
+  "syntax": "語法與程式撰寫"
+ },
+ "target": {
+  "flow": 25,
+  "arch": 25,
+  "concept": 20,
+  "debug": 20,
+  "syntax": 10
+ },
+ "summary": {
+  "original": [
+   {
+    "key": "flow",
+    "name": "程式執行流程與順序",
+    "n": 25,
+    "pct": 4.6,
+    "target": 25
+   },
+   {
+    "key": "arch",
+    "name": "前後端架構與系統設計",
+    "n": 18,
+    "pct": 3.3,
+    "target": 25
+   },
+   {
+    "key": "concept",
+    "name": "觀念理解與比較",
+    "n": 136,
+    "pct": 24.8,
+    "target": 20
+   },
+   {
+    "key": "debug",
+    "name": "程式閱讀與除錯",
+    "n": 70,
+    "pct": 12.8,
+    "target": 20
+   },
+   {
+    "key": "syntax",
+    "name": "語法與程式撰寫",
+    "n": 300,
+    "pct": 54.6,
+    "target": 10
+   },
+   {
+    "key": "total",
+    "n": 549
+   }
+  ],
+  "added": [
+   {
+    "key": "flow",
+    "name": "程式執行流程與順序",
+    "n": 72,
+    "pct": 44.2,
+    "target": 25
+   },
+   {
+    "key": "arch",
+    "name": "前後端架構與系統設計",
+    "n": 70,
+    "pct": 42.9,
+    "target": 25
+   },
+   {
+    "key": "concept",
+    "name": "觀念理解與比較",
+    "n": 0,
+    "pct": 0,
+    "target": 20
+   },
+   {
+    "key": "debug",
+    "name": "程式閱讀與除錯",
+    "n": 21,
+    "pct": 12.9,
+    "target": 20
+   },
+   {
+    "key": "syntax",
+    "name": "語法與程式撰寫",
+    "n": 0,
+    "pct": 0,
+    "target": 10
+   },
+   {
+    "key": "total",
+    "n": 163
+   }
+  ],
+  "whole": [
+   {
+    "key": "flow",
+    "name": "程式執行流程與順序",
+    "n": 97,
+    "pct": 13.6,
+    "target": 25
+   },
+   {
+    "key": "arch",
+    "name": "前後端架構與系統設計",
+    "n": 88,
+    "pct": 12.4,
+    "target": 25
+   },
+   {
+    "key": "concept",
+    "name": "觀念理解與比較",
+    "n": 136,
+    "pct": 19.1,
+    "target": 20
+   },
+   {
+    "key": "debug",
+    "name": "程式閱讀與除錯",
+    "n": 91,
+    "pct": 12.8,
+    "target": 20
+   },
+   {
+    "key": "syntax",
+    "name": "語法與程式撰寫",
+    "n": 300,
+    "pct": 42.1,
+    "target": 10
+   },
+   {
+    "key": "total",
+    "n": 712
+   }
+  ]
+ },
+ "items": {
+  "html-01": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-02": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-03": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-04": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-05": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-06": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-07": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-08": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-09": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-10": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-11": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-12": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-13": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-14": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1",
+   "why": "讀兩段標記，說出畫面 → 程式閱讀"
+  },
+  "html-15": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-16": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1",
+   "why": "讀 <ol type start> 推出顯示 → 程式閱讀"
+  },
+  "html-17": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-18": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-19": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-20": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-21": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-22": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-23": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-24": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-25": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "html-26": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H001": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1",
+   "why": "HTML 的角色 vs 後端；屬於前端技術分工的觀念，未涉及前後端互動 → 觀念"
+  },
+  "bk-H002": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H003": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H004": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H005": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H006": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H007": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H008": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H009": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H010": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H011": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H012": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H013": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H014": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H015": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H016": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H017": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H018": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H019": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H020": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H021": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H022": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H023": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H024": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H025": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H026": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H027": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H028": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H029": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H030": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H031": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H032": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H033": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H034": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H035": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H036": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H037": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H038": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H039": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H040": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H041": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H042": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "bk-H043": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "html-css-1"
+  },
+  "css-01": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-02": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-03": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-04": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-05": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-06": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-07": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-08": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-09": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-10": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1",
+   "why": "寫出 cascade 的最終顏色（code 格式但本質是讀規則）→ 程式閱讀"
+  },
+  "css-11": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-12": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-13": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-14": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-15": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1",
+   "why": "讀兩條規則推出最終顏色 → 程式閱讀"
+  },
+  "css-16": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-17": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-18": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-19": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-20": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-21": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-22": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-23": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-24": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-25": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "css-26": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1",
+   "why": "margin 簡寫的意思 → 語法"
+  },
+  "bk-C001": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1",
+   "why": "CSS 的角色；觀念（同 bk-H001）"
+  },
+  "bk-C002": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C003": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C004": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C005": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C006": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C007": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C008": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C009": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C010": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C011": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C012": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C013": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C014": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C015": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C016": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1",
+   "why": "a#btn1 vs a #btn1：選擇器寫法差一個空白 → 語法"
+  },
+  "bk-C017": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C018": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C019": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C020": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C021": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C022": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C023": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C024": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C025": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C026": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C027": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C028": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C029": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C030": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C031": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C032": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C033": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C034": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C035": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C036": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C037": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C038": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C039": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C040": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C041": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C042": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1",
+   "why": "DevTools 用來檢查/調整 CSS → 除錯工具"
+  },
+  "bk-C043": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C044": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C045": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C046": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C047": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C048": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C049": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C050": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "bk-C051": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "css-1"
+  },
+  "js-01": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-02": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-03": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-04": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-05": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-06": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-07": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-08": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-09": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-10": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-11": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-12": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-13": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-14": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-15": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-16": {
+   "cat": "flow",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-17": {
+   "cat": "flow",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-18": {
+   "cat": "flow",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-19": {
+   "cat": "flow",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-20": {
+   "cat": "flow",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-21": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-22": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-23": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-24": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-25": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-26": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-27": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-28": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-29": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-30": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-31": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-32": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-33": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-34": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-35": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-36": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "js-37": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "修改迴圈條件後追蹤結果 → 流程"
+  },
+  "js-38": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J001": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "JS 在網頁的角色；觀念"
+  },
+  "bk-J002": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J003": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J004": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J005": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J006": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J007": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J008": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J009": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J010": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J011": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J012": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J013": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J014": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J015": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "const 不能重新賦值：宣告語意 → 觀念（邊界：語法）"
+  },
+  "bk-J016": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J017": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "重複 let 會錯：語言規則 → 語法（邊界：觀念）"
+  },
+  "bk-J018": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J019": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J020": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J021": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J022": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J023": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J024": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J025": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J026": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J027": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J028": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J029": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J030": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J031": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J032": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "讀一個條件式的意思 → 程式閱讀"
+  },
+  "bk-J033": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J034": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J035": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J036": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J037": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J038": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J039": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J040": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J041": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "預測 [1,12,2].sort() 的結果（字串排序陷阱）→ 程式閱讀"
+  },
+  "bk-J042": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J043": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J044": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J045": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J046": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J047": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J048": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "讀一個條件式的意思 → 程式閱讀"
+  },
+  "bk-J049": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J050": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J051": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J052": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "for 三段的名稱：語法（雖然題目問「依序」）"
+  },
+  "bk-J053": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J054": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J055": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J056": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J057": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J058": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J059": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J060": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J061": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J062": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J063": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J064": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1",
+   "why": "add(2,3) 呼叫與回傳：最小的函式呼叫追蹤 → 流程（邊界：語法）"
+  },
+  "bk-J065": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J066": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J067": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J068": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J069": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J070": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J071": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J072": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J073": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J074": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J075": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J076": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J077": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J078": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J079": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J080": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J081": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J082": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J083": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J084": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J085": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J086": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J087": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J088": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "bk-J089": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "javascript-1"
+  },
+  "jq-01": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-02": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-03": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-04": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-05": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-06": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-07": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-08": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-09": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-10": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-11": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1",
+   "why": "為什麼要等 ready：執行時機 → 流程"
+  },
+  "jq-12": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-13": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1",
+   "why": "讀 fixture 推出 .text() 結果 → 程式閱讀"
+  },
+  "jq-14": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-15": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-16": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-17": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-18": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-19": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-20": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-21": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-22": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-23": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "jq-24": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q001": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q002": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1",
+   "why": "先載入 jQuery 才能用 $()：腳本載入順序 → 流程（邊界：也可算語法）"
+  },
+  "bk-Q003": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1",
+   "why": "CDN → 架構"
+  },
+  "bk-Q004": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q005": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q006": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q007": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q008": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q009": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q010": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q011": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q012": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q013": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q014": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q015": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q016": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q017": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q018": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q019": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q020": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q021": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q022": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q023": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q024": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q025": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q026": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q027": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q028": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q029": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q030": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q031": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q032": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q033": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q034": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q035": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q036": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q037": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q038": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q039": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q040": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q041": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q042": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q043": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q044": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q045": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q046": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q047": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q048": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q049": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q050": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q051": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q052": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q053": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q054": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q055": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q056": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q057": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q058": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q059": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q060": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q061": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q062": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q063": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q064": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q065": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q066": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q067": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q068": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q069": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q070": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q071": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q072": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q073": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q074": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q075": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q076": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q077": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q078": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1",
+   "why": "AJAX：不重載整頁與伺服器交換資料 → 架構"
+  },
+  "bk-Q079": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q080": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q081": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q082": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q083": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q084": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q085": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q086": {
+   "cat": "debug",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q087": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1",
+   "why": "動態元素要用事件委派：理解「綁定當下元素不存在」→ 觀念（邊界：流程）"
+  },
+  "bk-Q088": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q089": {
+   "cat": "concept",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q090": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "bundle.json",
+   "pack": "jquery-1",
+   "why": "先載入 jQuery 再載入 jQuery UI：載入順序 → 流程（邊界）"
+  },
+  "bk-Q091": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "bk-Q092": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "bundle.json",
+   "pack": "jquery-1"
+  },
+  "flow-js-01": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-02": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-03": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-04": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-05": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-06": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-07": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-08": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-09": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-10": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-11": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-12": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-13": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-14": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-15": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-16": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-17": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-01": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-02": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-03": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-04": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-05": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-06": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-07": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-08": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-09": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-10": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-11": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-12": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-13": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-14": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-15": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-16": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-17": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-18": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-19": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-20": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-21": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-01": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-02": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-03": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-04": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-05": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-06": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-07": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-08": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-09": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-10": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-ol-01": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-ol-02": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-ol-03": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-php-01": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-php-02": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-php-03": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-php-04": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-php-05": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-sql-01": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-sql-02": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-sql-03": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-req-01": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-req-02": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-18": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-19": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-20": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-21": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-js-22": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-22": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-async-23": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-php-06": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-11": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-dom-12": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "flow-ol-04": {
+   "cat": "flow",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-js-01": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-js-02": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-js-03": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-js-04": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-js-05": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-js-06": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-ol-01": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-ol-02": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-ol-03": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-ol-04": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-ol-05": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-ajax-01": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-ajax-02": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-php-01": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-php-02": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-php-03": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-sql-01": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-sql-02": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-sql-03": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-js-07": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "dbg-geo-01": {
+   "cat": "debug",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "flow-1"
+  },
+  "arch-cs-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-02": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-03": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-04": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-05": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-06": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-07": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-08": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-09": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-10": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-02": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-03": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-04": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-05": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-06": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-07": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-08": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-09": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-10": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-11": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-12": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-http-13": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cors-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cors-02": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cors-03": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cors-04": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cors-05": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-02": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-03": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-04": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-05": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-06": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-07": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-08": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-09": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-10": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-11": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-12": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-13": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-14": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-02": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-03": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-04": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-05": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-06": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-07": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-08": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-09": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-10": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-11": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-12": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-13": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-14": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cache-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-sec-03": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-sec-04": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-15": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-16": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-17": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-ol-18": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-15": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-16": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-db-17": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-deploy-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-err-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-cs-11": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "arch-geo-01": {
+   "cat": "arch",
+   "how": "authored",
+   "file": "bundle.json",
+   "pack": "arch-1"
+  },
+  "gis-coord-01": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-coord-02": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-coord-03": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-coord-04": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-coord-05": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-coord-06": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-coord-07": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-coord-08": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-read-01": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1",
+   "why": "讀 GeoJSON 座標取值 → 程式閱讀（gis-read-* 同）"
+  },
+  "gis-read-02": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-read-03": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-read-04": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-read-05": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-read-06": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-geom-01": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-geom-02": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-geom-03": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-geom-04": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-geom-05": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-geom-06": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-geom-07": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-geom-08": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-ring-01": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1",
+   "why": "Polygon 外環須閉合的規則 → 觀念（gis-ring-* 同）"
+  },
+  "gis-ring-02": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-ring-03": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-ring-04": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-ring-05": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-ring-06": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-prop-01": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1",
+   "why": "讀 Feature 物件取屬性 → 程式閱讀（gis-prop-* 同）"
+  },
+  "gis-prop-02": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-prop-03": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-prop-04": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-prop-05": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-prop-06": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-fc-01": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1",
+   "why": "filter 逐筆走訪後計數 → 流程（gis-fc-02～06 同）"
+  },
+  "gis-fc-02": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-fc-03": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-fc-04": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-fc-05": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-fc-06": {
+   "cat": "flow",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-bbox-01": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1",
+   "why": "讀座標陣列找最小值 → 程式閱讀（gis-bbox-* 同）"
+  },
+  "gis-bbox-02": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-bbox-03": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-bbox-04": {
+   "cat": "debug",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-nest-01": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-nest-02": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-nest-03": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-nest-04": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-leaf-01": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1",
+   "why": "Leaflet L.marker 的 [lat,lng] 寫法 → 語法（邊界：觀念）"
+  },
+  "gis-leaf-02": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-leaf-03": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-leaf-04": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-pick-01": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-pick-02": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-pick-03": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-count-01": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-count-02": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-count-03": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-make-01": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "gis-make-02": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis.json",
+   "pack": "gis-1"
+  },
+  "g4-G001": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G002": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4",
+   "why": "GIS 系統設計流程 → 系統設計"
+  },
+  "g4-G003": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4",
+   "why": "WebGIS 三層次 → 系統架構（G004、G005 同）"
+  },
+  "g4-G004": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G005": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G006": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G007": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G008": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G009": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G010": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G011": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G012": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G013": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G014": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G015": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G016": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G017": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G018": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G019": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G020": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G021": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G022": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G023": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G024": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G025": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G026": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G027": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G028": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G029": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G030": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G031": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G032": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G033": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G034": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G035": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G036": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G037": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G038": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G039": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G040": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G041": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G042": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G043": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G044": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G045": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G046": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4",
+   "why": "QGIS 操作步驟（非程式）→ 觀念（G047、G048、G098 同）"
+  },
+  "g4-G047": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G048": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G049": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G050": {
+   "cat": "debug",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G051": {
+   "cat": "debug",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G052": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G053": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G054": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G055": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G056": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G057": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G058": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G059": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G060": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G061": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G062": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G063": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G064": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G065": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4",
+   "why": "標準服務介面讓異質系統互通 → 架構"
+  },
+  "g4-G066": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G067": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G068": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G069": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G070": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G071": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G072": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G073": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4",
+   "why": "比較 WMS/WFS/WMTS 的用途 → 架構"
+  },
+  "g4-G074": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4",
+   "why": "XYZ z/x/y 的意義 → 觀念（圖磚金字塔 G074–G083 皆歸觀念，非伺服器架構）"
+  },
+  "g4-G075": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G076": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G077": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G078": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G079": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G080": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G081": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G082": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G083": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G084": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G085": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G086": {
+   "cat": "syntax",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G087": {
+   "cat": "debug",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G088": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4",
+   "why": "格式是除錯題，但內容是 TMS/XYZ y 軸觀念 → 觀念"
+  },
+  "g4-G089": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G090": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G091": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G092": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G093": {
+   "cat": "syntax",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G094": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G095": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G096": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G097": {
+   "cat": "concept",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G098": {
+   "cat": "concept",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G099": {
+   "cat": "debug",
+   "how": "default",
+   "file": "gis_w4.json",
+   "pack": "gis-w4"
+  },
+  "g4-G100": {
+   "cat": "arch",
+   "how": "manual",
+   "file": "gis_w4.json",
+   "pack": "gis-w4",
+   "why": "WMTS 要用 WMS/WMTS 連線，不是 Vector Layer：服務型態 → 架構（邊界：除錯）"
+  }
+ }
+}

@@ -1,0 +1,233 @@
+{
+  "week": 8,
+  "label": "本週：A2 與 JS／jQuery 小考",
+  "sample": false,
+  "title": "Assignment 2 十題問答遊戲，加上 JavaScript 與 jQuery 小考",
+  "start": "2026-10-22",
+  "handout": "（目標由你指定；內容取自現有題庫，不是老師原題）",
+  "concepts": [
+    "陣列與物件",
+    "函式",
+    "條件判斷與計分",
+    "DOM 與事件",
+    "jQuery 選擇器與事件",
+    "jQuery DOM 操作與動畫"
+  ],
+  "practiceIds": [
+    "bk-J042",
+    "bk-J062",
+    "js-15",
+    "bk-J050",
+    "bk-J006",
+    "bk-J071",
+    "bk-J021",
+    "bk-J074",
+    "bk-Q013",
+    "bk-Q023",
+    "bk-Q040",
+    "bk-Q045",
+    "bk-Q027",
+    "bk-Q053",
+    "bk-Q008",
+    "bk-Q004"
+  ],
+  "quizIds": [
+    "bk-J037",
+    "bk-J064",
+    "js-15",
+    "bk-J047",
+    "bk-Q011",
+    "bk-Q024",
+    "bk-Q036",
+    "bk-Q042"
+  ],
+  "homework": {
+    "id": "wk08-hw",
+    "title": "Assignment 2：十題問答遊戲",
+    "deadline": "2026-10-28T23:59:00+08:00",
+    "note": "題目與驗收條件取自你給的作業說明（十題問答遊戲、計分系統、陣列、函式、獨立 js 檔、CSS、RWD）；實際作業請自己完成，並上傳 zip 加 PDF 報告。",
+    "steps": [
+      {
+        "id": "s1",
+        "name": "Step 1：題庫資料",
+        "goal": "把題庫資料寫成陣列：至少 10 題，每題有題目、選項和答案。貼上你的 JS 資料部分。",
+        "tests": [
+          {
+            "kind": "regex",
+            "pattern": "\\[",
+            "min": 1,
+            "flags": "i",
+            "label": "有一個陣列"
+          },
+          {
+            "kind": "regex",
+            "pattern": "\\{",
+            "min": 10,
+            "flags": "i",
+            "label": "至少 10 個物件（10 題）"
+          },
+          {
+            "kind": "regex",
+            "pattern": "answer|ans\\b|correct|正確|答案",
+            "min": 1,
+            "flags": "i",
+            "label": "每題有記錄答案的欄位"
+          }
+        ],
+        "manual": [
+          "10 題的題目、選項、答案我都自己出（主題不限）"
+        ],
+        "hints": {
+          "H1": "一題需要哪些欄位？題目、選項、答案。",
+          "H2": "用一個陣列裝十個物件。",
+          "H3": "每個物件的欄位名稱整份程式要一致。",
+          "H4": "示意：const quiz = [ { q: \"…\", options: [\"…\",\"…\"], answer: 0 }, … ]; 其餘題目自己出。"
+        }
+      },
+      {
+        "id": "s2",
+        "name": "Step 2：判分與計分函式",
+        "goal": "寫出判斷作答的函式，答對時分數增加，並接上按鈕事件。",
+        "tests": [
+          {
+            "kind": "regex",
+            "pattern": "function\\s+\\w+|=>",
+            "min": 1,
+            "flags": "i",
+            "label": "至少一個函式"
+          },
+          {
+            "kind": "regex",
+            "pattern": "if\\s*\\(",
+            "min": 1,
+            "flags": "i",
+            "label": "用 if 判斷答對或答錯"
+          },
+          {
+            "kind": "regex",
+            "pattern": "(?:score|分數)\\w*\\s*(?:\\+\\+|\\+=|=\\s*\\w*\\s*\\+)",
+            "min": 1,
+            "flags": "i",
+            "label": "答對時分數增加"
+          },
+          {
+            "kind": "regex",
+            "pattern": "addEventListener|onclick|\\.on\\(|\\.click\\(",
+            "min": 1,
+            "flags": "i",
+            "label": "有按鈕的點擊事件"
+          }
+        ],
+        "manual": [
+          "我在瀏覽器試過：答對分數增加，答錯不加"
+        ],
+        "hints": {
+          "H1": "把「這題答對了嗎」寫成一個函式。",
+          "H2": "函式吃使用者選的選項，回傳 true 或 false。",
+          "H3": "分數用一個變數；答對才加，且只在一個地方加。",
+          "H4": "示意：function check(i){ if (i === quiz[cur].answer) score++; }"
+        }
+      },
+      {
+        "id": "s3",
+        "name": "Step 3：拆出 js 檔",
+        "goal": "把程式拆到獨立的 .js 檔，並在 HTML 用 script 的 src 接上。貼上你的 HTML。",
+        "tests": [
+          {
+            "kind": "dom",
+            "selector": "script[src]"
+          },
+          {
+            "kind": "regex",
+            "pattern": "<script[^>]+src=[\"\\'][^\"\\']+\\.js",
+            "min": 1,
+            "flags": "i",
+            "label": "src 指向 .js 檔"
+          }
+        ],
+        "manual": [
+          "開發者工具的 Console 和 Network 沒有 404",
+          "檔名大小寫與路徑完全一致"
+        ],
+        "hints": {
+          "H1": "script 標籤用 src 指向 .js 檔。",
+          "H2": "檔名與路徑大小寫要完全一致。",
+          "H3": "開發者工具的 Console／Network 看有沒有 404。",
+          "H4": "示意：<script src=\"quiz.js\"></script> 放在 body 底部。"
+        }
+      },
+      {
+        "id": "s4",
+        "name": "Step 4：CSS 與 RWD",
+        "goal": "用外部 CSS 美化，並做響應式設計。貼上你的 HTML（和 CSS）。",
+        "tests": [
+          {
+            "kind": "dom",
+            "selector": "link[rel~=stylesheet]"
+          },
+          {
+            "kind": "dom",
+            "selector": "meta[name=viewport]"
+          },
+          {
+            "kind": "regex",
+            "pattern": "@media",
+            "min": 1,
+            "flags": "i",
+            "label": "有 @media 規則"
+          }
+        ],
+        "manual": [
+          "375、768、1200 寬各看過，沒有橫向捲動"
+        ],
+        "hints": {
+          "H1": "外部 CSS 檔先把版面做好。",
+          "H2": "viewport meta 與 @media 一起用。",
+          "H3": "用 375、768、1200 寬各看一次，確認沒有橫向捲動。",
+          "H4": "示意：.card{ max-width:100%; } @media (max-width:600px){ … }"
+        }
+      },
+      {
+        "id": "s5",
+        "name": "Step 5：報告",
+        "goal": "報告和上傳是你自己的事，遊戲只提供檢查清單，不代寫。",
+        "tests": [],
+        "manual": [
+          "zip 裡有 HTML、獨立 .js 檔和 .css 檔，解壓縮後自己打開確認能玩",
+          "PDF 報告：每張螢幕截圖都看得到網址（URL）",
+          "逐段說明各個 script：資料（陣列）、函式、事件、畫面與 RWD",
+          "AI 使用有具體揭露並引用：用在哪一段、怎麼改、怎麼驗證",
+          "在期限前（10/28 23:59）上傳 zip 和 PDF"
+        ],
+        "hints": {
+          "H1": "截圖要看得到網址：用瀏覽器開啟你的頁面，網址列要一起截進去。",
+          "H2": "說明 scripts 的順序：資料（陣列）→ 函式 → 事件 → 畫面（CSS／RWD）。",
+          "H3": "AI 使用要具體揭露並引用：用在哪一段、你怎麼改、怎麼驗證。",
+          "H4": "揭露示意：「AI 協助我理解 forEach；我自己改寫了第 12–20 行並用 3 組輸入測試。」"
+        }
+      }
+    ]
+  },
+  "board": {
+    "headline": "本週重點：Assignment 2（十題問答遊戲）＋ JavaScript／jQuery 課堂練習",
+    "needs": [
+      "十道題目，加上計分系統（主題不限，例如地點資訊、人物傳記）",
+      "用陣列存題庫",
+      "至少一個函式",
+      "至少一個獨立的 .js 檔",
+      "用 CSS 美化",
+      "響應式設計（手機到電腦都能看）"
+    ],
+    "deliver": [
+      "上傳一個 zip（HTML、.js、.css）",
+      "另外一份 PDF 報告：附螢幕截圖，截圖要看得到網址（URL）",
+      "報告要逐段說明各個 script（資料、函式、事件、畫面）",
+      "揭露並引用 AI 的使用"
+    ],
+    "order": [
+      "先把本週 JS／jQuery 練習做完（暖身，而且和 A2 用到的語法一樣）",
+      "再照 Step 1→4 做作業，每步貼上來檢查結構",
+      "Step 5 當檢查清單用，報告自己寫"
+    ]
+  }
+}

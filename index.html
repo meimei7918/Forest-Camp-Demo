@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<!-- FC-V0-C-SEC-003 (SEC-08): Content Security Policy. Defense in depth only; the DOM escaping fixes are the real fix.
+     FC-V0-C-SEC-004 P2-W1: script-src no longer has 'unsafe-inline' / 'unsafe-eval' (learner code does not run on this
+     origin any more). style-src keeps 'unsafe-inline' (inline styles are still used). The JavaScript runner (another
+     site, src/learn/sandbox-config.js) is allowed by exactly three URLs: frame-src its broker page; connect-src the broker
+     page and the worker script (the HEAD header pre-check). No other remote origin, no wildcard.
+     Keep in sync with deploy/nginx.conf (which also sends frame-ancestors, not allowed in a meta tag). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: http://localhost:8124/broker.html http://localhost:8124/worker.js; worker-src 'self' blob:; frame-src 'self' blob: http://localhost:8124/broker.html; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>森林營地</title>
+<style>
+  html,body{margin:0;height:100%;background:#171c18;color:#e4e8dc;font-family:system-ui,"Noto Sans TC",sans-serif}
+  #game{width:100%;height:100%}
+  .panel{background:#000b;border:1px solid #ffffff22;border-radius:8px}
+  #hud{z-index:5;position:fixed;left:12px;bottom:12px;max-width:min(520px,90vw);padding:8px 12px;border-radius:6px;background:#000a;font-size:14px;line-height:1.5;pointer-events:none}
+  #hud[hidden]{display:none}
+  #weekBtn{z-index:5;position:fixed;left:132px;top:12px;padding:6px 12px;font:inherit;font-size:13px;color:inherit;cursor:pointer}
+  .modal .card.cal{max-height:92vh;overflow-y:auto}.modal .cgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:8px 0}.modal .cd{background:#243024;border-radius:6px;padding:4px;min-height:44px;font-size:12px;line-height:1.3}.modal .cd.now{outline:2px solid #9fd9a6}.modal .cd b{display:block;font-weight:600}.modal .cd span{display:block;font-size:11px}
+  .modal .card.ach{max-height:92vh;overflow-y:auto}
+  .modal .card.wk{max-height:92vh;overflow-y:auto;-webkit-overflow-scrolling:touch}.modal .wk textarea.code{width:100%;box-sizing:border-box;font:13px/1.45 ui-monospace,Menlo,monospace;background:#121712;color:inherit;border:1px solid #ffffff2a;border-radius:6px;padding:8px}.modal .wk textarea.note{width:100%;box-sizing:border-box;background:#121712;color:inherit;border:1px solid #ffffff2a;border-radius:6px;padding:6px}.modal .wk label{display:block;margin:6px 0;font-size:13px}.modal .wk .hint.used{background:#4a6a4c}.modal .wk .hrow{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:8px 0}.modal .wk input.tm,.modal .wk input.ans{font:inherit;color:inherit;background:#121712;border:1px solid #ffffff2a;border-radius:6px;padding:2px 4px}.modal .wk li.ok{color:#9fd9a6}.modal .wk li.warn{color:#f2d98a}.modal .wk .ok{color:#9fd9a6}.modal .wk ul.qs{list-style:none;padding:0;display:grid;gap:6px}
+  #bagBtn{z-index:5;position:fixed;left:12px;top:12px;padding:6px 12px;font:inherit;font-size:13px;color:inherit;cursor:pointer}
+  #qsetBtn{z-index:5;position:fixed;left:262px;top:12px;padding:6px 12px;font:inherit;font-size:13px;color:inherit;cursor:pointer}
+  body.touch #qsetBtn{display:none}
+  #studyBtn{z-index:5;position:fixed;left:372px;top:12px;padding:6px 12px;font:inherit;font-size:13px;color:inherit;cursor:pointer}
+  body.touch #studyBtn{top:8px;left:auto;right:12px;top:auto;bottom:230px}
+  .modal ol.ord{list-style:decimal;padding-left:22px}.modal ol.ord li.rec{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:4px 8px}.modal ol.ord li.rec>div:last-child{display:flex;gap:4px;flex:none}.modal .ans label.chip{display:block;margin:2px 0}.modal .hintbox p{margin:4px 0;color:#bfe3f5}.modal table.cmp{border-collapse:collapse;width:100%}.modal .dfix.on{outline:2px solid #ffd24a}.modal .dfixes{flex-wrap:wrap;gap:4px}.modal table.cmp td,.modal table.cmp th{border-top:1px solid #3a4a3a;padding:3px 6px;vertical-align:top}
+  #bagBtn[hidden],#tools[hidden],#bag[hidden],#minimap[hidden],.modal[hidden],#pano[hidden]{display:none}
+  .ico{display:inline-block;vertical-align:middle;background-image:url(assets/art/ui/items.png);image-rendering:pixelated;flex:none}
+  #quest{z-index:5;position:fixed;left:12px;top:52px;width:min(250px,44vw);padding:8px 12px;font-size:13px;line-height:1.45;display:grid;gap:2px;cursor:pointer;background:#000a;border:1px solid #ffffff22;border-radius:8px}
+  #quest small{opacity:.65;font-size:11px;letter-spacing:.08em}#quest b{color:#f2d98a;font-weight:600}#quest span{opacity:.8;font-size:12px}#quest .side{margin-top:3px;padding-top:4px;border-top:1px solid #ffffff22;color:#bfe3f5;opacity:.95}
+  #questBtn{display:none}
+  #region{z-index:6;position:fixed;left:50%;top:70px;transform:translate(-50%,-6px);padding:6px 20px;font-size:18px;letter-spacing:.2em;background:#000a;border-radius:6px;opacity:0;transition:opacity .5s,transform .5s;pointer-events:none}
+  #region.show{opacity:1;transform:translate(-50%,0)}
+  #where{padding:3px 10px;font-size:12px;opacity:.85}
+  #unstick{z-index:8;position:fixed;left:50%;bottom:90px;transform:translateX(-50%);width:200px;padding:6px 10px;text-align:center;font-size:12px}
+  #unstick[hidden]{display:none}#unstick div{height:6px;background:#ffffff22;border-radius:3px;overflow:hidden;margin-top:4px}#unstick i{display:block;height:100%;width:0;background:#9fd9a6}
+  .modal .card{max-height:92vh;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+  .codegrid{display:grid;grid-template-columns:1fr;gap:8px}.codegrid .preview{width:100%;height:200px;background:#fff;border:0;border-radius:8px}@media(min-width:820px){.codegrid{grid-template-columns:1fr 1fr}.codegrid .preview{height:100%;min-height:220px}}
+  .modal pre.code{background:#121712;border:1px solid #ffffff2a;border-radius:6px;padding:8px;font:13px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;overflow-x:auto}
+  #qarrow[hidden]{display:none}
+  #qarrow{position:fixed;z-index:30;transform:translate(-50%,-50%);pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:2px}#qarrow i{font-style:normal;font-size:26px;color:#ffd24a;text-shadow:0 0 4px #000,0 0 2px #000;animation:qb 1s ease-in-out infinite}#qarrow b{font:600 11px sans-serif;color:#fff;background:#000a;padding:2px 6px;border-radius:8px;white-space:nowrap}@keyframes qb{50%{transform:translateY(-4px)}}
+  .card.bagcard{width:min(640px,94vw)}
+  .bagtop{display:flex;justify-content:space-between;align-items:center}.bagtop h2{margin:0}.money{display:flex;gap:16px;font-size:15px}.money span{display:flex;align-items:center;gap:4px}
+  .bagbody{display:grid;grid-template-columns:1fr 200px;gap:14px;margin:8px 0}@media(max-width:560px){.bagbody{grid-template-columns:1fr}}
+  .bagbody h3,.modal h3{margin:8px 0 4px;font-size:13px;opacity:.75;font-weight:500}
+  .slots{display:flex;flex-wrap:wrap;gap:6px}.slot{position:relative;width:48px;height:48px;padding:0!important;display:grid!important;place-items:center;border-radius:8px!important}
+  .slot b{position:absolute;right:3px;bottom:1px;font-size:11px;text-shadow:0 0 3px #000,0 0 3px #000}.slot.on{background:#4a6a4c!important;border-color:#ffffff88!important}
+  .bagright{background:#243024;border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.55;min-height:140px}.bagright h3{font-size:15px;opacity:1;margin:4px 0}.bagright p{margin:4px 0}.big{text-align:center}
+  .steps{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:4px;font-size:14px}.steps li.ok{opacity:.55}.steps li.now{color:#f2d98a}.steps small{opacity:.8}
+  .req{list-style:none;margin:6px 0 10px;padding:0;display:grid;gap:4px}.req li.ok{color:#9fd9a6}.req li.no{color:#f0b0a0}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:600px){.cols{grid-template-columns:1fr}}
+  .bar{width:90px;height:8px;background:#ffffff22;border-radius:4px;overflow:hidden;flex:none}.bar i{display:block;height:100%;background:#7fb37f}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.warn{color:#f2d98a}.modal .rec a{color:#9fd9a6}.modal details{margin:8px 0;font-size:13px}.modal textarea.note{font:14px/1.5 system-ui,sans-serif}
+  .modal select{font:inherit;color:inherit;background:#121712;border:1px solid #ffffff2a;border-radius:6px;padding:6px}.modal label.chip input{margin-right:4px}.modal li.man{color:#f2d98a}
+  #corner{position:fixed;right:12px;top:12px;display:grid;gap:6px;justify-items:end;z-index:5}
+  #clock,#lvl{padding:3px 10px;font-size:13px}#lvl{display:flex;gap:8px;align-items:center}#lvl .bar{width:54px}
+  #tint{position:fixed;inset:0;pointer-events:none;mix-blend-mode:multiply;background:#fff;z-index:1;transition:background .6s}
+  #tools{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:6px;padding:6px;z-index:5}
+  #tools button{font:inherit;font-size:13px;color:inherit;background:#2c382c;border:1px solid #ffffff22;border-radius:6px;padding:4px 10px;cursor:pointer}
+  #tools button.on{background:#5a7a4c;border-color:#ffffff88}
+  #minimap{border:2px solid #000c;border-radius:4px;image-rendering:pixelated;box-shadow:0 0 0 1px #ffffff33;transition:opacity .2s}
+  #help{z-index:5;position:fixed;right:12px;bottom:12px;font-size:12px;opacity:.7;text-align:right;line-height:1.6}
+  #touch{position:fixed;left:0;right:0;bottom:0;height:0;z-index:6;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none}
+  #touch button,#touch .pad{pointer-events:auto;touch-action:none}
+  #touch .pad{position:absolute;left:max(14px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));width:132px;height:132px;border-radius:50%;background:#0007;border:2px solid #ffffff40}
+  #touch .pad .a{position:absolute;color:#ffffffaa;font-size:15px;line-height:1}#touch .pad .u{left:50%;top:6px;transform:translateX(-50%)}#touch .pad .d{left:50%;bottom:6px;transform:translateX(-50%)}#touch .pad .l{top:50%;left:8px;transform:translateY(-50%)}#touch .pad .r{top:50%;right:8px;transform:translateY(-50%)}
+  #touch .knob{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#e4e8dc55;border:2px solid #ffffff88;pointer-events:none}
+  #touch .acts{position:absolute;right:max(12px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:grid;gap:6px;justify-items:end}
+  #touch .row{display:flex;gap:6px;align-items:flex-end}
+  #touch button{font:inherit;color:#fff;background:#1c261cc8;border:2px solid #ffffff55;border-radius:12px;min-width:52px;height:44px;padding:0 8px;font-size:13px}
+  #touch button.small,#touch .small button{height:36px;min-width:44px;font-size:12px;padding:0 6px}
+  #touch button.mid{height:56px;min-width:64px}
+  #touch button.big{width:84px;height:84px;border-radius:50%;font-size:30px;font-weight:700;background:#4f7a4acc;line-height:1}#touch button.big small{display:block;font-size:11px;font-weight:400}
+  #touch button.on{background:#7fb37fcc;border-color:#fff}
+  body.touch #help,body.touch #tools{display:none}
+  #touch .ttools{position:absolute;left:max(14px,env(safe-area-inset-left));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 142px);display:flex;flex-direction:column;gap:6px}#touch .ttools[hidden]{display:none}#touch .tmenu{position:absolute;left:50%;bottom:calc(max(18px,env(safe-area-inset-bottom)) + 150px);transform:translateX(-50%);width:min(320px,92vw);background:#1d241df0;border:2px solid #ffffff55;border-radius:14px;padding:10px;display:grid;gap:8px;pointer-events:auto}#touch .tmenu[hidden]{display:none}#touch .tmenu .mt{font-size:13px;color:#cfd8c8}#touch .tmenu .mr{display:flex;gap:6px;flex-wrap:wrap}#touch .tmenu .mr button{flex:1;min-width:64px;height:48px;font-size:15px}#touch .tmenu .mx{height:40px}#touch button.off{opacity:.45}
+  #touch .ttools button{min-width:52px;height:44px;font-size:18px;font-weight:700;padding:0}
+ body.touch #hud{bottom:210px;left:50%;transform:translateX(-50%);text-align:center}
+  body.touch #bagBtn,body.touch #weekBtn,body.touch #qsetBtn{top:8px}body.touch #quest{top:48px;width:min(220px,50vw)}
+  @media(max-width:520px){body.touch #minimap{width:96px!important;height:auto!important}}
+  #pano{z-index:5;position:fixed;left:50%;top:14px;transform:translateX(-50%);padding:4px 14px;font-size:13px}
+  .modal{z-index:9;position:fixed;inset:0;display:grid;place-items:center;background:#0008}
+  .modal .card{width:min(440px,92vw);padding:18px 20px;background:#1d241d;border:1px solid #ffffff2a;border-radius:10px;font-size:15px;line-height:1.6}
+  .modal h2{margin:0 0 6px;font-size:17px}
+  .modal .sub{opacity:.75;font-size:13px;margin:0 0 10px}
+  .modal button{font:inherit;color:inherit;background:#2c382c;border:1px solid #ffffff2a;border-radius:6px;padding:8px 12px;cursor:pointer;text-align:left}
+  .modal button:hover:not(:disabled){background:#38483a}
+  .modal button:disabled{opacity:.45;cursor:default}
+  .modal ul{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
+  .modal li button{width:100%;display:flex;justify-content:space-between}
+  .modal .grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+  .modal .grp b{min-width:3em;font-size:13px;opacity:.8}
+  .modal .chip{padding:4px 10px;font-size:13px;border-radius:999px}
+  .modal .chip.on{background:#4a6a4c;border-color:#ffffff88}
+  .modal .say{background:#243024;border-radius:8px;padding:10px 12px;margin:6px 0}
+  .modal .rec{display:flex;gap:10px;align-items:center;justify-content:space-between;background:#243024;border-radius:6px;padding:8px 10px}
+  .modal .rec button{width:auto}
+  .modal .ok{color:#9fd9a6}.modal .no{color:#f0a0a0}
+  .modal i{font-style:normal;color:#9fd9a6;font-size:13px}
+  .modal .opts{display:grid;gap:6px;margin:8px 0}
+  .modal .row{display:flex;gap:8px;flex-wrap:wrap}
+  .modal .fb{min-height:1.6em;margin:4px 0;color:#f2d98a}
+  .modal .wide{width:min(640px,94vw);max-height:90vh;overflow:auto}
+  .modal .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+  .modal .tab.on{background:#4a6a4c}
+  .modal small{opacity:.7;font-weight:400}
+  .modal .qs{max-height:42vh;overflow:auto}
+  .modal .prompt{white-space:pre-wrap;margin:6px 0}
+  .modal .code,.modal .ans{width:100%;box-sizing:border-box;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#e4e8dc;background:#121712;border:1px solid #ffffff2a;border-radius:6px;padding:8px;margin:6px 0}
+  .modal .ans{flex:1;font-size:15px}
+  .modal .preview{width:100%;height:150px;background:#fff;border:0;border-radius:6px;margin:6px 0}
+  .modal .results{margin:6px 0;grid-template-columns:1fr}
+  .modal .results li{font-size:13px}
+  .modal .results .ok{color:#9fd9a6}.modal .results .no{color:#f0a0a0}.modal .results .man{color:#f2d98a}
+  .modal .hints p{margin:4px 0;font-size:14px}
+  .modal .hints b{color:#f2d98a}
+  @media (max-width:600px){#minimap{width:120px}}
+</style>
+<link rel="stylesheet" href="src/ui/v2.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="hud" hidden></div>
+<button id="weekBtn" class="panel">📅 週計畫（K）</button><button id="qsetBtn" class="panel">📚 題組（Y）</button><button id="studyBtn" class="panel">🧭 學習站（X）</button>
+<button id="bagBtn" class="panel" hidden>🎒 背包（B）</button>
+<div id="quest" class="panel" title="點一下打開日誌（J）"></div><button id="questBtn"></button>
+<div id="region" class="panel"></div>
+<div id="unstick" class="panel" hidden>按住 R 回到最近的營火或小屋<div><i></i></div></div>
+<div id="corner"><canvas id="minimap" hidden></canvas><div id="where" class="panel">營地</div><div id="lvl" class="panel" title="開拓等級：學習、試煉、打怪都會累積經驗"></div><div id="clock" class="panel">第 1 天　07:00</div></div>
+<div id="tools" class="panel" hidden></div>
+<div id="pano" class="panel" hidden>全景（放開 V 回到主角）</div>
+<div id="touch" hidden></div>
+<div id="help">移動：WASD／方向鍵　互動：E　C：爬樹　1–4：換工具<br>B 背包　J 日誌　K 週計畫　Y 題組　X 學習站　G 營地改造　H 說明　M 小地圖　按住 V 全景　按住 R 脫困</div>
+<div id="challenge" class="modal" hidden></div>
+<div id="menu" class="modal" hidden></div>
+<div id="talk" class="modal" hidden></div>
+<div id="bagpanel" class="modal" hidden></div>
+<div id="journal" class="modal" hidden></div>
+<div id="gates" class="modal" hidden></div>
+<div id="lake" class="modal" hidden></div>
+<div id="boss" class="modal" hidden></div>
+<div id="people" class="modal" hidden></div>
+<div id="decor" class="modal" hidden></div>
+<div id="lights" class="modal" hidden></div>
+<div id="permits" class="modal" hidden></div>
+<div id="site" class="modal" hidden></div>
+<div id="equip" class="modal" hidden></div>
+<div id="gisproj" class="modal" hidden></div>
+<div id="week" class="modal" hidden></div>
+<div id="remodel" class="modal" hidden></div>
+<div id="projects" class="modal" hidden></div>
+<div id="tutorial" class="modal" hidden></div>
+<div id="ach" class="modal" hidden></div>
+<div id="calendar" class="modal" hidden></div>
+<div id="storage" class="modal" hidden></div>
+<div id="lessons" class="modal" hidden></div>
+<div id="stones" class="modal" hidden></div>
+<div id="maptable" class="modal" hidden></div>
+<div id="wellsite" class="modal" hidden></div>
+<div id="cabinet" class="modal" hidden></div>
+<div id="works" class="modal" hidden></div>
+<div id="qarrow" hidden><i>➤</i><b></b></div>
+<div id="orchard" class="modal" hidden></div>
+<div id="regions" class="modal" hidden></div>
+<div id="furnish" class="modal" hidden></div>
+<div id="study" class="modal" hidden></div>
+<script src="vendor/phaser.min.js"></script>
+<script src="src/dev/devguard.js"></script><!-- FC-FINAL-015B: no-op unless ?dev=1 on a local host -->
+<script type="module" src="src/main.js"></script>
+<details id="fc-about" style="position:fixed;left:8px;bottom:8px;z-index:50;max-width:420px;font:12px/1.5 'Microsoft JhengHei','Noto Sans TC',sans-serif;color:#e8f0e8;background:rgba(18,24,18,.82);border:1px solid #ffffff33;border-radius:6px;padding:3px 8px"><summary style="cursor:pointer">關於本版本</summary><p style="margin:6px 0"><b>Forest Camp｜公開展示版</b><br>本版本為 WebGIS 與生成式 AI 課程的非商業教育展示作品，使用 GitHub Pages 靜態網站發布，無需安裝程式或設定 API 金鑰。</p><p style="margin:6px 0">由於公開版本未部署後端伺服器，Nora 學習助手使用離線知識庫與規則式提示，不會即時呼叫 Gemini。部分需要獨立程式執行環境的自動評測功能也採用備援機制。</p><p style="margin:6px 0">完整開發版本已實作 Gemini API 整合，相關功能及實際測試成果可參考專案 Demo 影片與期末報告。</p><p style="margin:6px 0;opacity:.8">素材授權見 ATTRIBUTION.md；美術素材不得另行擷取再利用。</p></details>
+</body>
+</html>

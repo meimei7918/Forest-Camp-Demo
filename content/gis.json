@@ -1,0 +1,2099 @@
+{
+ "packs": [
+  {
+   "id": "gis-1",
+   "title": "GIS 基礎（GeoJSON）",
+   "questions": [
+    {
+     "id": "gis-coord-01",
+     "title": "點的座標怎麼寫",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.ORDER"
+     ],
+     "prompt": "台北 101 的位置是經度 121.565、緯度 25.034。GeoJSON 的 Point，coordinates 該怎麼寫？",
+     "explain": "GeoJSON 的座標順序是 [經度, 緯度]，也就是先 x（東西）後 y（南北）。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "{\"lng\": 121.565, \"lat\": 25.034}",
+      "[121.565, 25.034]",
+      "[25.034, 121.565]",
+      "(121.565, 25.034)"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "經度是東西方向，緯度是南北方向。",
+      "H2": "GeoJSON 照 x、y 的順序：先 x 再 y。",
+      "H3": "x 是經度，y 是緯度。",
+      "H4": "coordinates 是一個兩個數字的陣列，經度在前。",
+      "H5": "答案：[121.565, 25.034]"
+     }
+    },
+    {
+     "id": "gis-coord-02",
+     "title": "點的座標怎麼寫",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.ORDER"
+     ],
+     "prompt": "高雄港 的位置是經度 120.287、緯度 22.612。GeoJSON 的 Point，coordinates 該怎麼寫？",
+     "explain": "GeoJSON 的座標順序是 [經度, 緯度]，也就是先 x（東西）後 y（南北）。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "[22.612, 120.287]",
+      "{\"lng\": 120.287, \"lat\": 22.612}",
+      "[120.287, 22.612]",
+      "(120.287, 22.612)"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "經度是東西方向，緯度是南北方向。",
+      "H2": "GeoJSON 照 x、y 的順序：先 x 再 y。",
+      "H3": "x 是經度，y 是緯度。",
+      "H4": "coordinates 是一個兩個數字的陣列，經度在前。",
+      "H5": "答案：[120.287, 22.612]"
+     }
+    },
+    {
+     "id": "gis-coord-03",
+     "title": "點的座標怎麼寫",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.ORDER"
+     ],
+     "prompt": "日月潭 的位置是經度 120.912、緯度 23.857。GeoJSON 的 Point，coordinates 該怎麼寫？",
+     "explain": "GeoJSON 的座標順序是 [經度, 緯度]，也就是先 x（東西）後 y（南北）。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "[120.912, 23.857]",
+      "[23.857, 120.912]",
+      "{\"lng\": 120.912, \"lat\": 23.857}",
+      "(120.912, 23.857)"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "經度是東西方向，緯度是南北方向。",
+      "H2": "GeoJSON 照 x、y 的順序：先 x 再 y。",
+      "H3": "x 是經度，y 是緯度。",
+      "H4": "coordinates 是一個兩個數字的陣列，經度在前。",
+      "H5": "答案：[120.912, 23.857]"
+     }
+    },
+    {
+     "id": "gis-coord-04",
+     "title": "點的座標怎麼寫",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.ORDER"
+     ],
+     "prompt": "阿里山車站 的位置是經度 120.805、緯度 23.511。GeoJSON 的 Point，coordinates 該怎麼寫？",
+     "explain": "GeoJSON 的座標順序是 [經度, 緯度]，也就是先 x（東西）後 y（南北）。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "(120.805, 23.511)",
+      "[23.511, 120.805]",
+      "[120.805, 23.511]",
+      "{\"lng\": 120.805, \"lat\": 23.511}"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "經度是東西方向，緯度是南北方向。",
+      "H2": "GeoJSON 照 x、y 的順序：先 x 再 y。",
+      "H3": "x 是經度，y 是緯度。",
+      "H4": "coordinates 是一個兩個數字的陣列，經度在前。",
+      "H5": "答案：[120.805, 23.511]"
+     }
+    },
+    {
+     "id": "gis-coord-05",
+     "title": "點的座標怎麼寫",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.ORDER"
+     ],
+     "prompt": "花蓮火車站 的位置是經度 121.601、緯度 23.977。GeoJSON 的 Point，coordinates 該怎麼寫？",
+     "explain": "GeoJSON 的座標順序是 [經度, 緯度]，也就是先 x（東西）後 y（南北）。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "(121.601, 23.977)",
+      "{\"lng\": 121.601, \"lat\": 23.977}",
+      "[121.601, 23.977]",
+      "[23.977, 121.601]"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "經度是東西方向，緯度是南北方向。",
+      "H2": "GeoJSON 照 x、y 的順序：先 x 再 y。",
+      "H3": "x 是經度，y 是緯度。",
+      "H4": "coordinates 是一個兩個數字的陣列，經度在前。",
+      "H5": "答案：[121.601, 23.977]"
+     }
+    },
+    {
+     "id": "gis-coord-06",
+     "title": "點的座標怎麼寫",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.ORDER"
+     ],
+     "prompt": "澎湖馬公 的位置是經度 119.566、緯度 23.571。GeoJSON 的 Point，coordinates 該怎麼寫？",
+     "explain": "GeoJSON 的座標順序是 [經度, 緯度]，也就是先 x（東西）後 y（南北）。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "[23.571, 119.566]",
+      "[119.566, 23.571]",
+      "(119.566, 23.571)",
+      "{\"lng\": 119.566, \"lat\": 23.571}"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "經度是東西方向，緯度是南北方向。",
+      "H2": "GeoJSON 照 x、y 的順序：先 x 再 y。",
+      "H3": "x 是經度，y 是緯度。",
+      "H4": "coordinates 是一個兩個數字的陣列，經度在前。",
+      "H5": "答案：[119.566, 23.571]"
+     }
+    },
+    {
+     "id": "gis-coord-07",
+     "title": "點的座標怎麼寫",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.ORDER"
+     ],
+     "prompt": "台中車站 的位置是經度 120.685、緯度 24.137。GeoJSON 的 Point，coordinates 該怎麼寫？",
+     "explain": "GeoJSON 的座標順序是 [經度, 緯度]，也就是先 x（東西）後 y（南北）。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "[24.137, 120.685]",
+      "{\"lng\": 120.685, \"lat\": 24.137}",
+      "(120.685, 24.137)",
+      "[120.685, 24.137]"
+     ],
+     "answer": 3,
+     "hints": {
+      "H1": "經度是東西方向，緯度是南北方向。",
+      "H2": "GeoJSON 照 x、y 的順序：先 x 再 y。",
+      "H3": "x 是經度，y 是緯度。",
+      "H4": "coordinates 是一個兩個數字的陣列，經度在前。",
+      "H5": "答案：[120.685, 24.137]"
+     }
+    },
+    {
+     "id": "gis-coord-08",
+     "title": "點的座標怎麼寫",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.ORDER"
+     ],
+     "prompt": "新竹科學園區 的位置是經度 121.012、緯度 24.781。GeoJSON 的 Point，coordinates 該怎麼寫？",
+     "explain": "GeoJSON 的座標順序是 [經度, 緯度]，也就是先 x（東西）後 y（南北）。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "{\"lng\": 121.012, \"lat\": 24.781}",
+      "[24.781, 121.012]",
+      "(121.012, 24.781)",
+      "[121.012, 24.781]"
+     ],
+     "answer": 3,
+     "hints": {
+      "H1": "經度是東西方向，緯度是南北方向。",
+      "H2": "GeoJSON 照 x、y 的順序：先 x 再 y。",
+      "H3": "x 是經度，y 是緯度。",
+      "H4": "coordinates 是一個兩個數字的陣列，經度在前。",
+      "H5": "答案：[121.012, 24.781]"
+     }
+    },
+    {
+     "id": "gis-read-01",
+     "title": "讀出經度或緯度",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.READ"
+     ],
+     "prompt": "{\"type\":\"Point\",\"coordinates\":[119.566, 23.571]}\n這個點的經度是多少？（只填數字）",
+     "explain": "coordinates 的第 0 個是經度，第 1 個是緯度：[經度, 緯度]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "119.566",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 coordinates 這個陣列。",
+      "H2": "陣列位置從 0 開始。",
+      "H3": "第 0 個是經度，第 1 個是緯度。",
+      "H4": "你要的是第 0 個。",
+      "H5": "答案：119.566"
+     }
+    },
+    {
+     "id": "gis-read-02",
+     "title": "讀出經度或緯度",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.READ"
+     ],
+     "prompt": "{\"type\":\"Point\",\"coordinates\":[121.565, 25.034]}\n這個點的緯度是多少？（只填數字）",
+     "explain": "coordinates 的第 0 個是經度，第 1 個是緯度：[經度, 緯度]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "25.034",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 coordinates 這個陣列。",
+      "H2": "陣列位置從 0 開始。",
+      "H3": "第 0 個是經度，第 1 個是緯度。",
+      "H4": "你要的是第 1 個。",
+      "H5": "答案：25.034"
+     }
+    },
+    {
+     "id": "gis-read-03",
+     "title": "讀出經度或緯度",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.READ"
+     ],
+     "prompt": "{\"type\":\"Point\",\"coordinates\":[120.912, 23.857]}\n這個點的經度是多少？（只填數字）",
+     "explain": "coordinates 的第 0 個是經度，第 1 個是緯度：[經度, 緯度]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "120.912",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 coordinates 這個陣列。",
+      "H2": "陣列位置從 0 開始。",
+      "H3": "第 0 個是經度，第 1 個是緯度。",
+      "H4": "你要的是第 0 個。",
+      "H5": "答案：120.912"
+     }
+    },
+    {
+     "id": "gis-read-04",
+     "title": "讀出經度或緯度",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.READ"
+     ],
+     "prompt": "{\"type\":\"Point\",\"coordinates\":[120.685, 24.137]}\n這個點的緯度是多少？（只填數字）",
+     "explain": "coordinates 的第 0 個是經度，第 1 個是緯度：[經度, 緯度]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "24.137",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 coordinates 這個陣列。",
+      "H2": "陣列位置從 0 開始。",
+      "H3": "第 0 個是經度，第 1 個是緯度。",
+      "H4": "你要的是第 1 個。",
+      "H5": "答案：24.137"
+     }
+    },
+    {
+     "id": "gis-read-05",
+     "title": "讀出經度或緯度",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.READ"
+     ],
+     "prompt": "{\"type\":\"Point\",\"coordinates\":[120.912, 23.857]}\n這個點的經度是多少？（只填數字）",
+     "explain": "coordinates 的第 0 個是經度，第 1 個是緯度：[經度, 緯度]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "120.912",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 coordinates 這個陣列。",
+      "H2": "陣列位置從 0 開始。",
+      "H3": "第 0 個是經度，第 1 個是緯度。",
+      "H4": "你要的是第 0 個。",
+      "H5": "答案：120.912"
+     }
+    },
+    {
+     "id": "gis-read-06",
+     "title": "讀出經度或緯度",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.READ"
+     ],
+     "prompt": "{\"type\":\"Point\",\"coordinates\":[120.805, 23.511]}\n這個點的緯度是多少？（只填數字）",
+     "explain": "coordinates 的第 0 個是經度，第 1 個是緯度：[經度, 緯度]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "23.511",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 coordinates 這個陣列。",
+      "H2": "陣列位置從 0 開始。",
+      "H3": "第 0 個是經度，第 1 個是緯度。",
+      "H4": "你要的是第 1 個。",
+      "H5": "答案：23.511"
+     }
+    },
+    {
+     "id": "gis-geom-01",
+     "title": "選對幾何類型",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "geometry"
+     ],
+     "skills": [
+      "GIS.GEOJSON.GEOM.TYPE"
+     ],
+     "prompt": "要用 GeoJSON 表示「一座水塔」，最適合用哪一種 geometry type？",
+     "explain": "單一位置用 Point、線狀（路徑、河）用 LineString、有範圍的面用 Polygon。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "Polygon",
+      "Point",
+      "MultiPoint",
+      "LineString"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "想想它在地圖上是一個點、一條線，還是一塊面。",
+      "H2": "位置→點，路徑→線，範圍→面。",
+      "H3": "範圍要用封閉的環。",
+      "H4": "一座水塔在地圖上看起來像一個點。",
+      "H5": "答案：Point"
+     }
+    },
+    {
+     "id": "gis-geom-02",
+     "title": "選對幾何類型",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "geometry"
+     ],
+     "skills": [
+      "GIS.GEOJSON.GEOM.TYPE"
+     ],
+     "prompt": "要用 GeoJSON 表示「一條河流」，最適合用哪一種 geometry type？",
+     "explain": "單一位置用 Point、線狀（路徑、河）用 LineString、有範圍的面用 Polygon。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "Polygon",
+      "LineString",
+      "Point",
+      "MultiPoint"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "想想它在地圖上是一個點、一條線，還是一塊面。",
+      "H2": "位置→點，路徑→線，範圍→面。",
+      "H3": "範圍要用封閉的環。",
+      "H4": "一條河流在地圖上看起來像一條線。",
+      "H5": "答案：LineString"
+     }
+    },
+    {
+     "id": "gis-geom-03",
+     "title": "選對幾何類型",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "geometry"
+     ],
+     "skills": [
+      "GIS.GEOJSON.GEOM.TYPE"
+     ],
+     "prompt": "要用 GeoJSON 表示「一座湖泊的範圍」，最適合用哪一種 geometry type？",
+     "explain": "單一位置用 Point、線狀（路徑、河）用 LineString、有範圍的面用 Polygon。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "MultiPoint",
+      "Point",
+      "Polygon",
+      "LineString"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "想想它在地圖上是一個點、一條線，還是一塊面。",
+      "H2": "位置→點，路徑→線，範圍→面。",
+      "H3": "範圍要用封閉的環。",
+      "H4": "一座湖泊的範圍在地圖上看起來像一塊面。",
+      "H5": "答案：Polygon"
+     }
+    },
+    {
+     "id": "gis-geom-04",
+     "title": "選對幾何類型",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "geometry"
+     ],
+     "skills": [
+      "GIS.GEOJSON.GEOM.TYPE"
+     ],
+     "prompt": "要用 GeoJSON 表示「一條登山步道」，最適合用哪一種 geometry type？",
+     "explain": "單一位置用 Point、線狀（路徑、河）用 LineString、有範圍的面用 Polygon。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "LineString",
+      "Polygon",
+      "Point",
+      "MultiPoint"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "想想它在地圖上是一個點、一條線，還是一塊面。",
+      "H2": "位置→點，路徑→線，範圍→面。",
+      "H3": "範圍要用封閉的環。",
+      "H4": "一條登山步道在地圖上看起來像一條線。",
+      "H5": "答案：LineString"
+     }
+    },
+    {
+     "id": "gis-geom-05",
+     "title": "選對幾何類型",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "geometry"
+     ],
+     "skills": [
+      "GIS.GEOJSON.GEOM.TYPE"
+     ],
+     "prompt": "要用 GeoJSON 表示「一所學校的校園範圍」，最適合用哪一種 geometry type？",
+     "explain": "單一位置用 Point、線狀（路徑、河）用 LineString、有範圍的面用 Polygon。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "MultiPoint",
+      "Polygon",
+      "LineString",
+      "Point"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "想想它在地圖上是一個點、一條線，還是一塊面。",
+      "H2": "位置→點，路徑→線，範圍→面。",
+      "H3": "範圍要用封閉的環。",
+      "H4": "一所學校的校園範圍在地圖上看起來像一塊面。",
+      "H5": "答案：Polygon"
+     }
+    },
+    {
+     "id": "gis-geom-06",
+     "title": "選對幾何類型",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "geometry"
+     ],
+     "skills": [
+      "GIS.GEOJSON.GEOM.TYPE"
+     ],
+     "prompt": "要用 GeoJSON 表示「一個公車站牌」，最適合用哪一種 geometry type？",
+     "explain": "單一位置用 Point、線狀（路徑、河）用 LineString、有範圍的面用 Polygon。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "LineString",
+      "Point",
+      "Polygon",
+      "MultiPoint"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "想想它在地圖上是一個點、一條線，還是一塊面。",
+      "H2": "位置→點，路徑→線，範圍→面。",
+      "H3": "範圍要用封閉的環。",
+      "H4": "一個公車站牌在地圖上看起來像一個點。",
+      "H5": "答案：Point"
+     }
+    },
+    {
+     "id": "gis-geom-07",
+     "title": "選對幾何類型",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "geometry"
+     ],
+     "skills": [
+      "GIS.GEOJSON.GEOM.TYPE"
+     ],
+     "prompt": "要用 GeoJSON 表示「一個行政區的邊界範圍」，最適合用哪一種 geometry type？",
+     "explain": "單一位置用 Point、線狀（路徑、河）用 LineString、有範圍的面用 Polygon。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "Polygon",
+      "Point",
+      "LineString",
+      "MultiPoint"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "想想它在地圖上是一個點、一條線，還是一塊面。",
+      "H2": "位置→點，路徑→線，範圍→面。",
+      "H3": "範圍要用封閉的環。",
+      "H4": "一個行政區的邊界範圍在地圖上看起來像一塊面。",
+      "H5": "答案：Polygon"
+     }
+    },
+    {
+     "id": "gis-geom-08",
+     "title": "選對幾何類型",
+     "qtype": "definition",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "geometry"
+     ],
+     "skills": [
+      "GIS.GEOJSON.GEOM.TYPE"
+     ],
+     "prompt": "要用 GeoJSON 表示「一條捷運路線」，最適合用哪一種 geometry type？",
+     "explain": "單一位置用 Point、線狀（路徑、河）用 LineString、有範圍的面用 Polygon。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "Point",
+      "Polygon",
+      "MultiPoint",
+      "LineString"
+     ],
+     "answer": 3,
+     "hints": {
+      "H1": "想想它在地圖上是一個點、一條線，還是一塊面。",
+      "H2": "位置→點，路徑→線，範圍→面。",
+      "H3": "範圍要用封閉的環。",
+      "H4": "一條捷運路線在地圖上看起來像一條線。",
+      "H5": "答案：LineString"
+     }
+    },
+    {
+     "id": "gis-ring-01",
+     "title": "Polygon 外環的座標數",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "polygon"
+     ],
+     "skills": [
+      "GIS.GEOJSON.POLY.RING"
+     ],
+     "prompt": "要用 Polygon 畫一個 3 邊形，外環最少要寫幾個座標？（GeoJSON 規定最後一個要和第一個相同）",
+     "explain": "外環要封閉：頂點數加上最後回到起點的那一個，所以是邊數 + 1。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "4",
+     "verify": "auto",
+     "hints": {
+      "H1": "Polygon 的環一定要封閉。",
+      "H2": "封閉的意思是最後一個座標等於第一個座標。",
+      "H3": "3 個頂點，再加回到起點的一個。",
+      "H4": "3 + 1。",
+      "H5": "答案：4"
+     }
+    },
+    {
+     "id": "gis-ring-02",
+     "title": "Polygon 外環的座標數",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "polygon"
+     ],
+     "skills": [
+      "GIS.GEOJSON.POLY.RING"
+     ],
+     "prompt": "要用 Polygon 畫一個 4 邊形，外環最少要寫幾個座標？（GeoJSON 規定最後一個要和第一個相同）",
+     "explain": "外環要封閉：頂點數加上最後回到起點的那一個，所以是邊數 + 1。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "5",
+     "verify": "auto",
+     "hints": {
+      "H1": "Polygon 的環一定要封閉。",
+      "H2": "封閉的意思是最後一個座標等於第一個座標。",
+      "H3": "4 個頂點，再加回到起點的一個。",
+      "H4": "4 + 1。",
+      "H5": "答案：5"
+     }
+    },
+    {
+     "id": "gis-ring-03",
+     "title": "Polygon 外環的座標數",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "polygon"
+     ],
+     "skills": [
+      "GIS.GEOJSON.POLY.RING"
+     ],
+     "prompt": "要用 Polygon 畫一個 5 邊形，外環最少要寫幾個座標？（GeoJSON 規定最後一個要和第一個相同）",
+     "explain": "外環要封閉：頂點數加上最後回到起點的那一個，所以是邊數 + 1。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "6",
+     "verify": "auto",
+     "hints": {
+      "H1": "Polygon 的環一定要封閉。",
+      "H2": "封閉的意思是最後一個座標等於第一個座標。",
+      "H3": "5 個頂點，再加回到起點的一個。",
+      "H4": "5 + 1。",
+      "H5": "答案：6"
+     }
+    },
+    {
+     "id": "gis-ring-04",
+     "title": "Polygon 外環的座標數",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "polygon"
+     ],
+     "skills": [
+      "GIS.GEOJSON.POLY.RING"
+     ],
+     "prompt": "要用 Polygon 畫一個 6 邊形，外環最少要寫幾個座標？（GeoJSON 規定最後一個要和第一個相同）",
+     "explain": "外環要封閉：頂點數加上最後回到起點的那一個，所以是邊數 + 1。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "7",
+     "verify": "auto",
+     "hints": {
+      "H1": "Polygon 的環一定要封閉。",
+      "H2": "封閉的意思是最後一個座標等於第一個座標。",
+      "H3": "6 個頂點，再加回到起點的一個。",
+      "H4": "6 + 1。",
+      "H5": "答案：7"
+     }
+    },
+    {
+     "id": "gis-ring-05",
+     "title": "Polygon 外環的座標數",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "polygon"
+     ],
+     "skills": [
+      "GIS.GEOJSON.POLY.RING"
+     ],
+     "prompt": "要用 Polygon 畫一個 7 邊形，外環最少要寫幾個座標？（GeoJSON 規定最後一個要和第一個相同）",
+     "explain": "外環要封閉：頂點數加上最後回到起點的那一個，所以是邊數 + 1。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "8",
+     "verify": "auto",
+     "hints": {
+      "H1": "Polygon 的環一定要封閉。",
+      "H2": "封閉的意思是最後一個座標等於第一個座標。",
+      "H3": "7 個頂點，再加回到起點的一個。",
+      "H4": "7 + 1。",
+      "H5": "答案：8"
+     }
+    },
+    {
+     "id": "gis-ring-06",
+     "title": "Polygon 外環的座標數",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "polygon"
+     ],
+     "skills": [
+      "GIS.GEOJSON.POLY.RING"
+     ],
+     "prompt": "要用 Polygon 畫一個 8 邊形，外環最少要寫幾個座標？（GeoJSON 規定最後一個要和第一個相同）",
+     "explain": "外環要封閉：頂點數加上最後回到起點的那一個，所以是邊數 + 1。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "9",
+     "verify": "auto",
+     "hints": {
+      "H1": "Polygon 的環一定要封閉。",
+      "H2": "封閉的意思是最後一個座標等於第一個座標。",
+      "H3": "8 個頂點，再加回到起點的一個。",
+      "H4": "8 + 1。",
+      "H5": "答案：9"
+     }
+    },
+    {
+     "id": "gis-prop-01",
+     "title": "讀 properties",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "properties"
+     ],
+     "skills": [
+      "GIS.GEOJSON.PROP.READ"
+     ],
+     "prompt": "const f = {\"type\":\"Feature\",\"properties\":{\"name\":\"營火\",\"id\":101},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121,25]}};\nf.properties.name 的值是多少？（只填值，不要引號）",
+     "explain": "Feature 的屬性資料放在 properties 裡，用 f.properties.鍵名 讀。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "營火",
+     "verify": "auto",
+     "hints": {
+      "H1": "看 properties 這一層。",
+      "H2": "找到鍵名 name。",
+      "H3": "f.properties.name",
+      "H4": "只填值，字串不用加引號。",
+      "H5": "答案：營火"
+     }
+    },
+    {
+     "id": "gis-prop-02",
+     "title": "讀 properties",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "properties"
+     ],
+     "skills": [
+      "GIS.GEOJSON.PROP.READ"
+     ],
+     "prompt": "const f = {\"type\":\"Feature\",\"properties\":{\"type\":\"木屋\",\"id\":102},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121,25]}};\nf.properties.type 的值是多少？（只填值，不要引號）",
+     "explain": "Feature 的屬性資料放在 properties 裡，用 f.properties.鍵名 讀。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "木屋",
+     "verify": "auto",
+     "hints": {
+      "H1": "看 properties 這一層。",
+      "H2": "找到鍵名 type。",
+      "H3": "f.properties.type",
+      "H4": "只填值，字串不用加引號。",
+      "H5": "答案：木屋"
+     }
+    },
+    {
+     "id": "gis-prop-03",
+     "title": "讀 properties",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "properties"
+     ],
+     "skills": [
+      "GIS.GEOJSON.PROP.READ"
+     ],
+     "prompt": "const f = {\"type\":\"Feature\",\"properties\":{\"owner\":\"小岩\",\"id\":103},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121,25]}};\nf.properties.owner 的值是多少？（只填值，不要引號）",
+     "explain": "Feature 的屬性資料放在 properties 裡，用 f.properties.鍵名 讀。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "小岩",
+     "verify": "auto",
+     "hints": {
+      "H1": "看 properties 這一層。",
+      "H2": "找到鍵名 owner。",
+      "H3": "f.properties.owner",
+      "H4": "只填值，字串不用加引號。",
+      "H5": "答案：小岩"
+     }
+    },
+    {
+     "id": "gis-prop-04",
+     "title": "讀 properties",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "properties"
+     ],
+     "skills": [
+      "GIS.GEOJSON.PROP.READ"
+     ],
+     "prompt": "const f = {\"type\":\"Feature\",\"properties\":{\"height\":12,\"id\":104},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121,25]}};\nf.properties.height 的值是多少？（只填值，不要引號）",
+     "explain": "Feature 的屬性資料放在 properties 裡，用 f.properties.鍵名 讀。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "12",
+     "verify": "auto",
+     "hints": {
+      "H1": "看 properties 這一層。",
+      "H2": "找到鍵名 height。",
+      "H3": "f.properties.height",
+      "H4": "只填值，字串不用加引號。",
+      "H5": "答案：12"
+     }
+    },
+    {
+     "id": "gis-prop-05",
+     "title": "讀 properties",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "properties"
+     ],
+     "skills": [
+      "GIS.GEOJSON.PROP.READ"
+     ],
+     "prompt": "const f = {\"type\":\"Feature\",\"properties\":{\"depth\":3.5,\"id\":105},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121,25]}};\nf.properties.depth 的值是多少？（只填值，不要引號）",
+     "explain": "Feature 的屬性資料放在 properties 裡，用 f.properties.鍵名 讀。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "3.5",
+     "verify": "auto",
+     "hints": {
+      "H1": "看 properties 這一層。",
+      "H2": "找到鍵名 depth。",
+      "H3": "f.properties.depth",
+      "H4": "只填值，字串不用加引號。",
+      "H5": "答案：3.5"
+     }
+    },
+    {
+     "id": "gis-prop-06",
+     "title": "讀 properties",
+     "qtype": "execution_tracing",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "properties"
+     ],
+     "skills": [
+      "GIS.GEOJSON.PROP.READ"
+     ],
+     "prompt": "const f = {\"type\":\"Feature\",\"properties\":{\"people\":4,\"id\":106},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121,25]}};\nf.properties.people 的值是多少？（只填值，不要引號）",
+     "explain": "Feature 的屬性資料放在 properties 裡，用 f.properties.鍵名 讀。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "4",
+     "verify": "auto",
+     "hints": {
+      "H1": "看 properties 這一層。",
+      "H2": "找到鍵名 people。",
+      "H3": "f.properties.people",
+      "H4": "只填值，字串不用加引號。",
+      "H5": "答案：4"
+     }
+    },
+    {
+     "id": "gis-fc-01",
+     "title": "篩選 features 的數量",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "featurecollection",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "const fc = {\"features\":[{\"properties\":{\"height\":7}},{\"properties\":{\"height\":4}},{\"properties\":{\"height\":17}},{\"properties\":{\"height\":6}},{\"properties\":{\"height\":2}},{\"properties\":{\"height\":11}}]};\nconsole.log(fc.features.filter(f => f.properties.height > 11).length);\n會印出什麼？",
+     "explain": "filter 留下條件成立的 feature，.length 是留下幾個。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "1",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 filter 的條件。",
+      "H2": "逐一檢查每個 feature 的 height 是否大於 11。",
+      "H3": "數數看大於 11 的有幾個。",
+      "H4": "最後印的是個數，不是內容。",
+      "H5": "答案：1"
+     }
+    },
+    {
+     "id": "gis-fc-02",
+     "title": "篩選 features 的數量",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "featurecollection",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "const fc = {\"features\":[{\"properties\":{\"people\":3}},{\"properties\":{\"people\":18}},{\"properties\":{\"people\":19}},{\"properties\":{\"people\":19}}]};\nconsole.log(fc.features.filter(f => f.properties.people > 12).length);\n會印出什麼？",
+     "explain": "filter 留下條件成立的 feature，.length 是留下幾個。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "3",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 filter 的條件。",
+      "H2": "逐一檢查每個 feature 的 people 是否大於 12。",
+      "H3": "數數看大於 12 的有幾個。",
+      "H4": "最後印的是個數，不是內容。",
+      "H5": "答案：3"
+     }
+    },
+    {
+     "id": "gis-fc-03",
+     "title": "篩選 features 的數量",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "featurecollection",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "const fc = {\"features\":[{\"properties\":{\"depth\":11}},{\"properties\":{\"depth\":15}},{\"properties\":{\"depth\":14}},{\"properties\":{\"depth\":9}},{\"properties\":{\"depth\":15}},{\"properties\":{\"depth\":4}}]};\nconsole.log(fc.features.filter(f => f.properties.depth > 9).length);\n會印出什麼？",
+     "explain": "filter 留下條件成立的 feature，.length 是留下幾個。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "4",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 filter 的條件。",
+      "H2": "逐一檢查每個 feature 的 depth 是否大於 9。",
+      "H3": "數數看大於 9 的有幾個。",
+      "H4": "最後印的是個數，不是內容。",
+      "H5": "答案：4"
+     }
+    },
+    {
+     "id": "gis-fc-04",
+     "title": "篩選 features 的數量",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "featurecollection",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "const fc = {\"features\":[{\"properties\":{\"height\":10}},{\"properties\":{\"height\":7}},{\"properties\":{\"height\":2}},{\"properties\":{\"height\":7}}]};\nconsole.log(fc.features.filter(f => f.properties.height > 11).length);\n會印出什麼？",
+     "explain": "filter 留下條件成立的 feature，.length 是留下幾個。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "0",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 filter 的條件。",
+      "H2": "逐一檢查每個 feature 的 height 是否大於 11。",
+      "H3": "數數看大於 11 的有幾個。",
+      "H4": "最後印的是個數，不是內容。",
+      "H5": "答案：0"
+     }
+    },
+    {
+     "id": "gis-fc-05",
+     "title": "篩選 features 的數量",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "featurecollection",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "const fc = {\"features\":[{\"properties\":{\"people\":15}},{\"properties\":{\"people\":14}},{\"properties\":{\"people\":7}},{\"properties\":{\"people\":11}},{\"properties\":{\"people\":16}},{\"properties\":{\"people\":8}}]};\nconsole.log(fc.features.filter(f => f.properties.people > 8).length);\n會印出什麼？",
+     "explain": "filter 留下條件成立的 feature，.length 是留下幾個。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "4",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 filter 的條件。",
+      "H2": "逐一檢查每個 feature 的 people 是否大於 8。",
+      "H3": "數數看大於 8 的有幾個。",
+      "H4": "最後印的是個數，不是內容。",
+      "H5": "答案：4"
+     }
+    },
+    {
+     "id": "gis-fc-06",
+     "title": "篩選 features 的數量",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "featurecollection",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "const fc = {\"features\":[{\"properties\":{\"depth\":6}},{\"properties\":{\"depth\":8}},{\"properties\":{\"depth\":16}}]};\nconsole.log(fc.features.filter(f => f.properties.depth > 8).length);\n會印出什麼？",
+     "explain": "filter 留下條件成立的 feature，.length 是留下幾個。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "1",
+     "verify": "auto",
+     "hints": {
+      "H1": "先看 filter 的條件。",
+      "H2": "逐一檢查每個 feature 的 depth 是否大於 8。",
+      "H3": "數數看大於 8 的有幾個。",
+      "H4": "最後印的是個數，不是內容。",
+      "H5": "答案：1"
+     }
+    },
+    {
+     "id": "gis-bbox-01",
+     "title": "找最小值（邊界）",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "bbox"
+     ],
+     "skills": [
+      "GIS.GEOJSON.BBOX.MIN"
+     ],
+     "prompt": "const pts = [[120.51, 23.83], [121.92, 24.06], [121.01, 23.29], [120.11, 23.45]];\n這些點的最小經度是多少？（只填數字）",
+     "explain": "邊界框 bbox 就是各座標分量的最小與最大值。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "120.11",
+     "verify": "auto",
+     "hints": {
+      "H1": "先決定要看經度還是緯度。",
+      "H2": "每個點的第 0 個數字。",
+      "H3": "把四個數字列出來比大小。",
+      "H4": "找最小的那個。",
+      "H5": "答案：120.11"
+     }
+    },
+    {
+     "id": "gis-bbox-02",
+     "title": "找最小值（邊界）",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "bbox"
+     ],
+     "skills": [
+      "GIS.GEOJSON.BBOX.MIN"
+     ],
+     "prompt": "const pts = [[120.63, 24.04], [121.1, 24.72], [121.81, 22.17], [121.49, 22.69]];\n這些點的最小緯度是多少？（只填數字）",
+     "explain": "邊界框 bbox 就是各座標分量的最小與最大值。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "22.17",
+     "verify": "auto",
+     "hints": {
+      "H1": "先決定要看經度還是緯度。",
+      "H2": "每個點的第 1 個數字。",
+      "H3": "把四個數字列出來比大小。",
+      "H4": "找最小的那個。",
+      "H5": "答案：22.17"
+     }
+    },
+    {
+     "id": "gis-bbox-03",
+     "title": "找最小值（邊界）",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "bbox"
+     ],
+     "skills": [
+      "GIS.GEOJSON.BBOX.MIN"
+     ],
+     "prompt": "const pts = [[120.56, 23.0], [121.06, 22.05], [121.76, 23.14], [120.26, 23.85]];\n這些點的最小經度是多少？（只填數字）",
+     "explain": "邊界框 bbox 就是各座標分量的最小與最大值。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "120.26",
+     "verify": "auto",
+     "hints": {
+      "H1": "先決定要看經度還是緯度。",
+      "H2": "每個點的第 0 個數字。",
+      "H3": "把四個數字列出來比大小。",
+      "H4": "找最小的那個。",
+      "H5": "答案：120.26"
+     }
+    },
+    {
+     "id": "gis-bbox-04",
+     "title": "找最小值（邊界）",
+     "qtype": "execution_tracing",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "bbox"
+     ],
+     "skills": [
+      "GIS.GEOJSON.BBOX.MIN"
+     ],
+     "prompt": "const pts = [[120.88, 23.57], [121.41, 22.95], [120.96, 24.03], [121.48, 22.83]];\n這些點的最小緯度是多少？（只填數字）",
+     "explain": "邊界框 bbox 就是各座標分量的最小與最大值。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "22.83",
+     "verify": "auto",
+     "hints": {
+      "H1": "先決定要看經度還是緯度。",
+      "H2": "每個點的第 1 個數字。",
+      "H3": "把四個數字列出來比大小。",
+      "H4": "找最小的那個。",
+      "H5": "答案：22.83"
+     }
+    },
+    {
+     "id": "gis-nest-01",
+     "title": "coordinates 的層數",
+     "qtype": "syntax_anatomy",
+     "difficulty": 3,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.NEST"
+     ],
+     "prompt": "Point 的 coordinates，最外面到座標數字之間共有幾層方括號？例：Point 是 [121, 25]，一層。",
+     "explain": "點一層、線兩層、面三層、多面四層。每多一種「集合」就多一層。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "1",
+     "verify": "auto",
+     "hints": {
+      "H1": "Point 一層。",
+      "H2": "LineString 是「點的陣列」，所以多一層。",
+      "H3": "Polygon 是「環的陣列」，環是「點的陣列」。",
+      "H4": "MultiPolygon 又是「Polygon 的陣列」。",
+      "H5": "答案：1（例：[121, 25]）"
+     }
+    },
+    {
+     "id": "gis-nest-02",
+     "title": "coordinates 的層數",
+     "qtype": "syntax_anatomy",
+     "difficulty": 3,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.NEST"
+     ],
+     "prompt": "LineString 的 coordinates，最外面到座標數字之間共有幾層方括號？例：Point 是 [121, 25]，一層。",
+     "explain": "點一層、線兩層、面三層、多面四層。每多一種「集合」就多一層。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "2",
+     "verify": "auto",
+     "hints": {
+      "H1": "Point 一層。",
+      "H2": "LineString 是「點的陣列」，所以多一層。",
+      "H3": "Polygon 是「環的陣列」，環是「點的陣列」。",
+      "H4": "MultiPolygon 又是「Polygon 的陣列」。",
+      "H5": "答案：2（例：[[121, 25], [122, 25]]）"
+     }
+    },
+    {
+     "id": "gis-nest-03",
+     "title": "coordinates 的層數",
+     "qtype": "syntax_anatomy",
+     "difficulty": 3,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.NEST"
+     ],
+     "prompt": "Polygon 的 coordinates，最外面到座標數字之間共有幾層方括號？例：Point 是 [121, 25]，一層。",
+     "explain": "點一層、線兩層、面三層、多面四層。每多一種「集合」就多一層。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "3",
+     "verify": "auto",
+     "hints": {
+      "H1": "Point 一層。",
+      "H2": "LineString 是「點的陣列」，所以多一層。",
+      "H3": "Polygon 是「環的陣列」，環是「點的陣列」。",
+      "H4": "MultiPolygon 又是「Polygon 的陣列」。",
+      "H5": "答案：3（例：[[[0,0],[1,0],[1,1],[0,0]]]）"
+     }
+    },
+    {
+     "id": "gis-nest-04",
+     "title": "coordinates 的層數",
+     "qtype": "syntax_anatomy",
+     "difficulty": 3,
+     "tags": [
+      "gis",
+      "geojson",
+      "coordinates"
+     ],
+     "skills": [
+      "GIS.GEOJSON.COORD.NEST"
+     ],
+     "prompt": "MultiPolygon 的 coordinates，最外面到座標數字之間共有幾層方括號？例：Point 是 [121, 25]，一層。",
+     "explain": "點一層、線兩層、面三層、多面四層。每多一種「集合」就多一層。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "short",
+     "answer": "4",
+     "verify": "auto",
+     "hints": {
+      "H1": "Point 一層。",
+      "H2": "LineString 是「點的陣列」，所以多一層。",
+      "H3": "Polygon 是「環的陣列」，環是「點的陣列」。",
+      "H4": "MultiPolygon 又是「Polygon 的陣列」。",
+      "H5": "答案：4（例：[[[[0,0],[1,0],[1,1],[0,0]]]]）"
+     }
+    },
+    {
+     "id": "gis-leaf-01",
+     "title": "Leaflet 與 GeoJSON 的順序",
+     "qtype": "definition",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "leaflet"
+     ],
+     "skills": [
+      "GIS.GEOJSON.LEAFLET.ORDER"
+     ],
+     "prompt": "GeoJSON 裡 阿里山車站 是 [120.805, 23.511]。用 Leaflet 的 L.marker 放同一個位置，要寫成？",
+     "explain": "GeoJSON 是 [經度, 緯度]，Leaflet 的 L.marker 是 [緯度, 經度]。L.geoJSON 會自動幫你轉。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "L.marker([120.805, 23.511])",
+      "L.marker(23.511 120.805)",
+      "L.marker({lon: 120.805})",
+      "L.marker([23.511, 120.805])"
+     ],
+     "answer": 3,
+     "hints": {
+      "H1": "Leaflet 和 GeoJSON 的順序不一樣。",
+      "H2": "Leaflet 習慣「緯度, 經度」。",
+      "H3": "把 GeoJSON 的兩個數字對調。",
+      "H4": "L.geoJSON 會自動轉，但 L.marker 不會。",
+      "H5": "答案：L.marker([23.511, 120.805])"
+     }
+    },
+    {
+     "id": "gis-leaf-02",
+     "title": "Leaflet 與 GeoJSON 的順序",
+     "qtype": "definition",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "leaflet"
+     ],
+     "skills": [
+      "GIS.GEOJSON.LEAFLET.ORDER"
+     ],
+     "prompt": "GeoJSON 裡 花蓮火車站 是 [121.601, 23.977]。用 Leaflet 的 L.marker 放同一個位置，要寫成？",
+     "explain": "GeoJSON 是 [經度, 緯度]，Leaflet 的 L.marker 是 [緯度, 經度]。L.geoJSON 會自動幫你轉。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "L.marker([121.601, 23.977])",
+      "L.marker(23.977 121.601)",
+      "L.marker([23.977, 121.601])",
+      "L.marker({lon: 121.601})"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "Leaflet 和 GeoJSON 的順序不一樣。",
+      "H2": "Leaflet 習慣「緯度, 經度」。",
+      "H3": "把 GeoJSON 的兩個數字對調。",
+      "H4": "L.geoJSON 會自動轉，但 L.marker 不會。",
+      "H5": "答案：L.marker([23.977, 121.601])"
+     }
+    },
+    {
+     "id": "gis-leaf-03",
+     "title": "Leaflet 與 GeoJSON 的順序",
+     "qtype": "definition",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "leaflet"
+     ],
+     "skills": [
+      "GIS.GEOJSON.LEAFLET.ORDER"
+     ],
+     "prompt": "GeoJSON 裡 澎湖馬公 是 [119.566, 23.571]。用 Leaflet 的 L.marker 放同一個位置，要寫成？",
+     "explain": "GeoJSON 是 [經度, 緯度]，Leaflet 的 L.marker 是 [緯度, 經度]。L.geoJSON 會自動幫你轉。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "L.marker({lon: 119.566})",
+      "L.marker([23.571, 119.566])",
+      "L.marker(23.571 119.566)",
+      "L.marker([119.566, 23.571])"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "Leaflet 和 GeoJSON 的順序不一樣。",
+      "H2": "Leaflet 習慣「緯度, 經度」。",
+      "H3": "把 GeoJSON 的兩個數字對調。",
+      "H4": "L.geoJSON 會自動轉，但 L.marker 不會。",
+      "H5": "答案：L.marker([23.571, 119.566])"
+     }
+    },
+    {
+     "id": "gis-leaf-04",
+     "title": "Leaflet 與 GeoJSON 的順序",
+     "qtype": "definition",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "leaflet"
+     ],
+     "skills": [
+      "GIS.GEOJSON.LEAFLET.ORDER"
+     ],
+     "prompt": "GeoJSON 裡 台中車站 是 [120.685, 24.137]。用 Leaflet 的 L.marker 放同一個位置，要寫成？",
+     "explain": "GeoJSON 是 [經度, 緯度]，Leaflet 的 L.marker 是 [緯度, 經度]。L.geoJSON 會自動幫你轉。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [],
+     "type": "quiz",
+     "format": "choice",
+     "options": [
+      "L.marker({lon: 120.685})",
+      "L.marker([120.685, 24.137])",
+      "L.marker(24.137 120.685)",
+      "L.marker([24.137, 120.685])"
+     ],
+     "answer": 3,
+     "hints": {
+      "H1": "Leaflet 和 GeoJSON 的順序不一樣。",
+      "H2": "Leaflet 習慣「緯度, 經度」。",
+      "H3": "把 GeoJSON 的兩個數字對調。",
+      "H4": "L.geoJSON 會自動轉，但 L.marker 不會。",
+      "H5": "答案：L.marker([24.137, 120.685])"
+     }
+    },
+    {
+     "id": "gis-pick-01",
+     "title": "寫函式 lonOf",
+     "qtype": "coding_scratch",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "function"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FEATURE.READ"
+     ],
+     "prompt": "寫函式 lonOf(f)，f 是一個 Point Feature，回傳它的經度。",
+     "explain": "依 GeoJSON 結構取值：f.geometry.coordinates[0]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [
+      {
+       "kind": "fn",
+       "call": "lonOf({\"type\":\"Feature\",\"properties\":{\"name\":\"營火\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.463,22.526]}})",
+       "expect": 121.463
+      },
+      {
+       "kind": "fn",
+       "call": "lonOf({\"type\":\"Feature\",\"properties\":{\"name\":\"B站\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[120.44,23.392]}})",
+       "expect": 120.44
+      },
+      {
+       "kind": "fn",
+       "call": "lonOf({\"type\":\"Feature\",\"properties\":{\"name\":\"A站\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[120.275,24.779]}})",
+       "expect": 120.275
+      }
+     ],
+     "type": "code",
+     "lang": "js",
+     "format": "code",
+     "starter": "function lonOf(f){\n  \n}",
+     "hints": {
+      "H1": "函式要用 return 把值送出去。",
+      "H2": "f 是 Feature，幾何資料在 f.geometry 裡。",
+      "H3": "座標在 geometry.coordinates；屬性在 properties。",
+      "H4": "f.geometry.coordinates[0]",
+      "H5": "完整答案：\nfunction lonOf(f){ return f.geometry.coordinates[0]; }"
+     }
+    },
+    {
+     "id": "gis-pick-02",
+     "title": "寫函式 latOf",
+     "qtype": "coding_scratch",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "function"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FEATURE.READ"
+     ],
+     "prompt": "寫函式 latOf(f)，f 是一個 Point Feature，回傳它的緯度。",
+     "explain": "依 GeoJSON 結構取值：f.geometry.coordinates[1]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [
+      {
+       "kind": "fn",
+       "call": "latOf({\"type\":\"Feature\",\"properties\":{\"name\":\"B站\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.216,22.554]}})",
+       "expect": 22.554
+      },
+      {
+       "kind": "fn",
+       "call": "latOf({\"type\":\"Feature\",\"properties\":{\"name\":\"B站\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.892,22.586]}})",
+       "expect": 22.586
+      },
+      {
+       "kind": "fn",
+       "call": "latOf({\"type\":\"Feature\",\"properties\":{\"name\":\"水塔\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.929,22.644]}})",
+       "expect": 22.644
+      }
+     ],
+     "type": "code",
+     "lang": "js",
+     "format": "code",
+     "starter": "function latOf(f){\n  \n}",
+     "hints": {
+      "H1": "函式要用 return 把值送出去。",
+      "H2": "f 是 Feature，幾何資料在 f.geometry 裡。",
+      "H3": "座標在 geometry.coordinates；屬性在 properties。",
+      "H4": "f.geometry.coordinates[1]",
+      "H5": "完整答案：\nfunction latOf(f){ return f.geometry.coordinates[1]; }"
+     }
+    },
+    {
+     "id": "gis-pick-03",
+     "title": "寫函式 nameOf",
+     "qtype": "coding_scratch",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "geojson",
+      "function"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FEATURE.READ"
+     ],
+     "prompt": "寫函式 nameOf(f)，f 是一個 Point Feature，回傳它的properties 裡的 name。",
+     "explain": "依 GeoJSON 結構取值：f.properties.name。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [
+      {
+       "kind": "fn",
+       "call": "nameOf({\"type\":\"Feature\",\"properties\":{\"name\":\"營火\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.272,22.374]}})",
+       "expect": "營火"
+      },
+      {
+       "kind": "fn",
+       "call": "nameOf({\"type\":\"Feature\",\"properties\":{\"name\":\"營火\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.394,22.092]}})",
+       "expect": "營火"
+      },
+      {
+       "kind": "fn",
+       "call": "nameOf({\"type\":\"Feature\",\"properties\":{\"name\":\"B站\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.551,22.476]}})",
+       "expect": "B站"
+      }
+     ],
+     "type": "code",
+     "lang": "js",
+     "format": "code",
+     "starter": "function nameOf(f){\n  \n}",
+     "hints": {
+      "H1": "函式要用 return 把值送出去。",
+      "H2": "f 是 Feature，幾何資料在 f.geometry 裡。",
+      "H3": "座標在 geometry.coordinates；屬性在 properties。",
+      "H4": "f.properties.name",
+      "H5": "完整答案：\nfunction nameOf(f){ return f.properties.name; }"
+     }
+    },
+    {
+     "id": "gis-count-01",
+     "title": "寫函式 countAbove",
+     "qtype": "coding_scratch",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "寫函式 countAbove(fc, t)：fc 是 FeatureCollection，回傳 properties.height 大於 t 的 feature 有幾個。",
+     "explain": "filter 篩選後用 length 計數。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"height\":6}},{\"properties\":{\"height\":7}},{\"properties\":{\"height\":14}},{\"properties\":{\"height\":2}},{\"properties\":{\"height\":13}}]}, 6)",
+       "expect": 3
+      },
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"height\":15}},{\"properties\":{\"height\":7}},{\"properties\":{\"height\":4}}]}, 9)",
+       "expect": 1
+      },
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"height\":20}},{\"properties\":{\"height\":14}},{\"properties\":{\"height\":10}},{\"properties\":{\"height\":14}},{\"properties\":{\"height\":19}}]}, 10)",
+       "expect": 4
+      }
+     ],
+     "type": "code",
+     "lang": "js",
+     "format": "code",
+     "starter": "function countAbove(fc, t){\n  \n}",
+     "hints": {
+      "H1": "fc.features 是陣列。",
+      "H2": "陣列的 filter 可以留下條件成立的。",
+      "H3": "filter(f => f.properties.height > t)",
+      "H4": "最後取 .length。",
+      "H5": "完整答案：\nfunction countAbove(fc, t){ return fc.features.filter(f => f.properties.height > t).length; }"
+     }
+    },
+    {
+     "id": "gis-count-02",
+     "title": "寫函式 countAbove",
+     "qtype": "coding_scratch",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "寫函式 countAbove(fc, t)：fc 是 FeatureCollection，回傳 properties.people 大於 t 的 feature 有幾個。",
+     "explain": "filter 篩選後用 length 計數。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"people\":1}},{\"properties\":{\"people\":11}},{\"properties\":{\"people\":20}},{\"properties\":{\"people\":5}}]}, 7)",
+       "expect": 2
+      },
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"people\":14}},{\"properties\":{\"people\":19}},{\"properties\":{\"people\":16}},{\"properties\":{\"people\":3}}]}, 7)",
+       "expect": 3
+      },
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"people\":18}},{\"properties\":{\"people\":12}},{\"properties\":{\"people\":13}},{\"properties\":{\"people\":3}}]}, 10)",
+       "expect": 3
+      }
+     ],
+     "type": "code",
+     "lang": "js",
+     "format": "code",
+     "starter": "function countAbove(fc, t){\n  \n}",
+     "hints": {
+      "H1": "fc.features 是陣列。",
+      "H2": "陣列的 filter 可以留下條件成立的。",
+      "H3": "filter(f => f.properties.people > t)",
+      "H4": "最後取 .length。",
+      "H5": "完整答案：\nfunction countAbove(fc, t){ return fc.features.filter(f => f.properties.people > t).length; }"
+     }
+    },
+    {
+     "id": "gis-count-03",
+     "title": "寫函式 countAbove",
+     "qtype": "coding_scratch",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "filter"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.FILTER"
+     ],
+     "prompt": "寫函式 countAbove(fc, t)：fc 是 FeatureCollection，回傳 properties.depth 大於 t 的 feature 有幾個。",
+     "explain": "filter 篩選後用 length 計數。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"depth\":11}},{\"properties\":{\"depth\":4}},{\"properties\":{\"depth\":1}}]}, 7)",
+       "expect": 1
+      },
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"depth\":2}},{\"properties\":{\"depth\":2}},{\"properties\":{\"depth\":9}},{\"properties\":{\"depth\":1}},{\"properties\":{\"depth\":5}}]}, 10)",
+       "expect": 0
+      },
+      {
+       "kind": "fn",
+       "call": "countAbove({\"features\":[{\"properties\":{\"depth\":1}},{\"properties\":{\"depth\":17}},{\"properties\":{\"depth\":18}},{\"properties\":{\"depth\":8}}]}, 10)",
+       "expect": 2
+      }
+     ],
+     "type": "code",
+     "lang": "js",
+     "format": "code",
+     "starter": "function countAbove(fc, t){\n  \n}",
+     "hints": {
+      "H1": "fc.features 是陣列。",
+      "H2": "陣列的 filter 可以留下條件成立的。",
+      "H3": "filter(f => f.properties.depth > t)",
+      "H4": "最後取 .length。",
+      "H5": "完整答案：\nfunction countAbove(fc, t){ return fc.features.filter(f => f.properties.depth > t).length; }"
+     }
+    },
+    {
+     "id": "gis-make-01",
+     "title": "寫函式 makePoint",
+     "qtype": "coding_scratch",
+     "difficulty": 3,
+     "tags": [
+      "gis",
+      "geojson",
+      "feature"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FEATURE.MAKE"
+     ],
+     "prompt": "寫函式 makePoint(lon, lat, name)，回傳一個 GeoJSON Feature（Point）。鍵的順序請是 type、properties、geometry；geometry 裡是 type、coordinates。",
+     "explain": "Feature 有 type、properties、geometry；Point 的 coordinates 是 [lon, lat]。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [
+      {
+       "kind": "fn",
+       "call": "JSON.stringify(makePoint(121.5, 25.03, \"台北\"))",
+       "expect": "{\"type\":\"Feature\",\"properties\":{\"name\":\"台北\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.5,25.03]}}"
+      },
+      {
+       "kind": "fn",
+       "call": "JSON.stringify(makePoint(120.3, 22.6, \"高雄\"))",
+       "expect": "{\"type\":\"Feature\",\"properties\":{\"name\":\"高雄\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[120.3,22.6]}}"
+      }
+     ],
+     "type": "code",
+     "lang": "js",
+     "format": "code",
+     "starter": "function makePoint(lon, lat, name){\n  \n}",
+     "hints": {
+      "H1": "回傳一個物件。",
+      "H2": "外層 type 是 \"Feature\"。",
+      "H3": "properties 放 name；geometry 放 type 與 coordinates。",
+      "H4": "coordinates 是 [lon, lat]，經度在前。",
+      "H5": "完整答案：\nfunction makePoint(lon, lat, name){ return { type: \"Feature\", properties: { name: name }, geometry: { type: \"Point\", coordinates: [lon, lat] } }; }"
+     }
+    },
+    {
+     "id": "gis-make-02",
+     "title": "寫函式 names",
+     "qtype": "coding_scratch",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "geojson",
+      "map"
+     ],
+     "skills": [
+      "GIS.GEOJSON.FC.MAP"
+     ],
+     "prompt": "寫函式 names(fc)：fc 是 FeatureCollection，回傳所有 feature 的 properties.name 組成的陣列（順序不變）。",
+     "explain": "map 把每個 feature 轉成它的 name。",
+     "version": 1,
+     "review": "draft-ai",
+     "origin": "generated",
+     "tests": [
+      {
+       "kind": "fn",
+       "call": "names({\"features\":[{\"properties\":{\"name\":\"水塔\"}},{\"properties\":{\"name\":\"碼頭\"}}]}).join(\",\")",
+       "expect": "水塔,碼頭"
+      },
+      {
+       "kind": "fn",
+       "call": "names({\"features\":[{\"properties\":{\"name\":\"礦坑\"}},{\"properties\":{\"name\":\"森林\"}},{\"properties\":{\"name\":\"石橋\"}},{\"properties\":{\"name\":\"碼頭\"}}]}).join(\",\")",
+       "expect": "礦坑,森林,石橋,碼頭"
+      },
+      {
+       "kind": "fn",
+       "call": "names({\"features\":[{\"properties\":{\"name\":\"水塔\"}},{\"properties\":{\"name\":\"碼頭\"}},{\"properties\":{\"name\":\"礦坑\"}}]}).join(\",\")",
+       "expect": "水塔,碼頭,礦坑"
+      }
+     ],
+     "type": "code",
+     "lang": "js",
+     "format": "code",
+     "starter": "function names(fc){\n  \n}",
+     "hints": {
+      "H1": "要把每個 feature 變成一個值。",
+      "H2": "陣列的 map 做這件事。",
+      "H3": "map(f => f.properties.name)",
+      "H4": "別忘了 return。",
+      "H5": "完整答案：\nfunction names(fc){ return fc.features.map(f => f.properties.name); }"
+     }
+    }
+   ]
+  }
+ ]
+}

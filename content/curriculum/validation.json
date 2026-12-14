@@ -1,0 +1,779 @@
+{
+ "at": "2026-12-13T16:59:51.911Z",
+ "validator": "tools/curriculum/validate.mjs",
+ "note": "自動檢查只確認結構、來源、答案一致性、案例、提示洩漏與重複；不證明教學內容正確。案例與活動由同一個 AI 撰寫，不是獨立驗證。",
+ "packs": {
+  "fc017-pack-01": {
+   "fc17-seq-stock-flow": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "可接受 2 種排法（請人工確認每一種都合理）",
+     "範圍說明：教學模擬：stock.php、db.php 與 goods 資料表是為這個活動寫的固定範例，遊戲裡沒有真的 PHP 或 …"
+    ],
+    "hash": "99b3334c5e530602"
+   },
+   "fc17-seq-async-console": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "可接受 2 種排法（請人工確認每一種都合理）",
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立",
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "0324910d5c934673"
+   },
+   "fc17-seq-php-request": {
+    "errors": [],
+    "warnings": [],
+    "flags": [],
+    "hash": "1c38752a7cf2283a"
+   },
+   "fc17-seq-php-db-steps": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "可接受 2 種排法（請人工確認每一種都合理）",
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "e77093d4b45b54b2"
+   },
+   "fc17-seq-leaflet-popup": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立"
+    ],
+    "hash": "8f7f9a67345ca29b"
+   },
+   "fc17-seq-sql-clauses": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "3c2e05ddafd8f434"
+   },
+   "fc17-arch-webgis-files": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "cbe78f293c18d91e"
+   },
+   "fc17-arch-stock-files": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：教學模擬，檔名為本活動自訂。…"
+    ],
+    "hash": "0401bd7c30448a5f"
+   },
+   "fc17-arch-change-request": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：教學模擬：goods 是本活動包固定的 8 筆範例資料（取自阿禾收購價表的基本價後固定下來），不是遊戲裡的實際經濟；遊戲…"
+    ],
+    "hash": "b9798475ad426aa1"
+   },
+   "fc17-arch-where-runs": {
+    "errors": [],
+    "warnings": [],
+    "flags": [],
+    "hash": "c86992e50055a76c"
+   },
+   "fc17-arch-proxy": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "8129e5f07d3435a4"
+   },
+   "fc17-arch-who-draws": {
+    "errors": [],
+    "warnings": [],
+    "flags": [],
+    "hash": "3531842781f381b0"
+   },
+   "fc17-con-get-post": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立"
+    ],
+    "hash": "c7e6449fa0b46e26"
+   },
+   "fc17-con-json-geojson": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：依 GeoJSON 規格 RFC 7946 核對：每個 GeoJSON 物件都有 type（§3）；Geometry 有…"
+    ],
+    "hash": "53a703cfa92ce108"
+   },
+   "fc17-con-browser-memory": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：課程材料沒有教瀏覽器端的 localStorage，所以這題只談「瀏覽器記憶體」和「伺服器上的檔案／資料庫」。…",
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "543a226fc8ddaac6"
+   },
+   "fc17-con-pk-fk": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：W08 講義教主鍵與 JOIN；「外鍵」這個名詞在課程材料裡沒有出現，題目用「指向另一張表主鍵的欄位」描述。…"
+    ],
+    "hash": "90834c7c1d77de06"
+   },
+   "fc17-con-crs": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "36e39aa731365bb6"
+   },
+   "fc17-trace-mineral-popup": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：改編自 W06 練習第 9 題（機場捷運站有 name、台北捷運站的欄位叫「中文站名」）。課程用 OpenLayers …",
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "7e298c5074c21b63"
+   },
+   "fc17-transfer-popup-schemas": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：這是「諾拉的礦物資訊圖」的遷移題：概念相同，但資料和欄位都是新的，答案不能從礦物題照抄。兩份資料都是虛構的教學範例，座標…"
+    ],
+    "hash": "efb0a75f3ddb9632"
+   },
+   "fc17-transfer-popup-schemas-2": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：「諾拉的礦物資訊圖」的第二個遷移題，給看過第一題參考答案、想再驗證一次的人。資料與欄位都是新的；資料是虛構的教學範例，座…"
+    ],
+    "hash": "2b30b400055b8c20"
+   },
+   "fc17-transfer-sql-result": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立",
+     "範圍說明：「阿禾的庫存查詢網頁」的遷移題：概念和庫存查詢相同，但資料表、條件與排序方向都是新的。教學模擬，遊戲裡沒有真的 PHP …"
+    ],
+    "hash": "4e39bbde43d3ae2c"
+   },
+   "fc17-transfer-sql-result-2": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：「阿禾的庫存查詢網頁」的第二個遷移題，給看過前一題參考答案、想再驗證一次的人。教學模擬；資料是虛構的。…"
+    ],
+    "hash": "723e8ec9cb589ba6"
+   },
+   "fc17-debug-param-name": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "範圍說明：教學模擬：goods 是本活動包固定的 8 筆範例資料（取自阿禾收購價表的基本價後固定下來），不是遊戲裡的實際經濟；遊戲…"
+    ],
+    "hash": "3a934aa09c2fb043"
+   },
+   "fc17-debug-json-header": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立",
+     "改編自課程材料：請對照來源確認沒有改錯原意"
+    ],
+    "hash": "ff593f709631f20f"
+   },
+   "fc17-trace-sql-result": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立",
+     "範圍說明：教學模擬：goods 是本活動包固定的 8 筆範例資料（取自阿禾收購價表的基本價後固定下來），不是遊戲裡的實際經濟；遊戲…"
+    ],
+    "hash": "33ee4a949dded84c"
+   },
+   "fc17-debug-no-update": {
+    "errors": [],
+    "warnings": [],
+    "flags": [],
+    "hash": "d54c58ed2b9a587c"
+   },
+   "fc17-syn-php-get": {
+    "errors": [],
+    "warnings": [],
+    "flags": [],
+    "hash": "53f9fda0f7d9482f"
+   },
+   "fc17-syn-jq-ajax": {
+    "errors": [],
+    "warnings": [],
+    "flags": [],
+    "hash": "dc95a64e61db1610"
+   },
+   "fc17-design-mineral-site": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "提到特定版本的行為，請確認",
+     "範圍說明：接受多種合理架構：每一部分只要求「必要元件」，其他合理選項可以多選；明顯錯誤的選項才會扣分。文字說明欄只存在你的瀏覽器裡…"
+    ],
+    "hash": "1cfc9e2437f75516"
+   }
+  },
+  "hw9-imported": {
+   "w01-practice-web-basics#q-731f8d6e": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "49b2e6c969812c94"
+   },
+   "w01-practice-web-basics#q-27ce63e2": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "3bd308df97972612"
+   },
+   "w01-practice-web-basics#q-562a3542": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "1a7bcc1bcf36542d"
+   },
+   "w01-practice-web-basics#q-fcb2a064": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "9587573de6d1c628"
+   },
+   "w01-practice-web-basics#q-8c5d9216": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "f9d094d08d6b1057"
+   },
+   "w01-practice-web-basics#q-6493d9ea": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "af0ed77ca716c297"
+   },
+   "w01-practice-web-basics#q-c4122f00": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "ff15ea0d45b31832"
+   },
+   "w01-practice-web-basics#q-dd84ddd1": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "3d7f185ed9af6ea7"
+   },
+   "w02-practice-javascript#q-c0fcb2ad": {
+    "errors": [],
+    "warnings": [
+     "題幹和既有題庫 bk-J024 很像（1.00）"
+    ],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "be6d827fd140db40"
+   },
+   "w02-practice-javascript#q-218227e8": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "aabc126d29a242d9"
+   },
+   "w02-practice-javascript#q-19bd3137": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "20e878801fc43d0e"
+   },
+   "w02-practice-javascript#q-56449562": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "c9c33cc93c0319a3"
+   },
+   "w02-practice-javascript#q-8ff8b5f5": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立",
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "dbc3336c6667618a"
+   },
+   "w02-practice-javascript#q-93380226": {
+    "errors": [],
+    "warnings": [
+     "題幹和既有題庫 bk-J069 很像（0.82）"
+    ],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "af5464597616c556"
+   },
+   "w02-practice-javascript#q-e9f4ae54": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "0f9d9c843b0d14e0"
+   },
+   "w02-practice-javascript#q-a62932fd": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "d8ad8aeba2be8e18"
+   },
+   "w03-practice-jquery#q-47cbea80": {
+    "errors": [],
+    "warnings": [
+     "題幹和既有題庫 bk-Q006 很像（0.84）"
+    ],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "703df43aac181b89"
+   },
+   "w03-practice-jquery#q-9ec6ea1e": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "d45ccdc77013fd88"
+   },
+   "w03-practice-jquery#q-f9d8e552": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "9f8f1efb490ae238"
+   },
+   "w03-practice-jquery#q-33160679": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "b9203b86a3329c02"
+   },
+   "w03-practice-jquery#q-dfc7c965": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "7bad4fd1d9f0a0db"
+   },
+   "w03-practice-jquery#q-4c4d8162": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "490d6951b9f2c672"
+   },
+   "w03-practice-jquery#q-6d5e7728": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "10784f0bf9a8144d"
+   },
+   "w03-practice-jquery#q-52586668": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "80bf9ba254726fe0"
+   },
+   "w04-practice-gis-data#q-5ca3e5b6": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "417e9974af65b27c"
+   },
+   "w04-practice-gis-data#q-47ea5c95": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "0feb12fbb66f2fcd"
+   },
+   "w04-practice-gis-data#q-3cf3ca20": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "0a707e14aabbe5ac"
+   },
+   "w04-practice-gis-data#q-80e713e1": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "8ac4640083bf05e4"
+   },
+   "w04-practice-gis-data#q-0afea316": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "517909b707c25f5a"
+   },
+   "w04-practice-gis-data#q-35602b64": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "71a0d129c9b8416a"
+   },
+   "w04-practice-gis-data#q-8ad716bd": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "fe7f3eb53b9268f5"
+   },
+   "w04-practice-gis-data#q-444d4787": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "5fd490fb5908ab3f"
+   },
+   "w05-practice-openlayers-basics#q-f61cb120": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "f8004b4228d8c3ed"
+   },
+   "w05-practice-openlayers-basics#q-ea2b82dc": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "2e2a9886383fb6ee"
+   },
+   "w05-practice-openlayers-basics#q-34d701bd": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "27a32aa5eb9a1c5d"
+   },
+   "w05-practice-openlayers-basics#q-2a6bc0d3": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "46d6a3557c790f43"
+   },
+   "w05-practice-openlayers-basics#q-cd5ae02a": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "41d7110d2589d6a5"
+   },
+   "w05-practice-openlayers-basics#q-620d8c0c": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "c10055f771504e66"
+   },
+   "w05-practice-openlayers-basics#q-41abafbc": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "c2e1c159c932ea83"
+   },
+   "w05-practice-openlayers-basics#q-92a63ff0": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "3c6abf92430cc82d"
+   },
+   "w06-practice-openlayers-framework#q-438eb4ea": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "68d4e10f6dcf2b6c"
+   },
+   "w06-practice-openlayers-framework#q-547db5a9": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "c58273220c3d43f2"
+   },
+   "w06-practice-openlayers-framework#q-e319f8a2": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "890ae5a95c833522"
+   },
+   "w06-practice-openlayers-framework#q-6f202a67": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "e3d5bd8262d6d8bb"
+   },
+   "w06-practice-openlayers-framework#q-519d925c": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "41d09ac338a1537f"
+   },
+   "w06-practice-openlayers-framework#q-9bd12f84": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立",
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "df694232b5fbd687"
+   },
+   "w06-practice-openlayers-framework#q-af816e6f": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "b216fcf9edeb3c31"
+   },
+   "w06-practice-openlayers-framework#q-5b3cf1fc": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "c5066c76d6eb9959"
+   },
+   "w06-practice-openlayers-framework#q-44a4ddef": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "c9172274234ad624"
+   },
+   "w06-practice-openlayers-framework#q-d756b4bd": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "75f302bb7732eebe"
+   },
+   "w07-practice-php-basics#q-3525e202": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "346f619af66446f3"
+   },
+   "w07-practice-php-basics#q-58a43794": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "提到特定版本的行為，請確認",
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "7a917e3eaa5b7fcd"
+   },
+   "w07-practice-php-basics#q-dcfebc9d": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "5f8a06403fe0eda5"
+   },
+   "w07-practice-php-basics#q-5af3dc33": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "cac5ecd07a04cd66"
+   },
+   "w07-practice-php-basics#q-9e5d6881": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "553b69b506e6636e"
+   },
+   "w07-practice-php-basics#q-ad6f5551": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "6a94ca4cde6c9960"
+   },
+   "w07-practice-php-basics#q-8ae6d749": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "f0521f4a7e88dd75"
+   },
+   "w07-practice-php-basics#q-07dc25bf": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "6d2c0e44f7e8aca3"
+   },
+   "w08-practice-spatial-database#q-b6581545": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "7445c963a232a862"
+   },
+   "w08-practice-spatial-database#q-0b95258b": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "47b00d28cbe2dc09"
+   },
+   "w08-practice-spatial-database#q-053f9450": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "含有絕對語氣（一定／絕對／永遠…），請確認是否在所有情況下都成立",
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "88b26015455153e6"
+   },
+   "w08-practice-spatial-database#q-b9306d91": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "56b7a07a1ae70538"
+   },
+   "w08-practice-spatial-database#q-40a87cfa": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "2b6770c0d8b87bea"
+   },
+   "w08-practice-spatial-database#q-35918344": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "78c396f84a595fb5"
+   },
+   "w08-practice-spatial-database#q-17ee517a": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "2d816911b6e52d54"
+   },
+   "w08-practice-spatial-database#q-377c7fef": {
+    "errors": [],
+    "warnings": [],
+    "flags": [
+     "課程原題：答案與解說照網站原文，請人工確認答案正確"
+    ],
+    "hash": "ce0ca28ebbf99c22"
+   }
+  }
+ }
+}

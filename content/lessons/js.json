@@ -1,0 +1,581 @@
+{
+ "id": "js",
+ "title": "JavaScript",
+ "date": "2026-10-15",
+ "pdf": "JavaScript",
+ "pages": 48,
+ "packs": [
+  "javascript-1"
+ ],
+ "cards": [
+  {
+   "page": 1,
+   "title": "Web Geographic Information Syste",
+   "points": [
+    "JavaScript Dr. Chiao-Ling Kuo, Associate Professor",
+    "Dept. of Geography, National Taiwan University",
+    "Oct. 15, 2026"
+   ],
+   "qs": []
+  },
+  {
+   "page": 2,
+   "title": "Introduction to JavaScript",
+   "points": [
+    "Ch13-Ch15",
+    "JavaScript is a client-side programming language that runs",
+    "entirely inside the web browser.",
+    "JavaScript can change HTML content, attribute values, styles (CSS), etc.",
+    "JavaScript can access and change all the elements of an HTML document",
+    "with the HTML DOM (Document Object Model) and the BOM (Browser"
+   ],
+   "qs": [
+    "bk-J001"
+   ]
+  },
+  {
+   "page": 3,
+   "title": "HTML DOM(Document Object Model)",
+   "points": [
+    "When a web page is loaded, the browser creates a DOM."
+   ],
+   "qs": [
+    "bk-J002"
+   ]
+  },
+  {
+   "page": 4,
+   "title": "HTML DOM(Document Object Model)",
+   "points": [
+    "When a web page is loaded, the browser creates a DOM."
+   ],
+   "qs": [
+    "bk-J005",
+    "bk-J006",
+    "bk-J010",
+    "bk-J011"
+   ]
+  },
+  {
+   "page": 5,
+   "title": "HTML DOM(Document Object Model)",
+   "points": [
+    "When a web page is loaded, the browser creates a DOM."
+   ],
+   "qs": []
+  },
+  {
+   "page": 6,
+   "title": "Browser BOM (Browser Object Model) (for reference)",
+   "points": [
+    "The window object is supported by all browsers. It represents",
+    "e.g., window.document.getElementById(\"abc\");",
+    "the browser's window.",
+    "document: contains all HTML elements of the",
+    "current page.",
+    "window.location.hostname;"
+   ],
+   "qs": [
+    "bk-J003",
+    "bk-J004"
+   ]
+  },
+  {
+   "page": 7,
+   "title": "Introduction to JavaScript",
+   "points": [
+    "JavaScript is a client-side programming language that runs",
+    "entirely inside the web browser.",
+    "JavaScript can change HTML content, attribute values, styles (CSS), etc.",
+    "How to use",
+    "<script>…</script> (script code or an external file)",
+    "File extension: *.js (while using it as external file)"
+   ],
+   "qs": [
+    "bk-J007"
+   ]
+  },
+  {
+   "page": 8,
+   "title": "Examples of JavaScript and How to write…",
+   "points": [
+    "js_start.html",
+    "Three ways to have",
+    "JavaScript code",
+    "in <head>",
+    "external file in <head>",
+    "in <body>"
+   ],
+   "qs": [
+    "bk-J008",
+    "bk-J009"
+   ]
+  },
+  {
+   "page": 9,
+   "title": "JavaScript Variables",
+   "points": [
+    "Variables are declared by the \"var\",\"let\", \"const\" keyword,",
+    "var is used in 1998~2015, let and const are used since 2015.",
+    "const variables are not changeable.",
+    "For let keyword:",
+    "e.g., let x=10;",
+    "Variables declared with let have Block Scope"
+   ],
+   "qs": [
+    "bk-J013",
+    "bk-J014",
+    "bk-J015",
+    "bk-J016"
+   ]
+  },
+  {
+   "page": 10,
+   "title": "JavaScript Reserved Words",
+   "points": [
+    "(Words marked with* are new",
+    "in ECMAScript 5 and 6,",
+    "js_reserved.asp)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 11,
+   "title": "JavaScript Data types",
+   "points": [
+    "JavaScript variables can hold many data types",
+    "Undefined, numbers, strings, objects, functions, etc.",
+    "js_dataType.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 12,
+   "title": "JavaScript Data types",
+   "points": [
+    "JavaScript variables can hold many data types",
+    "Undefined, numbers, strings, objects, functions, etc.",
+    "The typeof operator",
+    "is used to find the data type of variables",
+    "empty of a string is not equal to undefined",
+    "Undefined is not equal to null"
+   ],
+   "qs": [
+    "bk-J022",
+    "bk-J023",
+    "bk-J024",
+    "bk-J027"
+   ]
+  },
+  {
+   "page": 13,
+   "title": "JavaScript Data types",
+   "points": [
+    "js_dataType_typeof.html",
+    "JavaScript variables can hold many data types",
+    "Undefined, numbers, strings, objects, and etc.",
+    "The typeof operator",
+    "is used to find the data type of variables",
+    "empty of a string is not equal to undefined"
+   ],
+   "qs": [
+    "bk-J025",
+    "bk-J026"
+   ]
+  },
+  {
+   "page": 14,
+   "title": "JavaScript Operators",
+   "points": [
+    "Ch14",
+    "Arithmetic Operators",
+    "Assignment Operators",
+    "Practice: https://www.w3schools.com/js/tryit.asp?filename=tryjs_oper_equal"
+   ],
+   "qs": [
+    "bk-J029",
+    "bk-J030",
+    "bk-J033"
+   ]
+  },
+  {
+   "page": 15,
+   "title": "JavaScript Operators",
+   "points": [
+    "Ch14",
+    "Comparison Operators",
+    "Logical Operators"
+   ],
+   "qs": [
+    "bk-J031",
+    "bk-J032",
+    "bk-J034"
+   ]
+  },
+  {
+   "page": 16,
+   "title": "JavaScript Array",
+   "points": [
+    "Arrays are used to store multiple values in a single variable",
+    "Syntax",
+    "let array_name = [item1, item2, ...];",
+    "let array_name = new Array(item1, item2, ...);",
+    "let array_name = Array(item1, item2, ...);",
+    "e.g.,"
+   ],
+   "qs": []
+  },
+  {
+   "page": 17,
+   "title": "JavaScript Array",
+   "points": [
+    "Access",
+    "access an element by referring to the index number. Index number starts",
+    "e.g., let x=tArray[0]",
+    "Method",
+    "Get length of an array: array_name.length",
+    "Add an item to an array: array_name.push(item)"
+   ],
+   "qs": [
+    "bk-J035",
+    "bk-J036",
+    "bk-J037",
+    "bk-J038"
+   ]
+  },
+  {
+   "page": 18,
+   "title": "JavaScript Array",
+   "points": [
+    "js_array.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 19,
+   "title": "JavaScript Array",
+   "points": [
+    "js_array.html"
+   ],
+   "qs": [
+    "bk-J041",
+    "bk-J042",
+    "bk-J044"
+   ]
+  },
+  {
+   "page": 20,
+   "title": "JavaScript Conditions- if else and else if",
+   "points": [
+    "Conditional statements are used to perform different actions",
+    "based on different conditions.",
+    "Syntax",
+    "if (condition1) {",
+    "block of code to be executed if condition1 is true",
+    "} else if (condition2) {"
+   ],
+   "qs": [
+    "bk-J047",
+    "bk-J049",
+    "bk-J050"
+   ]
+  },
+  {
+   "page": 21,
+   "title": "JavaScript Conditions- if else and else if",
+   "points": [
+    "js_ifelse.html"
+   ],
+   "qs": [
+    "bk-J048"
+   ]
+  },
+  {
+   "page": 22,
+   "title": "JavaScript For Loop",
+   "points": [
+    "You can repeatedly do something via for loop",
+    "Syntax",
+    "for (statement 1; statement 2; statement 3)",
+    "code block to be executed",
+    "Statement 1 is executed (one time) before the execution of the code block.",
+    "Statement 2 defines the condition for executing the code block."
+   ],
+   "qs": [
+    "bk-J051",
+    "bk-J052",
+    "bk-J054"
+   ]
+  },
+  {
+   "page": 23,
+   "title": "JavaScript For Loop",
+   "points": [
+    "js_for.html"
+   ],
+   "qs": [
+    "bk-J053"
+   ]
+  },
+  {
+   "page": 24,
+   "title": "JavaScript While Loop/ Do While Loop",
+   "points": [
+    "You can repeatedly do something via for loop",
+    "While Loop Syntax",
+    "while (condition) {",
+    "code block to be executed",
+    "Do while Loop Syntax",
+    "do {"
+   ],
+   "qs": [
+    "bk-J055",
+    "bk-J056",
+    "bk-J057"
+   ]
+  },
+  {
+   "page": 25,
+   "title": "JavaScript While Loop/ Do While Loop",
+   "points": [
+    "js_while.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 26,
+   "title": "JavaScript Switch Statement",
+   "points": [
+    "The switch statement is used to perform different actions",
+    "based on different conditions.",
+    "Syntax",
+    "switch(expression) {",
+    "case x:",
+    "code block;"
+   ],
+   "qs": [
+    "bk-J058",
+    "bk-J059",
+    "bk-J060"
+   ]
+  },
+  {
+   "page": 27,
+   "title": "JavaScript Switch Statement",
+   "points": [
+    "js_switch.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 28,
+   "title": "JavaScript Switch Statement",
+   "points": [
+    "js_switch.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 29,
+   "title": "JavaScript Switch Statement",
+   "points": [
+    "js_switch_select.html"
+   ],
+   "qs": [
+    "bk-J061"
+   ]
+  },
+  {
+   "page": 30,
+   "title": "JavaScript Function",
+   "points": [
+    "A JavaScript function is a block of code designed to perform a",
+    "particular task.",
+    "A JavaScript function is executed when \"something\" invokes it",
+    "(calls it).",
+    "Syntax",
+    "function name(parameter1, parameter2, parameter3) {"
+   ],
+   "qs": [
+    "bk-J062",
+    "bk-J063",
+    "bk-J064",
+    "bk-J065"
+   ]
+  },
+  {
+   "page": 31,
+   "title": "JavaScript Function",
+   "points": [
+    "function abc(a1){",
+    "return a1+1;",
+    "let abc = function (a1){",
+    "return a1+1;",
+    "//const replace let (safer!)",
+    "let abc = (a1) => {"
+   ],
+   "qs": [
+    "bk-J066",
+    "bk-J067"
+   ]
+  },
+  {
+   "page": 32,
+   "title": "JavaScript Function",
+   "points": [
+    "js_function.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 33,
+   "title": "JavaScript Math method",
+   "points": [
+    "Math.random()",
+    "returns a rando",
+    "number between 0",
+    "(inclusive), and 1",
+    "(exclusive)",
+    "e.g."
+   ],
+   "qs": [
+    "bk-J068",
+    "bk-J069"
+   ]
+  },
+  {
+   "page": 34,
+   "title": "JavaScript Event",
+   "points": [
+    "An HTML event can be something the browser does, or",
+    "something a user does.",
+    "You can accomplish an event via set of event and event",
+    "handler (usually a user-defined JavaScript function).",
+    "Syntax",
+    "<element onEvent =\"EventHandler()\">"
+   ],
+   "qs": [
+    "bk-J070",
+    "bk-J072",
+    "bk-J073"
+   ]
+  },
+  {
+   "page": 35,
+   "title": "JavaScript Event",
+   "points": [
+    "js_event.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 37,
+   "title": "JavaScript JSON",
+   "points": [
+    "JavaScript Object Notation is a format for storing and",
+    "transporting data.",
+    "JSON is a lightweight data interchange format.",
+    "JSON is language independent and easy to understand.",
+    "JSON is an object while being parsed in JavaScript.",
+    "File extension: *.json"
+   ],
+   "qs": [
+    "bk-J074"
+   ]
+  },
+  {
+   "page": 38,
+   "title": "JavaScript JSON",
+   "points": [
+    "Structure",
+    "{ \"key\":value, \"key\":value}",
+    "{\"key\":value},",
+    "{\"key\":value}, {\"key\":value}"
+   ],
+   "qs": [
+    "bk-J076",
+    "bk-J079"
+   ]
+  },
+  {
+   "page": 39,
+   "title": "JavaScript JSON",
+   "points": [
+    "Example",
+    "demo.json"
+   ],
+   "qs": []
+  },
+  {
+   "page": 40,
+   "title": "JavaScript JSON",
+   "points": [
+    "js_json.html"
+   ],
+   "qs": [
+    "bk-J075",
+    "bk-J077",
+    "bk-J078"
+   ]
+  },
+  {
+   "page": 41,
+   "title": "JavaScript JSON Example",
+   "points": [
+    "展覽資訊(文化部整合本部及所屬各級機關(構)、以及其他公、民營單位",
+    "之展覽資訊。文件說明請參考資料集相關網址)",
+    "Format: JSON"
+   ],
+   "qs": []
+  },
+  {
+   "page": 43,
+   "title": "JavaScript JSON Example",
+   "points": [
+    "Show JSON data by Chrome"
+   ],
+   "qs": []
+  },
+  {
+   "page": 44,
+   "title": "GeoJSON",
+   "points": [
+    "GeoJSON is a open standard format for encoding a variety of",
+    "geographic data structures.",
+    "GeoJSON",
+    "supports the following geometry types: Point,",
+    "LineString,",
+    "Polygon,"
+   ],
+   "qs": [
+    "bk-J080",
+    "bk-J081",
+    "bk-J082",
+    "bk-J083"
+   ]
+  },
+  {
+   "page": 46,
+   "title": "References",
+   "points": [
+    "Open Data: https://data.gov.tw/dataset/6012",
+    "W3Schools: https://www.w3schools.com/",
+    "TechTerms: https://techterms.com/",
+    "JSON: http://www.json.org/",
+    "GeoJSON: http://geojson.org/, http://geojson.io/"
+   ],
+   "qs": []
+  },
+  {
+   "page": 47,
+   "title": "JavaScript JSON",
+   "points": [
+    "Make JSON pretty in NotePad++",
+    "Download JSToolNpp from https://sourceforge.net/projects/jsminnpp/",
+    "Unzip the JSToolNpp.zip",
+    "Add JSMinNPP.dll into the plugins folder of Notepad++"
+   ],
+   "qs": []
+  }
+ ]
+}

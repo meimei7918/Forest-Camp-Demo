@@ -1,0 +1,46 @@
+/* V2 sprint: shared progressive-disclosure pieces for the redesigned windows (workbench, practice, question, weekly).
+   Same wood / moss palette as the existing .modal .card; readable sans text, compact spacing. */
+.v2 h2 { margin: 0 0 2px; }
+.v2 .lead { margin: 0 0 10px; opacity: .8; font-size: 14px; }
+.v2 .navback { background: none; border: none; padding: 0; color: #c9b88a; cursor: pointer; font-size: 13px; margin-bottom: 4px; }
+.v2 .navback:hover { text-decoration: underline; }
+.v2 .primary { font-weight: bold; padding: 8px 22px; background: #4b6b3a; border-color: #a9c98a; font-size: 15px; }
+.v2 .primary:disabled { background: #333; border-color: #555; }
+.v2 .ghost { background: transparent; border-color: #ffffff22; opacity: .85; font-size: 13px; }
+.v2 .linkbtn { background: none; border: none; color: #9fd3a8; cursor: pointer; padding: 2px 0; font-size: 13px; text-decoration: underline; }
+.v2 .foot { display: flex; gap: 8px; align-items: center; justify-content: space-between; margin-top: 12px; flex-wrap: wrap; }
+.v2 .foot .grow { flex: 1; }
+.v2 .goal { display: flex; align-items: center; gap: 8px; background: #3a3322; border: 1px solid #d9c27a55; border-radius: 8px; padding: 6px 10px; margin: 6px 0 10px; font-size: 14px; }
+.v2 .goal .bar { flex: 1; height: 6px; background: #ffffff1a; border-radius: 3px; overflow: hidden; max-width: 120px; }
+.v2 .goal .bar i { display: block; height: 100%; background: #d9c27a; }
+.v2 .reco { border: 1px solid #a9c98a66; background: #26341f; border-radius: 10px; padding: 10px 12px; display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.v2 .reco .grow { flex: 1; }
+.v2 .reco small { display: block; opacity: .75; }
+.v2 .pickrow { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.v2 select { font: inherit; color: inherit; background: #121712; border: 1px solid #ffffff2a; border-radius: 6px; padding: 6px 8px; min-width: 12em; }
+.v2 details.adv { margin-top: 12px; border-top: 1px solid #ffffff1a; padding-top: 8px; }
+.v2 details.adv > summary { cursor: pointer; font-size: 14px; opacity: .85; }
+.v2 details.adv .grp { margin: 8px 0; }
+.v2 details.adv .chip { font-size: 12px; padding: 1px 8px; }
+.v2 .qhead { display: flex; justify-content: space-between; align-items: center; font-size: 13px; opacity: .85; margin-bottom: 4px; }
+.v2 .qhead .dots { display: flex; gap: 4px; }
+.v2 .qhead .dots i { width: 8px; height: 8px; border-radius: 50%; background: #ffffff22; display: inline-block; }
+.v2 .qhead .dots i.done { background: #9fd3a8; }
+.v2 .qhead .dots i.now { background: #d9c27a; }
+.v2 .opts { display: grid; gap: 6px; }
+.v2 .opts button { text-align: left; }
+.v2 .muted { opacity: .7; font-size: 13px; }
+/* weekly plan: a quest-log checklist rather than equal rows */
+.v2 ul.wkchk { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+.v2 ul.wkchk li { display: grid; grid-template-columns: 1.4em 6em 1fr auto; align-items: center; gap: 8px; padding: 4px 6px; border-radius: 6px; background: #ffffff08; }
+.v2 ul.wkchk li.done { opacity: .6; }
+.v2 ul.wkchk li small { opacity: .75; }
+/* NPC windows: overflow tabs in a 「更多」 menu */
+.tabs details.moretabs { position: relative; display: inline-block; }
+.tabs details.moretabs > summary { list-style: none; cursor: pointer; }
+.tabs details.moretabs > summary::-webkit-details-marker { display: none; }
+.tabs details.moretabs .morelist { position: absolute; z-index: 5; top: 100%; left: 0; display: grid; gap: 4px; padding: 6px; background: #1a221a; border: 1px solid #ffffff2a; border-radius: 8px; min-width: 9em; }
+/* compact list rows inside redesigned windows: actions side by side */
+.v2 .qs li.rec { padding: 6px 10px; }
+.v2 .qs li.rec > div:last-child:not(:first-child) { display: flex; gap: 6px; flex-wrap: nowrap; }
+.v2 .qs li.rec button { white-space: nowrap; }

@@ -1,0 +1,606 @@
+{
+ "id": "jquery",
+ "title": "jQuery",
+ "date": "2026-10-22",
+ "pdf": "jQuery",
+ "pages": 50,
+ "packs": [
+  "jquery-1"
+ ],
+ "cards": [
+  {
+   "page": 1,
+   "title": "Web Geographic Information Syste",
+   "points": [
+    "jQueryDr. Chiao-Ling Kuo, Associate Professor",
+    "Dept. of Geography, National Taiwan University",
+    "October 22, 2026"
+   ],
+   "qs": []
+  },
+  {
+   "page": 2,
+   "title": "Introduction to jQuery",
+   "points": [
+    "jQuery is a JavaScript Library that makes things like HTML",
+    "document traversal and manipulation, event handling,",
+    "animation, and Ajax much simpler with an easy-to-use API that",
+    "works across a multitude of browsers.",
+    "jQuery",
+    "Web page"
+   ],
+   "qs": [
+    "bk-Q001"
+   ]
+  },
+  {
+   "page": 3,
+   "title": "Ways of using the jQuery",
+   "points": [
+    "Two ways to use jQuery",
+    "Download the jQuery library and",
+    "include it as a local file.",
+    "Include jQuery from a CDN, like",
+    "Google",
+    "CDN (Content Delivery Network): A CDN is a"
+   ],
+   "qs": [
+    "bk-Q002",
+    "bk-Q003"
+   ]
+  },
+  {
+   "page": 4,
+   "title": "Ways of using the jQuery",
+   "points": [
+    "How to find jQuery libraries?",
+    "→ Download →",
+    "jQuery 4.0.0 → minified"
+   ],
+   "qs": []
+  },
+  {
+   "page": 5,
+   "title": "jQuery Syntax and how to use",
+   "points": [
+    "Syntax",
+    "$(selector).action()",
+    "//methods, functions",
+    "jQuery selectors allow you to select and manipulate HTML element(s).",
+    "e.g., $(\"p\").hide() - hides all <p> elements",
+    "$(\".test\").hide() - hides all elements with class=\"test\""
+   ],
+   "qs": [
+    "bk-Q004",
+    "bk-Q005",
+    "bk-Q006",
+    "bk-Q007"
+   ]
+  },
+  {
+   "page": 6,
+   "title": "jQuery Syntax and how to use",
+   "points": [
+    "The Document Ready Event",
+    "$(function(){ …",
+    "}); //same as $(document).ready(function(){ });",
+    "jq_jquery.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 7,
+   "title": "jQuery Syntax and how to use",
+   "points": [
+    "Syntax",
+    "$(selector).action()",
+    "The Document Ready Event",
+    "$(function(){…});",
+    "//same as $(document).ready(function(){ });",
+    "jq_jquery2.html"
+   ],
+   "qs": [
+    "bk-Q008"
+   ]
+  },
+  {
+   "page": 8,
+   "title": "jQuery Selectors",
+   "points": [
+    "jQuery selectors are used to \"find\" (or select) HTML elements",
+    "based on their name, id, classes, types, attributes, values of",
+    "attributes and much more.",
+    "It's based on the existing CSS Selectors, and in addition, it",
+    "has some own custom selectors.",
+    "CSS example"
+   ],
+   "qs": []
+  },
+  {
+   "page": 9,
+   "title": "jQuery Selectors",
+   "points": [
+    "jQuery selector example",
+    "CSS selector example"
+   ],
+   "qs": [
+    "bk-Q012",
+    "bk-Q013",
+    "bk-Q014",
+    "bk-Q015"
+   ]
+  },
+  {
+   "page": 10,
+   "title": "jQuery Selectors",
+   "points": [
+    "jq_selector.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 11,
+   "title": "jQuery Event",
+   "points": [
+    "Here are some common DOM events"
+   ],
+   "qs": [
+    "bk-Q018",
+    "bk-Q019"
+   ]
+  },
+  {
+   "page": 12,
+   "title": "jQuery Event",
+   "points": [
+    "jq_event.html"
+   ],
+   "qs": [
+    "bk-Q024"
+   ]
+  },
+  {
+   "page": 13,
+   "title": "jQuery Event- on() method",
+   "points": [
+    "on() method",
+    "The on() method attaches one",
+    "or more event handlers for the",
+    "selected elements.",
+    "jq_event2.html"
+   ],
+   "qs": [
+    "bk-Q020",
+    "bk-Q021",
+    "bk-Q022",
+    "bk-Q023"
+   ]
+  },
+  {
+   "page": 14,
+   "title": "jQuery EffectsHide, Show, Toggle, Slide, Fade, Animate, and Stop",
+   "points": [
+    "hide/show/toggle",
+    "slideDown/slideUp/slideToggle",
+    "fadeIn/fadeout/fadeToggle/fadeTo(with opacity)",
+    "$(selector).effect(); or $(selector).effect(speed,callback);",
+    "e.g. $(\"#b1\").hide(100);",
+    "fadeTo"
+   ],
+   "qs": [
+    "bk-Q025",
+    "bk-Q026",
+    "bk-Q027",
+    "bk-Q028"
+   ]
+  },
+  {
+   "page": 15,
+   "title": "jQuery EffectsHide, Show, Toggle, Slide, Fade, and Animate",
+   "points": [
+    "jq_effect.html"
+   ],
+   "qs": [
+    "bk-Q030"
+   ]
+  },
+  {
+   "page": 16,
+   "title": "jQuery EffectsHide, Show, Toggle, Slide, Fade, Animate, and Stop",
+   "points": [
+    "jq_effect_animate.html"
+   ],
+   "qs": [
+    "bk-Q032"
+   ]
+  },
+  {
+   "page": 17,
+   "title": "jQuery DOM manipulation (important!)",
+   "points": [
+    "Changing and manipulating HTML elements and attributes",
+    "text() - sets or returns the text content of selected elements",
+    "html() - sets or returns the content of selected elements (including",
+    "HTML markup)",
+    "val() - sets or returns the value of form fields",
+    "attr() – sets or returns attribute values (※)"
+   ],
+   "qs": [
+    "bk-Q033",
+    "bk-Q034",
+    "bk-Q035",
+    "bk-Q038"
+   ]
+  },
+  {
+   "page": 18,
+   "title": "jQuery DOM manipulation- Get",
+   "points": [
+    "Get: $(selector).method();",
+    "jq_get.html"
+   ],
+   "qs": [
+    "bk-Q037"
+   ]
+  },
+  {
+   "page": 19,
+   "title": "jQuery DOM manipulation- Set",
+   "points": [
+    "Set: $(selector).method(\"set value\");",
+    "jq_set.html"
+   ],
+   "qs": [
+    "bk-Q036",
+    "bk-Q039"
+   ]
+  },
+  {
+   "page": 20,
+   "title": "jQuery DOM manipulation",
+   "points": [
+    "Add new elements and contents",
+    "append() - Inserts content at the end of the selected elements",
+    "prepend() - Inserts content at the beginning of the selected elements",
+    "after() - Inserts content after the selected elements",
+    "before() - Inserts content before the selected elements",
+    "Remove elements"
+   ],
+   "qs": [
+    "bk-Q042",
+    "bk-Q043",
+    "bk-Q044",
+    "bk-Q045"
+   ]
+  },
+  {
+   "page": 21,
+   "title": "jQuery DOM manipulation- Add",
+   "points": [
+    "\"<p />\"",
+    "fro",
+    "query/tryit.asp?filename=tryj",
+    "query_html_append2"
+   ],
+   "qs": []
+  },
+  {
+   "page": 22,
+   "title": "jQuery DOM manipulation- Add",
+   "points": [
+    "add",
+    "contents or",
+    "elements",
+    "jq_append.html",
+    "append"
+   ],
+   "qs": [
+    "bk-Q046"
+   ]
+  },
+  {
+   "page": 23,
+   "title": "jQuery DOM manipulation- remove, empty",
+   "points": [
+    "jq_remove.html"
+   ],
+   "qs": [
+    "bk-Q048",
+    "bk-Q092"
+   ]
+  },
+  {
+   "page": 24,
+   "title": "jQuery DOM manipulation- CSS",
+   "points": [
+    "jq_addclass.html"
+   ],
+   "qs": [
+    "bk-Q051",
+    "bk-Q052",
+    "bk-Q091"
+   ]
+  },
+  {
+   "page": 25,
+   "title": "jQuery DOM manipulation- CSS",
+   "points": [
+    "jq_addclass.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 26,
+   "title": "jQuery Traversing",
+   "points": [
+    "jQuery traversing are used to \"find\" (or select) HTML",
+    "elements based on their relation to other elements.",
+    "In the HTML page (DOM tree), you can easily move up",
+    "(ancestors), down (descendants) and sideways (siblings) in",
+    "the tree, starting from the selected (current) element.",
+    "Traversing Up"
+   ],
+   "qs": [
+    "bk-Q053",
+    "bk-Q054",
+    "bk-Q055",
+    "bk-Q056"
+   ]
+  },
+  {
+   "page": 27,
+   "title": "jQuery Traversing- example on NTU cool",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 28,
+   "title": "jQuery Traversing",
+   "points": [
+    "js_traversing.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 29,
+   "title": "jQuery Traversing",
+   "points": [
+    "jq_traversing_children.html"
+   ],
+   "qs": [
+    "bk-Q060"
+   ]
+  },
+  {
+   "page": 30,
+   "title": "jQuery Traversing- next",
+   "points": [
+    "jq_traversing_next.html",
+    "siblings(), next(), nextAll(), nextUntil(),",
+    "prev(), prevAll(), prevUntil()"
+   ],
+   "qs": [
+    "bk-Q061",
+    "bk-Q062"
+   ]
+  },
+  {
+   "page": 31,
+   "title": "jQuery Traversing",
+   "points": [
+    "Filtering method",
+    "jq_traversing_filter.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 32,
+   "title": "JavaScript Date",
+   "points": [
+    "JavaScript Date Object lets us work with dates"
+   ],
+   "qs": [
+    "bk-Q063",
+    "bk-Q064"
+   ]
+  },
+  {
+   "page": 33,
+   "title": "JavaScript Timing Events",
+   "points": [
+    "To execute a function or a mission later or at specified time",
+    "intervals.",
+    "The setTimeout(function, milliseconds) method calls a function or",
+    "evaluates an expression after a specified number of milliseconds.",
+    "The setInterval(function, milliseconds) method is same as",
+    "setTimeout(), but repeats the execution of the function continuously."
+   ],
+   "qs": [
+    "bk-Q065",
+    "bk-Q066",
+    "bk-Q068",
+    "bk-Q069"
+   ]
+  },
+  {
+   "page": 34,
+   "title": "JavaScript Timing Events",
+   "points": [
+    "jq_settimeout_easy.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 35,
+   "title": "JavaScript Timing Events",
+   "points": [
+    "jq_settimeout2.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 36,
+   "title": "jQuery User Interface (UI)",
+   "points": [
+    "jQuery UI is a curated set of user interface interactions, effects,",
+    "widgets, and themes built on top of the jQuery JavaScript",
+    "Library (https://jqueryui.com/). It provides an advancing",
+    "approach to build highly interactive web applications."
+   ],
+   "qs": [
+    "bk-Q070"
+   ]
+  },
+  {
+   "page": 37,
+   "title": "jQuery User Interface (UI)",
+   "points": [],
+   "qs": [
+    "bk-Q071",
+    "bk-Q073"
+   ]
+  },
+  {
+   "page": 38,
+   "title": "jQuery User Interface (UI)",
+   "points": [
+    "Datepicker, Autocomplete, Slider, Dialog, Progressbar, etc.",
+    "jq_autocomplete.html"
+   ],
+   "qs": [
+    "bk-Q072"
+   ]
+  },
+  {
+   "page": 39,
+   "title": "jQuery Charts and Graphs",
+   "points": [
+    "Charts and graphs help in representing your data!",
+    "Highcharts: https://www.highcharts.com/",
+    "D3.js: https://d3js.org/",
+    "Chart.js: http://www.chartjs.org/",
+    "Google Charts: https://developers.google.com/chart"
+   ],
+   "qs": [
+    "bk-Q075"
+   ]
+  },
+  {
+   "page": 40,
+   "title": "jQuery Charts and Graphs",
+   "points": [
+    "Charts and graphs help in representing your data!"
+   ],
+   "qs": []
+  },
+  {
+   "page": 41,
+   "title": "jQuery Charts and Graphs",
+   "points": [
+    "Charts and graphs help in representing your data!"
+   ],
+   "qs": []
+  },
+  {
+   "page": 42,
+   "title": "jQuery Charts and Graphs",
+   "points": [
+    "Highcharts example (https://www.highcharts.com/)",
+    "jq_highcharts.html"
+   ],
+   "qs": [
+    "bk-Q076"
+   ]
+  },
+  {
+   "page": 43,
+   "title": "jQuery Charts and Graphs",
+   "points": [
+    "Google Charts example",
+    "gle.com/chart)",
+    "jq_googlecharts.html"
+   ],
+   "qs": [
+    "bk-Q077"
+   ]
+  },
+  {
+   "page": 44,
+   "title": "jQuery Charts and Graphs",
+   "points": [
+    "Chart.js example",
+    "jq_chartjs.html"
+   ],
+   "qs": [
+    "bk-Q074"
+   ]
+  },
+  {
+   "page": 45,
+   "title": "jQuery AJAX",
+   "points": [
+    "Asynchronous JavaScript and XML (Ajax) is about requesting",
+    "and loading data in the background and display it on the",
+    "webpage, without reloading the whole page."
+   ],
+   "qs": [
+    "bk-Q078",
+    "bk-Q085"
+   ]
+  },
+  {
+   "page": 46,
+   "title": "The Hypertext Transfer Protocol (HTTP) is designed to enable",
+   "points": [
+    "communications between clients and servers.",
+    "and server.",
+    "GET: to request data from a specified resource. Query string",
+    "(name/value pairs) is sent in the URL",
+    "POST: to send data to a server to request, create or update a resource.",
+    "The data sent to the server with POST is stored in the request body of"
+   ],
+   "qs": [
+    "bk-Q079",
+    "bk-Q080"
+   ]
+  },
+  {
+   "page": 48,
+   "title": "jQuery AJAX",
+   "points": [
+    "jq_ajax1.html",
+    "ajax001.php"
+   ],
+   "qs": [
+    "bk-Q081",
+    "bk-Q082",
+    "bk-Q084",
+    "bk-Q086"
+   ]
+  },
+  {
+   "page": 49,
+   "title": "jQuery AJAX",
+   "points": [
+    "jq_ajax2.html",
+    "ajax002.php"
+   ],
+   "qs": [
+    "bk-Q083"
+   ]
+  },
+  {
+   "page": 50,
+   "title": "References",
+   "points": [
+    "W3Schools: https://www.w3schools.com/",
+    "TechTerms: https://techterms.com/",
+    "jQuery: https://jquery.com/",
+    "jQuery UI: https://jqueryui.com/",
+    "Highcharts: https://www.highcharts.com/",
+    "D3.js: https://d3js.org/"
+   ],
+   "qs": []
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "id": "html",
+ "title": "HTML",
+ "date": "2026-10-08",
+ "pdf": "HTML",
+ "pages": 21,
+ "packs": [
+  "html-css-1"
+ ],
+ "cards": [
+  {
+   "page": 1,
+   "title": "Web Geographic Information Syste",
+   "points": [
+    "HTML Dr. Chiao-Ling Kuo, Associate Professor",
+    "Dept. of Geography, National Taiwan University",
+    "Oct. 8, 2026"
+   ],
+   "qs": []
+  },
+  {
+   "page": 2,
+   "title": "Introduction to HTML",
+   "points": [
+    "HyperText Markup Language (HTML) is a markup language",
+    "for creating web pages.",
+    "HTML describes the structure of web pages",
+    "HTML elements are represented by tags and contents",
+    "Browsers do not display the HTML tags, but use them to render the",
+    "content of the page"
+   ],
+   "qs": [
+    "bk-H001"
+   ]
+  },
+  {
+   "page": 3,
+   "title": "Basic structure of a HTML document",
+   "points": [
+    "Basic structure",
+    "The <!DOCTYPE html> declaration defines this document to be HTML5",
+    "The <html> element is the root element",
+    "The <head> element contains meta information",
+    "The <title> element specifies a title for the document",
+    "The <body> element contains the visible page content"
+   ],
+   "qs": [
+    "bk-H002",
+    "bk-H003",
+    "bk-H004",
+    "bk-H005"
+   ]
+  },
+  {
+   "page": 4,
+   "title": "The HTML DOM (Document Object Model)",
+   "points": [
+    "The DOM is a W3C (World Wide Web Consortium) standard.",
+    "When a web page is loaded, the browser creates a DOM of the",
+    "page.",
+    " The HTML DOM model is constructed as a tree of Objects",
+    "which enables to get, change, add, or delete HTML elements."
+   ],
+   "qs": [
+    "bk-H038"
+   ]
+  },
+  {
+   "page": 5,
+   "title": "HTML Heading, Horizontal rule and Line break",
+   "points": [
+    "Headings are defined with the <h1> to <h6> tags.",
+    "The HTML <hr/> element defines a thematic break in an HTML page, and",
+    "is most often displayed as a horizontal rule.",
+    "The HTML <br/> element defines a line break.",
+    "<!DOCTYPE html>",
+    "heading.html"
+   ],
+   "qs": [
+    "bk-H008",
+    "bk-H009",
+    "bk-H012"
+   ]
+  },
+  {
+   "page": 6,
+   "title": "HTML Link",
+   "points": [
+    "Structure of Link",
+    "<a href=\"url\">link text</a>",
+    "<!DOCTYPE html>",
+    "<html>",
+    "link.html",
+    "<head>"
+   ],
+   "qs": [
+    "bk-H013"
+   ]
+  },
+  {
+   "page": 7,
+   "title": "HTML Link",
+   "points": [
+    "Structure of Link",
+    "<a href=\"http://www.geog.ntu.edu.tw/index.php/tw/\"",
+    "target=\"_blank\" >",
+    "Visit the Dept. of Geography, NTU",
+    "</a>",
+    "<a href=\"url\">link text</a>"
+   ],
+   "qs": [
+    "bk-H014",
+    "bk-H015",
+    "bk-H016",
+    "bk-H017"
+   ]
+  },
+  {
+   "page": 8,
+   "title": "HTML Image",
+   "points": [
+    "Structure of Image",
+    "<img src=\"url\" alt=\"text\" />",
+    "<!DOCTYPE html>",
+    "image.html",
+    "<html>",
+    "<head>"
+   ],
+   "qs": [
+    "bk-H018",
+    "bk-H021",
+    "bk-H022"
+   ]
+  },
+  {
+   "page": 9,
+   "title": "HTML Image file path",
+   "points": [
+    "Structure of Image",
+    "<img src=\"url\" alt=\"text\" />",
+    "File path of src",
+    "\"DeptGeography.jpg\"- located in the same folder as the current page",
+    "\"images/DeptGeography.jpg- located in the images folder in the current folder",
+    "\"./images/DeptGeography.jpg- located in the images folder in the current folder"
+   ],
+   "qs": [
+    "bk-H019",
+    "bk-H020"
+   ]
+  },
+  {
+   "page": 10,
+   "title": "HTML Table",
+   "points": [
+    "An HTML table is defined with the <table> tag.",
+    "Row:<tr> tag, header:<th> tag, cell: <td> tag.",
+    "table.html"
+   ],
+   "qs": [
+    "bk-H023",
+    "bk-H024",
+    "bk-H025",
+    "bk-H026"
+   ]
+  },
+  {
+   "page": 11,
+   "title": "HTML List",
+   "points": [
+    "Unordered HTML List",
+    "<ul> tag + <li> tag",
+    "list-style-type: disc(default (bullet)), circle, square and none.",
+    "Ordered HTML List",
+    "list.html",
+    "<ol> tag + <li> tag"
+   ],
+   "qs": [
+    "bk-H027",
+    "bk-H028",
+    "bk-H029"
+   ]
+  },
+  {
+   "page": 12,
+   "title": "HTML For",
+   "points": [
+    "The HTML <form> element defines a form that is used to collect",
+    "user input",
+    "form.html",
+    "<form> …</form>",
+    "The <input> Element",
+    "type=\"text\","
+   ],
+   "qs": [
+    "bk-H030",
+    "bk-H031",
+    "bk-H032",
+    "bk-H033"
+   ]
+  },
+  {
+   "page": 13,
+   "title": "HTML For",
+   "points": [
+    "The HTML <form> element defines a form that is used to collect",
+    "user input",
+    "<form> …</form>",
+    "The <input> Element",
+    "type=\"text\",",
+    "type=\"radio\", type=\"checkbox\""
+   ],
+   "qs": []
+  },
+  {
+   "page": 14,
+   "title": "HTML For",
+   "points": [
+    "The HTML <form> element defines a form that is used to collect",
+    "user input",
+    "<form> …</form>",
+    "The <input> Element",
+    "type=\"text\",",
+    "type=\"radio\", type=\"checkbox\""
+   ],
+   "qs": []
+  },
+  {
+   "page": 15,
+   "title": "HTML Span, Paragraph (p), Preformatted text, div",
+   "points": [
+    "The HTML <span> element is used to group inline-elements in a document.",
+    "The HTML <p> element defines a paragraph.",
+    "The HTML <pre> element defines preformatted text. Pre的包法是會完全保留原有的樣式",
+    "The HTML <div> element is a block-level element.",
+    "spp.html"
+   ],
+   "qs": [
+    "bk-H010",
+    "bk-H034"
+   ]
+  },
+  {
+   "page": 16,
+   "title": "HTML Text formatting",
+   "points": [
+    "Formatting elements were designed to display special types of",
+    "text",
+    "<b> - Bold text",
+    "<strong> - Important text",
+    "<i> - Italic text",
+    "<em> - Emphasized text"
+   ],
+   "qs": [
+    "bk-H011"
+   ]
+  },
+  {
+   "page": 17,
+   "title": "HTML Text formatting",
+   "points": [
+    "Formatting elements were designed to display special types of",
+    "text",
+    "<b> - Bold text",
+    "<strong> - Important text",
+    "<i> - Italic text",
+    "<em> - Emphasized text"
+   ],
+   "qs": []
+  },
+  {
+   "page": 18,
+   "title": "HTML Head",
+   "points": [
+    "The <head> element is a container for metadata including:",
+    "The <title> element defines the title of the document, and is required",
+    "in all HTML/XHTML documents.",
+    "The <style> element is used to define style information for a single",
+    "HTML page.",
+    "The <link> element is used to link to external style sheets."
+   ],
+   "qs": [
+    "bk-H035",
+    "bk-H036",
+    "bk-H037"
+   ]
+  },
+  {
+   "page": 19,
+   "title": "HTML Head",
+   "points": [
+    "The <head> element is a container for metadata including:",
+    "The <title> element defines the title of the document, and is required",
+    "in all HTML/XHTML documents.",
+    "The <style> element is used to define style information for a single",
+    "HTML page.",
+    "The <link> element is used to link to external style sheets."
+   ],
+   "qs": []
+  },
+  {
+   "page": 20,
+   "title": "Element’s attributes",
+   "points": [
+    "What attributes do an element have?",
+    "HTML Attribute Reference (※practice)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 21,
+   "title": "References",
+   "points": [
+    "W3Schools: https://www.w3schools.com/",
+    " TechTerms: https://techterms.com/"
+   ],
+   "qs": []
+  }
+ ]
+}

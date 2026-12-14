@@ -1,0 +1,686 @@
+{
+ "id": "gisdm",
+ "title": "GIS 資料模型與 OpenGIS",
+ "date": "2026-10-29",
+ "pdf": "GISDataModel",
+ "pages": 56,
+ "packs": [
+  "gis-1"
+ ],
+ "cards": [
+  {
+   "page": 1,
+   "title": "Web Geographic Information Syste",
+   "points": [
+    "GIS data model Dr. Chiao-Ling Kuo, Associate Professor",
+    "Dept. of Geography, National Taiwan University",
+    "October 29, 2026"
+   ],
+   "qs": []
+  },
+  {
+   "page": 2,
+   "title": "What is GIS?",
+   "points": [
+    "A Geographic information",
+    "system is a computer-based",
+    "information",
+    "syste",
+    "that",
+    "enables capture, modeling,"
+   ],
+   "qs": [
+    "g4-G001"
+   ]
+  },
+  {
+   "page": 3,
+   "title": "GIS design",
+   "points": [
+    "The system life-cycle regarding the GIS design",
+    "Initial study (demand) ->",
+    "data model ->",
+    "System analysis ->",
+    "System design ->",
+    "System implementation ->"
+   ],
+   "qs": [
+    "g4-G002"
+   ]
+  },
+  {
+   "page": 4,
+   "title": "Aspects of WebGIS",
+   "points": [
+    "Advanced GIS",
+    "strategy, recommendation, knowledge",
+    "sharing, etc.",
+    "Medium GIS",
+    "Operation and analysis, e.g., GIS",
+    "operation, spatial analysis, statistical"
+   ],
+   "qs": [
+    "g4-G003",
+    "g4-G004",
+    "g4-G005"
+   ]
+  },
+  {
+   "page": 5,
+   "title": "Spatial data",
+   "points": [
+    "Geospatial data is traditionally divided into two great classes,",
+    "raster and vector.",
+    "Traditionally, systems have tended to specialize in one or",
+    "other of these classes, therefore, translation between the",
+    "(rasterization for vector-to-raster and vectorization for",
+    "raster-to vector) has been a thorny problem."
+   ],
+   "qs": [
+    "g4-G006",
+    "g4-G007",
+    "w09-p01"
+   ]
+  },
+  {
+   "page": 6,
+   "title": "Spatial data",
+   "points": [
+    "Raster (also known as grid data)",
+    "raster data is structured as an array or grid of cells, referred to as",
+    "pixels (picture elements). Each cell in a raster is addressed by its",
+    "position in the array (row and column number). A point may be",
+    "represented by a single cell, an arc by a sequence of neighboring cells",
+    "and a connected area by a collection of contiguous cells. Pixel value"
+   ],
+   "qs": [
+    "g4-G008",
+    "g4-G009",
+    "w09-p02",
+    "w09-p03"
+   ]
+  },
+  {
+   "page": 7,
+   "title": "Spatial data",
+   "points": [
+    "Vector: a vector is a finite straight-line segment defined by",
+    "its end-points.",
+    "A point is just given as a coordinate.",
+    "An arc is discretized as an sequence of straight-line segments;",
+    "An area is defined in terms of its boundary, represented as a collection",
+    "of vectors."
+   ],
+   "qs": [
+    "g4-G010",
+    "g4-G011",
+    "g4-G012",
+    "w09-p05"
+   ]
+  },
+  {
+   "page": 9,
+   "title": "Spatial data",
+   "points": [
+    "Fig. 1.12 Raster and vector data"
+   ],
+   "qs": [
+    "g4-G013"
+   ]
+  },
+  {
+   "page": 10,
+   "title": "Common coordinate reference system in",
+   "points": [
+    "1980~2000年之間政府機關所測製地圖主要使用TWD67坐標系統，",
+    "Taiwan",
+    "2000年之後則逐步改用TWD97坐標系統。",
+    "坐標系統名稱",
+    "需轉換成相同的坐標系統，不同資料才得以正確地套疊在一起。",
+    "WGS84"
+   ],
+   "qs": [
+    "g4-G014",
+    "g4-G015",
+    "g4-G016",
+    "g4-G017"
+   ]
+  },
+  {
+   "page": 11,
+   "title": "Digital Terrain Model(DTM)",
+   "points": [
+    "DEM",
+    "Digital Terrain Model(DTM)",
+    "Include DEM and DSM",
+    "Digital Elevation Model (DEM)",
+    "DSM",
+    "Without any objects like plants and buildings"
+   ],
+   "qs": [
+    "g4-G021",
+    "g4-G022",
+    "w09-p11"
+   ]
+  },
+  {
+   "page": 12,
+   "title": "Spatial data- raster example",
+   "points": [
+    "30 m DEM (Digital Elevation Model)"
+   ],
+   "qs": [
+    "g4-G023"
+   ]
+  },
+  {
+   "page": 13,
+   "title": "DTM data structure- regular grid",
+   "points": [
+    "grd format",
+    "*.hdr",
+    "內政部20公尺網格數值地形模型資料",
+    "*.grd (center)"
+   ],
+   "qs": [
+    "g4-G024",
+    "g4-G025"
+   ]
+  },
+  {
+   "page": 15,
+   "title": "DTM data structure- regular grid",
+   "points": [
+    "grd format"
+   ],
+   "qs": []
+  },
+  {
+   "page": 16,
+   "title": "DTM data structure- regular grid",
+   "points": [
+    "grd format"
+   ],
+   "qs": []
+  },
+  {
+   "page": 17,
+   "title": "DTM data structure- regular grid",
+   "points": [],
+   "qs": [
+    "g4-G026",
+    "g4-G027"
+   ]
+  },
+  {
+   "page": 18,
+   "title": "Spatial data- raster data format",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 19,
+   "title": "Spatial data- vector example",
+   "points": [
+    "River of Taiwan"
+   ],
+   "qs": [
+    "g4-G028"
+   ]
+  },
+  {
+   "page": 20,
+   "title": "Spatial data- vector data format",
+   "points": [],
+   "qs": [
+    "g4-G034"
+   ]
+  },
+  {
+   "page": 21,
+   "title": "Spatial data- vector data format",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 22,
+   "title": "ESRI Shapefile",
+   "points": [
+    "An ESRI Shapefile is a binary format, not a text format.",
+    "Each layer can contain only one geometry type, such as",
+    "points, polylines or polygons."
+   ],
+   "qs": [
+    "g4-G029",
+    "g4-G030",
+    "w09-p13"
+   ]
+  },
+  {
+   "page": 23,
+   "title": "Geometry and attributes",
+   "points": [
+    "*.dbf",
+    "Attributes",
+    "*.shx",
+    "Geometry",
+    "*.shp"
+   ],
+   "qs": [
+    "g4-G031",
+    "g4-G032",
+    "g4-G033",
+    "w09-p12"
+   ]
+  },
+  {
+   "page": 24,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "Add a vector layer",
+    "Add an existing vector file to QGIS",
+    "Examine the file or modify it",
+    "Example:臺北市路邊停車格位 https://data.gov.tw/dataset/128288",
+    "Add a text file",
+    "Add an existing CSV file to QGIS"
+   ],
+   "qs": [
+    "g4-G035"
+   ]
+  },
+  {
+   "page": 25,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "Add a vector layer",
+    "Layer->Add Layer->Add Vector Layer->All files or select file as *.shp"
+   ],
+   "qs": [
+    "g4-G036"
+   ]
+  },
+  {
+   "page": 26,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "Add a CSV file",
+    "Layer",
+    ">Add Layer",
+    ">Add Delimited",
+    "Text Layer",
+    "> Setting as the"
+   ],
+   "qs": [
+    "g4-G037",
+    "g4-G038",
+    "g4-G046"
+   ]
+  },
+  {
+   "page": 27,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "Add a CSV file",
+    "Layer",
+    ">Add Layer",
+    ">Add Delimited",
+    "Text Layer",
+    "> Setting as the"
+   ],
+   "qs": []
+  },
+  {
+   "page": 28,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "Create a SHP file",
+    "Create Layer",
+    ">New Shapefile",
+    "Layer",
+    ">Setting as the",
+    "image"
+   ],
+   "qs": [
+    "g4-G039",
+    "g4-G047"
+   ]
+  },
+  {
+   "page": 29,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "Create a SHP file",
+    "Toggle editing",
+    ">Add polygon",
+    "feature"
+   ],
+   "qs": [
+    "g4-G040"
+   ]
+  },
+  {
+   "page": 30,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "Convert SHP to",
+    "GeoJSON",
+    "Export ->Save",
+    "feature as …",
+    "Convert to other",
+    "coordinate systems"
+   ],
+   "qs": [
+    "g4-G041",
+    "g4-G042",
+    "g4-G048"
+   ]
+  },
+  {
+   "page": 31,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "GeoJSON",
+    "Point example",
+    "Save as GeoJSON"
+   ],
+   "qs": [
+    "g4-G043",
+    "g4-G044",
+    "g4-G049",
+    "g4-G050"
+   ]
+  },
+  {
+   "page": 32,
+   "title": "Vector data processing in QGIS (practice)",
+   "points": [
+    "GeoJSON",
+    "※ Request to specify which",
+    "geometry type should be",
+    "added!",
+    "Point and Polygon"
+   ],
+   "qs": [
+    "g4-G045"
+   ]
+  },
+  {
+   "page": 33,
+   "title": "OpenStreetMap (OSM)",
+   "points": [
+    "OpenStreetMap is a website that uses an open geographic",
+    "database which is updated and maintained by a community of",
+    "volunteers via open collaboration.",
+    "OSM was founded in 2004. It is so called volunteered",
+    "geographic information, VGI.",
+    "A map feature or element is modelled as one of"
+   ],
+   "qs": [
+    "g4-G052",
+    "g4-G053",
+    "g4-G054",
+    "g4-G055"
+   ]
+  },
+  {
+   "page": 35,
+   "title": "Overpass turbo",
+   "points": [
+    "Overpass turbo (https://overpass-turbo.eu/) is a web based",
+    "data mining tool for OpenStreetMap."
+   ],
+   "qs": [
+    "g4-G058",
+    "g4-G062",
+    "w09-p20"
+   ]
+  },
+  {
+   "page": 37,
+   "title": "OSM key",
+   "points": [
+    "ap.org/wiki/Category:",
+    "Key_descriptions"
+   ],
+   "qs": []
+  },
+  {
+   "page": 38,
+   "title": "OSM database",
+   "points": [
+    "Geofabric",
+    "Download OSM dataset"
+   ],
+   "qs": [
+    "g4-G059"
+   ]
+  },
+  {
+   "page": 39,
+   "title": "OSM database",
+   "points": [
+    "Geofabric",
+    "Download OSM dataset"
+   ],
+   "qs": []
+  },
+  {
+   "page": 40,
+   "title": "Web Geographic Information Syste",
+   "points": [
+    "OpenGIS Dr. Chiao-Ling Kuo, Associate Professor",
+    "Dept. of Geography, National Taiwan University",
+    "October 29, 2026"
+   ],
+   "qs": []
+  },
+  {
+   "page": 41,
+   "title": "OpenGIS- Open Geospatial Consortium and",
+   "points": [
+    "standards",
+    "The Open Geospatial Consortium (OGC)(開放地理空間協會) is an",
+    "international consortium of more than 500 businesses,",
+    "government",
+    "agencies,",
+    "research"
+   ],
+   "qs": [
+    "g4-G063",
+    "g4-G064"
+   ]
+  },
+  {
+   "page": 42,
+   "title": "OpenGIS- Open Geospatial Consortium and",
+   "points": [
+    "standards"
+   ],
+   "qs": []
+  },
+  {
+   "page": 43,
+   "title": "OpenGIS- Open Geospatial Consortium and",
+   "points": [
+    "standards"
+   ],
+   "qs": []
+  },
+  {
+   "page": 44,
+   "title": "OpenGIS- Open Geospatial Consortium and",
+   "points": [
+    "standards"
+   ],
+   "qs": []
+  },
+  {
+   "page": 45,
+   "title": "Why OpenGIS is",
+   "points": [
+    "important ?",
+    "OGC and",
+    "international",
+    "standards",
+    "WMS",
+    "Commercial, open,"
+   ],
+   "qs": [
+    "g4-G065",
+    "g4-G072"
+   ]
+  },
+  {
+   "page": 46,
+   "title": "OpenGIS- OpenGIS standards",
+   "points": [
+    "Support services (XML-based Open standards)",
+    "OGC Web Map Service (WMS)",
+    "The WMS service returns geo-registered map images (JPEG, PNG, etc.) fro",
+    "one or more distributed geospatial databases (announced in 2006).",
+    "OGC Web Feature Service (WFS)",
+    "The WFS service standard returns geographical features like points, lines and"
+   ],
+   "qs": [
+    "g4-G066",
+    "g4-G067",
+    "g4-G068",
+    "g4-G069"
+   ]
+  },
+  {
+   "page": 47,
+   "title": "Common map tile service standard",
+   "points": [
+    "OGC Web Map Tile Service (WMTS)",
+    "The WMTS standard complements the existing Web Map",
+    "Service standard of the OGC. For heavy use and high",
+    "scalability, the OGC has developed the WMTS service standard.",
+    "It is an area-wide collection of consistently addressable",
+    "seamless map image tiles organized in a pyramid with fixed"
+   ],
+   "qs": []
+  },
+  {
+   "page": 48,
+   "title": "Common map tile service standard",
+   "points": [
+    "OGC Web Map Tile Service (WMTS)",
+    "(fro",
+    "d/wmts/)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 49,
+   "title": "Common map tile service standard",
+   "points": [
+    "XYZ",
+    "Google Maps and OpenStreetMap follows this specification. URL is",
+    "composed of XYZ, such as http://.../Z/X/Y.png. Z is the zoom level, X",
+    "and Y are the number of tiles.",
+    "Google road map:",
+    "OSM: http://tile.openstreetmap.org/{z}/{x}/{y}.png"
+   ],
+   "qs": [
+    "g4-G074",
+    "g4-G075",
+    "g4-G076",
+    "g4-G086"
+   ]
+  },
+  {
+   "page": 50,
+   "title": "Map Tiles-Image Pyramid",
+   "points": [
+    "Image Pyramid",
+    "Zoom=",
+    "Zoom=",
+    "Zoom level=0~23 level",
+    "Zoom=",
+    "Zoom="
+   ],
+   "qs": [
+    "g4-G077",
+    "g4-G078",
+    "g4-G081",
+    "w09-p18"
+   ]
+  },
+  {
+   "page": 51,
+   "title": "Map Tiles-Image",
+   "points": [
+    "Image Pyramid(影像金字塔)",
+    "Encoding of tiles",
+    "Zoom=",
+    "(x,y)",
+    "Each tile is 256*256 pixels",
+    "Example"
+   ],
+   "qs": [
+    "g4-G079",
+    "g4-G080",
+    "g4-G082",
+    "w09-p19"
+   ]
+  },
+  {
+   "page": 52,
+   "title": "Map Tiles-Image",
+   "points": [
+    "Zoom=",
+    "Zoom=",
+    "Image Pyramid(影像金字塔)",
+    "Encoding of tiles",
+    "Zoom=",
+    "(x,y)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 53,
+   "title": "Common map tile service standard",
+   "points": [
+    "Vector Tile",
+    "Vector tiles are packets of geographic data, packaged into pre-defined",
+    "roughly-square shaped \"tiles\" for transfer over the web.",
+    "Similar to tiled raster map with levels. The vector tile services offer",
+    "vector data such as GeoJSON, TopoJSON and MapBox Vector Tile(MVT).",
+    "The style of data in vector tile is adjustable."
+   ],
+   "qs": [
+    "g4-G083",
+    "g4-G084",
+    "g4-G085",
+    "w09-p21"
+   ]
+  },
+  {
+   "page": 55,
+   "title": "OGC WMTS in QGIS",
+   "points": [
+    "Example: NLSC- http://maps.nlsc.gov.tw/S_Maps/wmts",
+    "Layer->Add Layer-> Add WMS/WMTS Layer",
+    "Server connection settings",
+    "url.txt"
+   ],
+   "qs": [
+    "g4-G090",
+    "g4-G091",
+    "g4-G092",
+    "g4-G097"
+   ]
+  },
+  {
+   "page": 56,
+   "title": "References",
+   "points": [
+    "GIS: A Computing Perspective, Second Edition.",
+    "GeoJSON:",
+    "OSM: OpenStreetMap"
+   ],
+   "qs": []
+  }
+ ]
+}

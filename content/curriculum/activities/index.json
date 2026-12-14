@@ -1,0 +1,7 @@
+{
+ "note": "packs the game loads; status per activity is in ../review.json",
+ "packs": [
+  "fc017-pack-01.json",
+  "hw9-imported.json"
+ ]
+}

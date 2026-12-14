@@ -1,0 +1,2335 @@
+{
+ "note": "審核紀錄。狀態只能由 tools/curriculum/review.mjs 依人工指令往前推（validated 由 validate.mjs --write 自動設定）。AI 不能寫入 human-reviewed／approved／published。",
+ "activities": {
+  "fc17-seq-stock-flow": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-code-ajax",
+    "w07-lecture-php-basics",
+    "w08-lecture-spatial-database",
+    "w03-lecture-jquery"
+   ],
+   "title": "阿禾的庫存查詢：從選單到表格",
+   "hash": "99b3334c5e530602"
+  },
+  "fc17-seq-async-console": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-code-ajax",
+    "w03-lecture-jquery"
+   ],
+   "title": "Hello!! 為什麼先印出來？",
+   "hash": "0324910d5c934673"
+  },
+  "fc17-seq-php-request": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-lecture-php-basics",
+    "w07-practice-php-basics#q-3525e202"
+   ],
+   "title": "一個 .php 網頁是怎麼送到你眼前的",
+   "hash": "1c38752a7cf2283a"
+  },
+  "fc17-seq-php-db-steps": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-lecture-spatial-database",
+    "w08-code-php-mariadb"
+   ],
+   "title": "PHP 連 MariaDB 的固定步驟",
+   "hash": "e77093d4b45b54b2"
+  },
+  "fc17-seq-leaflet-popup": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-lecture-openlayers-framework",
+    "w06-practice-openlayers-framework#q-6f202a67"
+   ],
+   "title": "地圖桌的 Popup 是什麼時候做好的？（Leaflet）",
+   "hash": "8f7f9a67345ca29b"
+  },
+  "fc17-seq-sql-clauses": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-lecture-spatial-database",
+    "w08-practice-spatial-database#q-40a87cfa"
+   ],
+   "title": "SELECT 的各個子句依什麼順序作用",
+   "hash": "3c2e05ddafd8f434"
+  },
+  "fc17-arch-webgis-files": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-lecture-openlayers-framework",
+    "w06-practice-openlayers-framework#q-438eb4ea",
+    "w06-code-framework"
+   ],
+   "title": "W06 框架：每個檔案負責什麼",
+   "hash": "cbe78f293c18d91e"
+  },
+  "fc17-arch-stock-files": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-lecture-php-basics",
+    "w08-lecture-spatial-database",
+    "w07-code-ajax",
+    "w08-code-php-mariadb"
+   ],
+   "title": "庫存查詢網頁：誰負責哪一段",
+   "hash": "0401bd7c30448a5f"
+  },
+  "fc17-arch-change-request": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-code-ajax",
+    "w08-lecture-spatial-database",
+    "w03-lecture-jquery"
+   ],
+   "title": "新需求：只看價格高於某個數字的商品",
+   "hash": "b9798475ad426aa1"
+  },
+  "fc17-arch-where-runs": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-lecture-php-basics",
+    "w08-lecture-spatial-database",
+    "w06-lecture-openlayers-framework"
+   ],
+   "title": "每段程式在哪裡執行",
+   "hash": "c86992e50055a76c"
+  },
+  "fc17-arch-proxy": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-code-proxy",
+    "w07-lecture-php-basics",
+    "w07-practice-php-basics#q-07dc25bf"
+   ],
+   "title": "被 CORS 擋住時，PHP 代理怎麼幫忙",
+   "hash": "8129e5f07d3435a4"
+  },
+  "fc17-arch-who-draws": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-lecture-php-basics",
+    "w06-lecture-openlayers-framework",
+    "w08-lecture-spatial-database"
+   ],
+   "title": "地圖上的點是誰畫出來的？",
+   "hash": "3531842781f381b0"
+  },
+  "fc17-con-get-post": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-lecture-jquery",
+    "w03-practice-jquery#q-52586668",
+    "w07-code-ajax"
+   ],
+   "title": "GET 還是 POST？",
+   "hash": "c7e6449fa0b46e26"
+  },
+  "fc17-con-json-geojson": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-lecture-javascript",
+    "w06-lecture-openlayers-framework",
+    "w04-lecture-gis-data-model"
+   ],
+   "title": "JSON 與 GeoJSON",
+   "hash": "53a703cfa92ce108"
+  },
+  "fc17-con-browser-memory": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework#q-d756b4bd",
+    "w08-lecture-spatial-database"
+   ],
+   "title": "刪掉的圖徵為什麼重新整理又回來？",
+   "hash": "543a226fc8ddaac6"
+  },
+  "fc17-con-pk-fk": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-lecture-spatial-database",
+    "w08-practice-spatial-database#q-b9306d91"
+   ],
+   "title": "goods 與 sales：主鍵和關聯",
+   "hash": "90834c7c1d77de06"
+  },
+  "fc17-con-crs": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-lecture-gis-data-model",
+    "w06-practice-openlayers-framework#q-af816e6f"
+   ],
+   "title": "看數字猜座標系統",
+   "hash": "36e39aa731365bb6"
+  },
+  "fc17-trace-mineral-popup": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework#q-44a4ddef",
+    "w06-lecture-openlayers-framework",
+    "w06-code-webgis-system"
+   ],
+   "title": "諾拉的礦物資訊圖：大礦脈的 Popup 是空的",
+   "hash": "7e298c5074c21b63"
+  },
+  "fc17-debug-param-name": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-code-ajax",
+    "w07-lecture-php-basics",
+    "w03-lecture-jquery"
+   ],
+   "title": "選了魚類，表格卻是空的",
+   "hash": "3a934aa09c2fb043"
+  },
+  "fc17-debug-json-header": {
+   "status": "validated",
+   "origin": "adapted",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-code-ajax",
+    "w07-note-php"
+   ],
+   "title": "標頭說是 JSON，內容卻不是",
+   "hash": "ff593f709631f20f"
+  },
+  "fc17-trace-sql-result": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-lecture-spatial-database",
+    "w07-lecture-php-basics",
+    "w08-practice-spatial-database#t-545add10"
+   ],
+   "title": "追蹤查詢結果：從 SQL 到 JSON 到表格",
+   "hash": "33ee4a949dded84c"
+  },
+  "fc17-debug-no-update": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-lecture-jquery",
+    "w03-practice-jquery#t-545f678a"
+   ],
+   "title": "回應成功了，表格卻沒變",
+   "hash": "d54c58ed2b9a587c"
+  },
+  "fc17-syn-php-get": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-lecture-php-basics",
+    "w07-note-php"
+   ],
+   "title": "PHP 讀網址參數",
+   "hash": "53f9fda0f7d9482f"
+  },
+  "fc17-syn-jq-ajax": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-lecture-jquery",
+    "w07-code-ajax"
+   ],
+   "title": "寫對 $.ajax 的設定",
+   "hash": "dc95a64e61db1610"
+  },
+  "fc17-design-mineral-site": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:54:42.462Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-lecture-openlayers-framework",
+    "w07-lecture-php-basics",
+    "w08-lecture-spatial-database",
+    "w08-practice-spatial-database#t-085636dd",
+    "w07-code-ajax"
+   ],
+   "title": "設計一個礦點查詢 WebGIS 網站",
+   "hash": "1cfc9e2437f75516"
+  },
+  "w01-practice-web-basics#q-731f8d6e": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w01-practice-web-basics"
+   ],
+   "title": "W01 課後練習：WebGIS 概念、HTML 與 CSS（第 1 題）",
+   "hash": "49b2e6c969812c94"
+  },
+  "w01-practice-web-basics#q-27ce63e2": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w01-practice-web-basics"
+   ],
+   "title": "W01 課後練習：WebGIS 概念、HTML 與 CSS（第 2 題）",
+   "hash": "3bd308df97972612"
+  },
+  "w01-practice-web-basics#q-562a3542": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w01-practice-web-basics"
+   ],
+   "title": "W01 課後練習：WebGIS 概念、HTML 與 CSS（第 3 題）",
+   "hash": "1a7bcc1bcf36542d"
+  },
+  "w01-practice-web-basics#q-fcb2a064": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w01-practice-web-basics"
+   ],
+   "title": "W01 課後練習：WebGIS 概念、HTML 與 CSS（第 4 題）",
+   "hash": "9587573de6d1c628"
+  },
+  "w01-practice-web-basics#q-8c5d9216": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w01-practice-web-basics"
+   ],
+   "title": "W01 課後練習：WebGIS 概念、HTML 與 CSS（第 5 題）",
+   "hash": "f9d094d08d6b1057"
+  },
+  "w01-practice-web-basics#q-6493d9ea": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w01-practice-web-basics"
+   ],
+   "title": "W01 課後練習：WebGIS 概念、HTML 與 CSS（第 6 題）",
+   "hash": "af0ed77ca716c297"
+  },
+  "w01-practice-web-basics#q-c4122f00": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w01-practice-web-basics"
+   ],
+   "title": "W01 課後練習：WebGIS 概念、HTML 與 CSS（第 7 題）",
+   "hash": "ff15ea0d45b31832"
+  },
+  "w01-practice-web-basics#q-dd84ddd1": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w01-practice-web-basics"
+   ],
+   "title": "W01 課後練習：WebGIS 概念、HTML 與 CSS（第 8 題）",
+   "hash": "3d7f185ed9af6ea7"
+  },
+  "w02-practice-javascript#q-c0fcb2ad": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-practice-javascript"
+   ],
+   "title": "W02 課後練習：JavaScript 與 GeoJSON（第 1 題）",
+   "hash": "be6d827fd140db40"
+  },
+  "w02-practice-javascript#q-218227e8": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-practice-javascript"
+   ],
+   "title": "W02 課後練習：JavaScript 與 GeoJSON（第 2 題）",
+   "hash": "aabc126d29a242d9"
+  },
+  "w02-practice-javascript#q-19bd3137": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-practice-javascript"
+   ],
+   "title": "W02 課後練習：JavaScript 與 GeoJSON（第 3 題）",
+   "hash": "20e878801fc43d0e"
+  },
+  "w02-practice-javascript#q-56449562": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-practice-javascript"
+   ],
+   "title": "W02 課後練習：JavaScript 與 GeoJSON（第 4 題）",
+   "hash": "c9c33cc93c0319a3"
+  },
+  "w02-practice-javascript#q-8ff8b5f5": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-practice-javascript"
+   ],
+   "title": "W02 課後練習：JavaScript 與 GeoJSON（第 5 題）",
+   "hash": "dbc3336c6667618a"
+  },
+  "w02-practice-javascript#q-93380226": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-practice-javascript"
+   ],
+   "title": "W02 課後練習：JavaScript 與 GeoJSON（第 6 題）",
+   "hash": "af5464597616c556"
+  },
+  "w02-practice-javascript#q-e9f4ae54": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-practice-javascript"
+   ],
+   "title": "W02 課後練習：JavaScript 與 GeoJSON（第 7 題）",
+   "hash": "0f9d9c843b0d14e0"
+  },
+  "w02-practice-javascript#q-a62932fd": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w02-practice-javascript"
+   ],
+   "title": "W02 課後練習：JavaScript 與 GeoJSON（第 8 題）",
+   "hash": "d8ad8aeba2be8e18"
+  },
+  "w03-practice-jquery#q-47cbea80": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-practice-jquery"
+   ],
+   "title": "W03 課後練習：jQuery（第 1 題）",
+   "hash": "703df43aac181b89"
+  },
+  "w03-practice-jquery#q-9ec6ea1e": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-practice-jquery"
+   ],
+   "title": "W03 課後練習：jQuery（第 2 題）",
+   "hash": "d45ccdc77013fd88"
+  },
+  "w03-practice-jquery#q-f9d8e552": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-practice-jquery"
+   ],
+   "title": "W03 課後練習：jQuery（第 3 題）",
+   "hash": "9f8f1efb490ae238"
+  },
+  "w03-practice-jquery#q-33160679": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-practice-jquery"
+   ],
+   "title": "W03 課後練習：jQuery（第 4 題）",
+   "hash": "b9203b86a3329c02"
+  },
+  "w03-practice-jquery#q-dfc7c965": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-practice-jquery"
+   ],
+   "title": "W03 課後練習：jQuery（第 5 題）",
+   "hash": "7bad4fd1d9f0a0db"
+  },
+  "w03-practice-jquery#q-4c4d8162": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-practice-jquery"
+   ],
+   "title": "W03 課後練習：jQuery（第 6 題）",
+   "hash": "490d6951b9f2c672"
+  },
+  "w03-practice-jquery#q-6d5e7728": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-practice-jquery"
+   ],
+   "title": "W03 課後練習：jQuery（第 7 題）",
+   "hash": "10784f0bf9a8144d"
+  },
+  "w03-practice-jquery#q-52586668": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w03-practice-jquery"
+   ],
+   "title": "W03 課後練習：jQuery（第 8 題）",
+   "hash": "80bf9ba254726fe0"
+  },
+  "w04-practice-gis-data#q-5ca3e5b6": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-practice-gis-data"
+   ],
+   "title": "W04 課後練習：資料模型、座標系統與圖磚（第 1 題）",
+   "hash": "417e9974af65b27c"
+  },
+  "w04-practice-gis-data#q-47ea5c95": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-practice-gis-data"
+   ],
+   "title": "W04 課後練習：資料模型、座標系統與圖磚（第 2 題）",
+   "hash": "0feb12fbb66f2fcd"
+  },
+  "w04-practice-gis-data#q-3cf3ca20": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-practice-gis-data"
+   ],
+   "title": "W04 課後練習：資料模型、座標系統與圖磚（第 3 題）",
+   "hash": "0a707e14aabbe5ac"
+  },
+  "w04-practice-gis-data#q-80e713e1": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-practice-gis-data"
+   ],
+   "title": "W04 課後練習：資料模型、座標系統與圖磚（第 4 題）",
+   "hash": "8ac4640083bf05e4"
+  },
+  "w04-practice-gis-data#q-0afea316": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-practice-gis-data"
+   ],
+   "title": "W04 課後練習：資料模型、座標系統與圖磚（第 5 題）",
+   "hash": "517909b707c25f5a"
+  },
+  "w04-practice-gis-data#q-35602b64": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-practice-gis-data"
+   ],
+   "title": "W04 課後練習：資料模型、座標系統與圖磚（第 6 題）",
+   "hash": "71a0d129c9b8416a"
+  },
+  "w04-practice-gis-data#q-8ad716bd": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-practice-gis-data"
+   ],
+   "title": "W04 課後練習：資料模型、座標系統與圖磚（第 7 題）",
+   "hash": "fe7f3eb53b9268f5"
+  },
+  "w04-practice-gis-data#q-444d4787": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w04-practice-gis-data"
+   ],
+   "title": "W04 課後練習：資料模型、座標系統與圖磚（第 8 題）",
+   "hash": "5fd490fb5908ab3f"
+  },
+  "w05-practice-openlayers-basics#q-f61cb120": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w05-practice-openlayers-basics"
+   ],
+   "title": "W05 課後練習：OpenLayers 入門（第 1 題）",
+   "hash": "f8004b4228d8c3ed"
+  },
+  "w05-practice-openlayers-basics#q-ea2b82dc": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w05-practice-openlayers-basics"
+   ],
+   "title": "W05 課後練習：OpenLayers 入門（第 2 題）",
+   "hash": "2e2a9886383fb6ee"
+  },
+  "w05-practice-openlayers-basics#q-34d701bd": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w05-practice-openlayers-basics"
+   ],
+   "title": "W05 課後練習：OpenLayers 入門（第 3 題）",
+   "hash": "27a32aa5eb9a1c5d"
+  },
+  "w05-practice-openlayers-basics#q-2a6bc0d3": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w05-practice-openlayers-basics"
+   ],
+   "title": "W05 課後練習：OpenLayers 入門（第 4 題）",
+   "hash": "46d6a3557c790f43"
+  },
+  "w05-practice-openlayers-basics#q-cd5ae02a": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w05-practice-openlayers-basics"
+   ],
+   "title": "W05 課後練習：OpenLayers 入門（第 5 題）",
+   "hash": "41d7110d2589d6a5"
+  },
+  "w05-practice-openlayers-basics#q-620d8c0c": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w05-practice-openlayers-basics"
+   ],
+   "title": "W05 課後練習：OpenLayers 入門（第 6 題）",
+   "hash": "c10055f771504e66"
+  },
+  "w05-practice-openlayers-basics#q-41abafbc": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w05-practice-openlayers-basics"
+   ],
+   "title": "W05 課後練習：OpenLayers 入門（第 7 題）",
+   "hash": "c2e1c159c932ea83"
+  },
+  "w05-practice-openlayers-basics#q-92a63ff0": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w05-practice-openlayers-basics"
+   ],
+   "title": "W05 課後練習：OpenLayers 入門（第 8 題）",
+   "hash": "3c6abf92430cc82d"
+  },
+  "w06-practice-openlayers-framework#q-438eb4ea": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 1 題）",
+   "hash": "68d4e10f6dcf2b6c"
+  },
+  "w06-practice-openlayers-framework#q-547db5a9": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 2 題）",
+   "hash": "c58273220c3d43f2"
+  },
+  "w06-practice-openlayers-framework#q-e319f8a2": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 3 題）",
+   "hash": "890ae5a95c833522"
+  },
+  "w06-practice-openlayers-framework#q-6f202a67": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 4 題）",
+   "hash": "e3d5bd8262d6d8bb"
+  },
+  "w06-practice-openlayers-framework#q-519d925c": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 5 題）",
+   "hash": "41d09ac338a1537f"
+  },
+  "w06-practice-openlayers-framework#q-9bd12f84": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 6 題）",
+   "hash": "df694232b5fbd687"
+  },
+  "w06-practice-openlayers-framework#q-af816e6f": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 7 題）",
+   "hash": "b216fcf9edeb3c31"
+  },
+  "w06-practice-openlayers-framework#q-5b3cf1fc": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 8 題）",
+   "hash": "c5066c76d6eb9959"
+  },
+  "w06-practice-openlayers-framework#q-44a4ddef": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 9 題）",
+   "hash": "c9172274234ad624"
+  },
+  "w06-practice-openlayers-framework#q-d756b4bd": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework"
+   ],
+   "title": "W06 課後練習：樣式、Popup、座標轉換與繪圖（第 10 題）",
+   "hash": "75f302bb7732eebe"
+  },
+  "w07-practice-php-basics#q-3525e202": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-practice-php-basics"
+   ],
+   "title": "W07 課後練習：PHP 入門（第 1 題）",
+   "hash": "346f619af66446f3"
+  },
+  "w07-practice-php-basics#q-58a43794": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-practice-php-basics"
+   ],
+   "title": "W07 課後練習：PHP 入門（第 2 題）",
+   "hash": "7a917e3eaa5b7fcd"
+  },
+  "w07-practice-php-basics#q-dcfebc9d": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-practice-php-basics"
+   ],
+   "title": "W07 課後練習：PHP 入門（第 3 題）",
+   "hash": "5f8a06403fe0eda5"
+  },
+  "w07-practice-php-basics#q-5af3dc33": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-practice-php-basics"
+   ],
+   "title": "W07 課後練習：PHP 入門（第 4 題）",
+   "hash": "cac5ecd07a04cd66"
+  },
+  "w07-practice-php-basics#q-9e5d6881": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-practice-php-basics"
+   ],
+   "title": "W07 課後練習：PHP 入門（第 5 題）",
+   "hash": "553b69b506e6636e"
+  },
+  "w07-practice-php-basics#q-ad6f5551": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-practice-php-basics"
+   ],
+   "title": "W07 課後練習：PHP 入門（第 6 題）",
+   "hash": "6a94ca4cde6c9960"
+  },
+  "w07-practice-php-basics#q-8ae6d749": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-practice-php-basics"
+   ],
+   "title": "W07 課後練習：PHP 入門（第 7 題）",
+   "hash": "f0521f4a7e88dd75"
+  },
+  "w07-practice-php-basics#q-07dc25bf": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w07-practice-php-basics"
+   ],
+   "title": "W07 課後練習：PHP 入門（第 8 題）",
+   "hash": "6d2c0e44f7e8aca3"
+  },
+  "w08-practice-spatial-database#q-b6581545": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-practice-spatial-database"
+   ],
+   "title": "W08 課後練習：ER 模型、SQL 與 PHP 連資料庫（第 1 題）",
+   "hash": "7445c963a232a862"
+  },
+  "w08-practice-spatial-database#q-0b95258b": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-practice-spatial-database"
+   ],
+   "title": "W08 課後練習：ER 模型、SQL 與 PHP 連資料庫（第 2 題）",
+   "hash": "47b00d28cbe2dc09"
+  },
+  "w08-practice-spatial-database#q-053f9450": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-practice-spatial-database"
+   ],
+   "title": "W08 課後練習：ER 模型、SQL 與 PHP 連資料庫（第 3 題）",
+   "hash": "88b26015455153e6"
+  },
+  "w08-practice-spatial-database#q-b9306d91": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-practice-spatial-database"
+   ],
+   "title": "W08 課後練習：ER 模型、SQL 與 PHP 連資料庫（第 4 題）",
+   "hash": "56b7a07a1ae70538"
+  },
+  "w08-practice-spatial-database#q-40a87cfa": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-practice-spatial-database"
+   ],
+   "title": "W08 課後練習：ER 模型、SQL 與 PHP 連資料庫（第 5 題）",
+   "hash": "2b6770c0d8b87bea"
+  },
+  "w08-practice-spatial-database#q-35918344": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-practice-spatial-database"
+   ],
+   "title": "W08 課後練習：ER 模型、SQL 與 PHP 連資料庫（第 6 題）",
+   "hash": "78c396f84a595fb5"
+  },
+  "w08-practice-spatial-database#q-17ee517a": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-practice-spatial-database"
+   ],
+   "title": "W08 課後練習：ER 模型、SQL 與 PHP 連資料庫（第 7 題）",
+   "hash": "2d816911b6e52d54"
+  },
+  "w08-practice-spatial-database#q-377c7fef": {
+   "status": "validated",
+   "origin": "imported",
+   "pack": "hw9-imported",
+   "history": [
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-11T07:55:12.054Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-practice-spatial-database"
+   ],
+   "title": "W08 課後練習：ER 模型、SQL 與 PHP 連資料庫（第 8 題）",
+   "hash": "ce0ca28ebbf99c22"
+  },
+  "fc17-transfer-popup-schemas": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-13T09:25:39.562Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-13T09:25:39.562Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework#q-44a4ddef",
+    "w06-lecture-openlayers-framework",
+    "w06-code-webgis-system"
+   ],
+   "title": "遷移題：營地據點與補給站的 Popup",
+   "hash": "efb0a75f3ddb9632"
+  },
+  "fc17-transfer-popup-schemas-2": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-13T09:52:37.622Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-13T09:52:37.622Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w06-practice-openlayers-framework#q-44a4ddef",
+    "w06-lecture-openlayers-framework",
+    "w06-code-webgis-system"
+   ],
+   "title": "遷移題（二）：步道與觀景點的 Popup",
+   "hash": "2b30b400055b8c20"
+  },
+  "fc17-transfer-sql-result": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-13T09:52:37.622Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-13T09:52:37.622Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-lecture-spatial-database",
+    "w07-lecture-php-basics",
+    "w08-practice-spatial-database#t-545add10"
+   ],
+   "title": "遷移題：步道查詢，從 SQL 到 JSON 到表格",
+   "hash": "4e39bbde43d3ae2c"
+  },
+  "fc17-transfer-sql-result-2": {
+   "status": "validated",
+   "origin": "ai-generated",
+   "pack": "fc017-pack-01",
+   "history": [
+    {
+     "at": "2026-12-13T09:52:37.622Z",
+     "to": "draft",
+     "by": "validate.mjs",
+     "note": "從 AI 生成的活動包登錄"
+    },
+    {
+     "at": "2026-12-13T09:52:37.622Z",
+     "to": "validated",
+     "by": "validate.mjs",
+     "note": "自動檢查通過"
+    }
+   ],
+   "sources": [
+    "w08-lecture-spatial-database",
+    "w07-lecture-php-basics",
+    "w08-practice-spatial-database#t-545add10"
+   ],
+   "title": "遷移題（二）：漁獲查詢，從 SQL 到 JSON 到表格",
+   "hash": "723e8ec9cb589ba6"
+  }
+ }
+}

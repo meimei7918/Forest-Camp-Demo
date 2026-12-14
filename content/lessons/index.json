@@ -1,0 +1,60 @@
+{
+ "lessons": [
+  {
+   "id": "intro",
+   "file": "intro.json",
+   "title": "課程簡介：Web GIS Introduction",
+   "date": "2026-10-08",
+   "cards": 30,
+   "questions": 0
+  },
+  {
+   "id": "devenv",
+   "file": "devenv.json",
+   "title": "開發環境",
+   "date": "2026-10-08",
+   "cards": 20,
+   "questions": 0
+  },
+  {
+   "id": "html",
+   "file": "html.json",
+   "title": "HTML",
+   "date": "2026-10-08",
+   "cards": 21,
+   "questions": 36
+  },
+  {
+   "id": "css",
+   "file": "css.json",
+   "title": "CSS",
+   "date": "2026-10-15",
+   "cards": 28,
+   "questions": 39
+  },
+  {
+   "id": "js",
+   "file": "js.json",
+   "title": "JavaScript",
+   "date": "2026-10-15",
+   "cards": 44,
+   "questions": 70
+  },
+  {
+   "id": "jquery",
+   "file": "jquery.json",
+   "title": "jQuery",
+   "date": "2026-10-22",
+   "cards": 49,
+   "questions": 72
+  },
+  {
+   "id": "gisdm",
+   "file": "gisdm.json",
+   "title": "GIS 資料模型與 OpenGIS",
+   "date": "2026-10-29",
+   "cards": 51,
+   "questions": 90
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "boss-a1",
+  "family": "A1",
+  "variant": "original",
+  "title": "開拓者個人首頁",
+  "source": "課堂 Assignment 1",
+  "deadline": "2026-10-14T23:59:00+08:00",
+  "status": "past-due-record",
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "姓名與系所",
+      "check": "dom",
+      "skills": [
+        "HTML.STRUCT.DOCUMENT"
+      ]
+    },
+    {
+      "id": "r2",
+      "text": "簡短自我介紹",
+      "check": "dom",
+      "skills": [
+        "HTML.TEXT.HEADING"
+      ]
+    },
+    {
+      "id": "r3",
+      "text": "興趣或嗜好",
+      "check": "dom",
+      "skills": [
+        "HTML.LIST.BASIC"
+      ]
+    },
+    {
+      "id": "r4",
+      "text": "至少一張圖片",
+      "check": "dom:img[alt]",
+      "skills": [
+        "HTML.IMG.BASIC"
+      ]
+    },
+    {
+      "id": "r5",
+      "text": "至少一個超連結",
+      "check": "dom:a[href]",
+      "skills": [
+        "HTML.LINK.ANCHOR"
+      ]
+    },
+    {
+      "id": "r6",
+      "text": "至少一個清單",
+      "check": "dom:ul,ol",
+      "skills": [
+        "HTML.LIST.BASIC"
+      ]
+    },
+    {
+      "id": "r7",
+      "text": "至少一個表格",
+      "check": "dom:table",
+      "skills": [
+        "HTML.TABLE.BASIC"
+      ]
+    },
+    {
+      "id": "r8",
+      "text": "inline、internal、external 三種 CSS",
+      "check": "static",
+      "skills": [
+        "CSS.APPLY.INLINE",
+        "CSS.APPLY.INTERNAL",
+        "CSS.APPLY.EXTERNAL"
+      ]
+    },
+    {
+      "id": "r9",
+      "text": "RWD",
+      "check": "viewport",
+      "skills": [
+        "CSS.RWD.BASIC"
+      ]
+    }
+  ],
+  "report": [
+    "zip 程式碼（html、css、Dockerfile 等）",
+    "PDF 報告含截圖與網址",
+    "說明程式碼",
+    "AI 使用需清楚揭露與引用"
+  ],
+  "worldReward": "營地住所改建資格與裝飾"
+}

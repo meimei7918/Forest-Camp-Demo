@@ -1,0 +1,131 @@
+{
+  "id": "boss-a2",
+  "family": "A2",
+  "variant": "original",
+  "title": "十題問答遊戲",
+  "source": "課堂 Assignment 2",
+  "deadline": "2026-10-28T23:59:00+08:00",
+  "status": "active",
+  "summary": "設計含十題與計分系統的遊戲，主題不限（如地點資訊、人物傳記）。",
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "十道題目",
+      "check": "static:題目資料 ≥10 筆",
+      "skills": [
+        "JS.ARRAY.BASIC"
+      ]
+    },
+    {
+      "id": "r2",
+      "text": "至少一個陣列",
+      "check": "static:ArrayExpression",
+      "skills": [
+        "JS.ARRAY.BASIC"
+      ]
+    },
+    {
+      "id": "r3",
+      "text": "至少一個函式",
+      "check": "static:FunctionDeclaration|ArrowFunction",
+      "skills": [
+        "JS.FUNC.BASIC"
+      ]
+    },
+    {
+      "id": "r4",
+      "text": "至少一個獨立 js 檔",
+      "check": "static:script[src]",
+      "skills": [
+        "JS.USE.EXTERNAL_FILE"
+      ]
+    },
+    {
+      "id": "r5",
+      "text": "CSS 美化",
+      "check": "static:style/link",
+      "skills": [
+        "CSS.APPLY.EXTERNAL"
+      ]
+    },
+    {
+      "id": "r6",
+      "text": "響應式設計",
+      "check": "viewport:375/768/1200 無橫向捲動",
+      "skills": [
+        "CSS.RWD.BASIC"
+      ]
+    },
+    {
+      "id": "r7",
+      "text": "計分系統",
+      "check": "behavior:作答後分數改變",
+      "skills": [
+        "JS.DOM.EVENT",
+        "JS.COND.IF"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "n": 1,
+      "name": "題庫資料",
+      "req": [
+        "r1",
+        "r2"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "判分與計分函式",
+      "req": [
+        "r3",
+        "r7"
+      ]
+    },
+    {
+      "n": 3,
+      "name": "拆出 js 檔並接上頁面",
+      "req": [
+        "r4"
+      ]
+    },
+    {
+      "n": 4,
+      "name": "CSS 與 RWD",
+      "req": [
+        "r5",
+        "r6"
+      ]
+    },
+    {
+      "n": 5,
+      "name": "報告",
+      "req": [],
+      "report": [
+        "zip：HTML、獨立 .js、.css",
+        "PDF：截圖要看得到網址（URL）",
+        "逐段說明 scripts",
+        "AI 使用揭露與引用"
+      ]
+    }
+  ],
+  "supportLimit": "Boss 提示至 H4（局部框架），H5 不提供完整專案碼，只提供失敗子系統的小範例",
+  "variants": {
+    "parallel": "換主題與資料，限制不變",
+    "enhanced": "加計時（setInterval）、最高分（localStorage）、jQuery 動畫",
+    "mastery": "改為地圖問答，資料用 GeoJSON（第三階段後）"
+  },
+  "worldReward": "工坊啟用；玩家自製問答可在營地「問答亭」遊玩（選配）",
+  "limits": [
+    "行為驗收需沙盒 iframe 模擬點擊，不同寫法可能無法全自動判斷，剩餘項目以自評加人工確認",
+    "報告屬於你自己的課堂文件，遊戲只提供檢查清單，不代寫"
+  ],
+  "deliverables": [
+    "zip：HTML、獨立 .js 檔、.css 檔",
+    "PDF 報告：螢幕截圖（要看得到網址 URL）",
+    "逐段說明 scripts",
+    "揭露並引用 AI 使用"
+  ],
+  "deadlineText": "2026/10/28（三）23:59"
+}

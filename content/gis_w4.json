@@ -1,0 +1,3597 @@
+{
+ "packs": [
+  {
+   "id": "gis-w4",
+   "title": "GIS 資料模型與 OpenGIS（第 4 週題庫）",
+   "questions": [
+    {
+     "id": "g4-G001",
+     "title": "GIS 基礎與資料模型・G001",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下列哪一項最符合 GIS 在講義中的定義？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 2 頁",
+     "explain": "GIS 用於擷取、建模、儲存、檢索、共享、操作、分析與呈現具有地理參照的資料。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "只能製作靜態地圖的繪圖工具",
+      "能處理與分析地理參照資料的電腦資訊系統",
+      "只能輸入 GPS 座標的裝置",
+      "專門提供衛星影像的網站"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "不要只把 GIS 當成畫地圖的軟體。",
+      "H2": "回想第 2 頁列出的資料生命週期與分析功能。",
+      "H3": "教材：GISDataModel.pdf 第 2 頁。",
+      "H4": "答案的開頭是「能處理」。",
+      "H5": "答案：能處理與分析地理參照資料的電腦資訊系統"
+     }
+    },
+    {
+     "id": "g4-G002",
+     "title": "GIS 基礎與資料模型・G002",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "按照教材 GIS design 的流程，Initial study 之後緊接著是哪一階段？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 3 頁",
+     "explain": "初步需求研究後接 data model，再進行 system analysis、design、implementation、maintenance。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "System maintenance",
+      "System implementation",
+      "Data model",
+      "System design"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "回想從需求到實作前的資料抽象化工作。",
+      "H2": "這是定義資料如何表達世界的階段。",
+      "H3": "教材：GISDataModel.pdf 第 3 頁。",
+      "H4": "答案的開頭是「Dat」。",
+      "H5": "答案：Data model"
+     }
+    },
+    {
+     "id": "g4-G003",
+     "title": "GIS 基礎與資料模型・G003",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "在講義 WebGIS 三層次架構中，查詢與套疊（query、overlay）屬於哪一層？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 4 頁",
+     "explain": "Basic GIS 主要提供資訊、識別、查詢與套疊。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Advanced GIS",
+      "Basic GIS",
+      "Medium GIS",
+      "Data warehouse"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "區分資訊提供與真正的分析工作。",
+      "H2": "看金字塔最底層的例子。",
+      "H3": "教材：GISDataModel.pdf 第 4 頁。",
+      "H4": "答案的開頭是「Bas」。",
+      "H5": "答案：Basic GIS"
+     }
+    },
+    {
+     "id": "g4-G004",
+     "title": "GIS 基礎與資料模型・G004",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "進行 spatial analysis、statistical analysis 較接近哪個 WebGIS 層次？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 4 頁",
+     "explain": "Medium GIS 包含操作、空間分析及統計分析。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Medium GIS",
+      "Advanced GIS",
+      "Basic GIS",
+      "Presentation only"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "這不只是展示資訊，但也還不是提出策略建議。",
+      "H2": "看金字塔中間層的文字。",
+      "H3": "教材：GISDataModel.pdf 第 4 頁。",
+      "H4": "答案的開頭是「Med」。",
+      "H5": "答案：Medium GIS"
+     }
+    },
+    {
+     "id": "g4-G005",
+     "title": "GIS 基礎與資料模型・G005",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "提供策略、建議、知識分享的 WebGIS 應歸類為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 4 頁",
+     "explain": "Advanced GIS 強調策略、推薦與知識分享。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Basic GIS",
+      "Raster GIS",
+      "Advanced GIS",
+      "Digitizing GIS"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "區分「分析結果」與「決策支援」。",
+      "H2": "講義金字塔最上方的例子。",
+      "H3": "教材：GISDataModel.pdf 第 4 頁。",
+      "H4": "答案的開頭是「Adv」。",
+      "H5": "答案：Advanced GIS"
+     }
+    },
+    {
+     "id": "g4-G006",
+     "title": "GIS 基礎與資料模型・G006",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "將 vector 轉為 raster，英文稱為什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 5 頁",
+     "explain": "教材將 vector-to-raster 稱為 rasterization；反向稱為 vectorization。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Georeferencing",
+      "Vectorization",
+      "Rasterization",
+      "Projection"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "先分清楚轉換方向。",
+      "H2": "目標格式是 raster。",
+      "H3": "教材：GISDataModel.pdf 第 5 頁。",
+      "H4": "答案的開頭是「Ras」。",
+      "H5": "答案：Rasterization"
+     }
+    },
+    {
+     "id": "g4-G007",
+     "title": "GIS 基礎與資料模型・G007",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "將 raster 轉為 vector，英文稱為什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 5 頁",
+     "explain": "raster-to-vector 稱為 vectorization。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Rasterization",
+      "Vectorization",
+      "Classification",
+      "Tiling"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "這次目標是具有點線面幾何的資料。",
+      "H2": "不要與 rasterization 搞反。",
+      "H3": "教材：GISDataModel.pdf 第 5 頁。",
+      "H4": "答案的開頭是「Vec」。",
+      "H5": "答案：Vectorization"
+     }
+    },
+    {
+     "id": "g4-G008",
+     "title": "GIS 基礎與資料模型・G008",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Raster 格網中，如何定位每一個 cell？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 6 頁",
+     "explain": "每一個 raster cell 在陣列中以 row 與 column 指定位置，並具備 pixel value。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "以列與欄（row/column）",
+      "以道路名稱",
+      "只用圖層名稱",
+      "只用行政區碼"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "想像二維陣列。",
+      "H2": "不是靠單獨儲存每格的多邊形頂點。",
+      "H3": "教材：GISDataModel.pdf 第 6 頁。",
+      "H4": "答案的開頭是「以列與」。",
+      "H5": "答案：以列與欄（row/column）"
+     }
+    },
+    {
+     "id": "g4-G009",
+     "title": "GIS 基礎與資料模型・G009",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下列哪組連續／離散 Raster 資料分類最符合講義？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 6 頁",
+     "explain": "DEM 高程屬連續資料；土地利用分類屬離散主題資料。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "高程：離散；土地利用：連續",
+      "高程：連續；土地利用：離散",
+      "兩者一定都連續",
+      "兩者一定都離散"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "看資料值是量測值還是類別。",
+      "H2": "高程數值與土地利用代碼的性質不同。",
+      "H3": "教材：GISDataModel.pdf 第 6 頁。",
+      "H4": "答案的開頭是「高程：」。",
+      "H5": "答案：高程：連續；土地利用：離散"
+     }
+    },
+    {
+     "id": "g4-G010",
+     "title": "GIS 基礎與資料模型・G010",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Vector 資料中，一個點（point）最直接由何種資訊表示？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 7 頁",
+     "explain": "Vector 的 point 可以用一組座標表示。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "格網列欄",
+      "像素顏色",
+      "座標",
+      "影像縮放等級"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "先想最基本的幾何元素。",
+      "H2": "不需要先畫封閉邊界。",
+      "H3": "教材：GISDataModel.pdf 第 7 頁。",
+      "H4": "答案的開頭是「座標」。",
+      "H5": "答案：座標"
+     }
+    },
+    {
+     "id": "g4-G011",
+     "title": "GIS 基礎與資料模型・G011",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "講義指出 Vector 相對 Raster 的一項資料儲存優點為何？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 7 頁",
+     "explain": "Vector 只需儲存感興趣的幾何點與其連結，而不必記錄整片區域每個格網。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "只存有興趣的點／幾何座標",
+      "完全不需要屬性資料",
+      "不需要座標系統",
+      "無法表示多邊形"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "思考資料如何記錄線和邊界。",
+      "H2": "比較節點座標與固定格網的資料量。",
+      "H3": "教材：GISDataModel.pdf 第 7 頁。",
+      "H4": "答案的開頭是「只存有」。",
+      "H5": "答案：只存有興趣的點／幾何座標"
+     }
+    },
+    {
+     "id": "g4-G012",
+     "title": "GIS 基礎與資料模型・G012",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "講義指出 Vector 資料模型的限制之一是什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 7 頁",
+     "explain": "Vector 常採用明確的 hard-edged boundaries，未必符合真實世界的模糊界線。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "不能表示線段",
+      "只能用於衛星影像",
+      "需要假設較明確的邊界",
+      "完全無法做 GIS 分析"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "想想濕地或植被群落的界線是否總是銳利。",
+      "H2": "關鍵字是 hard-edged boundary。",
+      "H3": "教材：GISDataModel.pdf 第 7 頁。",
+      "H4": "答案的開頭是「需要假」。",
+      "H5": "答案：需要假設較明確的邊界"
+     }
+    },
+    {
+     "id": "g4-G013",
+     "title": "GIS 基礎與資料模型・G013",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "GIS 基礎與資料模型"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "要表示平滑變化的山坡高程，在教材 Raster／Vector 對照下哪個通常較直觀？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 9 頁",
+     "explain": "教材將高程連續變化作為 Raster 的代表案例。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Raster",
+      "只用 point vector",
+      "只能用 SHP polygon",
+      "只能用 CSV 文字表"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "先問資料是連續表面還是邊界明確的物件。",
+      "H2": "連續地形可用每一格的高程值近似。",
+      "H3": "教材：GISDataModel.pdf 第 9 頁。",
+      "H4": "答案的開頭是「Ras」。",
+      "H5": "答案：Raster"
+     }
+    },
+    {
+     "id": "g4-G014",
+     "title": "座標參考系統與投影・G014",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "座標參考系統與投影"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "WGS84 地理座標（latitude / longitude）在講義表格中的 EPSG 為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 10 頁",
+     "explain": "WGS84 地理座標為 EPSG:4326，單位是度。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "EPSG:3826",
+      "EPSG:3857",
+      "EPSG:4326",
+      "EPSG:3828"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "找表格中「無投影／球面(地理)坐標」。",
+      "H2": "其座標單位不是公尺。",
+      "H3": "教材：GISDataModel.pdf 第 10 頁。",
+      "H4": "答案的開頭是「EPS」。",
+      "H5": "答案：EPSG:4326"
+     }
+    },
+    {
+     "id": "g4-G015",
+     "title": "座標參考系統與投影・G015",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "座標參考系統與投影"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "TWD97 TM2 Zone 121 對應哪個 EPSG？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 10 頁",
+     "explain": "講義列出 TWD97 TM2 Zone 121 為 EPSG:3826。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "4326",
+      "3826",
+      "3828",
+      "3857"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "找 Datum 1997 與 TM2 Zone121 的同一欄。",
+      "H2": "這是臺灣常用的平面投影座標。",
+      "H3": "教材：GISDataModel.pdf 第 10 頁。",
+      "H4": "答案的開頭是「382」。",
+      "H5": "答案：3826"
+     }
+    },
+    {
+     "id": "g4-G016",
+     "title": "座標參考系統與投影・G016",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "座標參考系統與投影"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "TWD67 TM2 Zone 121 對應哪個 EPSG？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 10 頁",
+     "explain": "講義列出 TWD67 TM2 Zone 121 為 EPSG:3828。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "3828",
+      "4326",
+      "3857",
+      "3826"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "注意 TWD67 與 TWD97 不同。",
+      "H2": "兩者 EPSG 編號很相近但不可交換。",
+      "H3": "教材：GISDataModel.pdf 第 10 頁。",
+      "H4": "答案的開頭是「382」。",
+      "H5": "答案：3828"
+     }
+    },
+    {
+     "id": "g4-G017",
+     "title": "座標參考系統與投影・G017",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "座標參考系統與投影"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "WGS84 Pseudo Mercator 網路底圖常用何種 EPSG？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 10 頁",
+     "explain": "講義將 Google Maps／OSM 等網路地圖列於 EPSG:3857 欄位。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "4326",
+      "3828",
+      "3857",
+      "3826"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "查看 EPSG 表最後一欄。",
+      "H2": "名稱帶有 Pseudo Mercator。",
+      "H3": "教材：GISDataModel.pdf 第 10 頁。",
+      "H4": "答案的開頭是「385」。",
+      "H5": "答案：3857"
+     }
+    },
+    {
+     "id": "g4-G018",
+     "title": "座標參考系統與投影・G018",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "座標參考系統與投影"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "為什麼兩份不同座標系統的 GIS 資料要先正確轉換，才能進行空間套疊？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 10 頁",
+     "explain": "座標描述方式不同，若無適當轉換可能無法對應同一真實地點。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "因為 Shapefile 不支援屬性",
+      "因為 Raster 只接受經緯度",
+      "為了讓相同位置的幾何正確對應",
+      "因為 WMTS 不可顯示投影座標"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "想像同一個地點用經緯度和公尺數值表示。",
+      "H2": "即使檔案都能打開，座標也未必能直接對齊。",
+      "H3": "教材：GISDataModel.pdf 第 10 頁。",
+      "H4": "答案的開頭是「為了讓」。",
+      "H5": "答案：為了讓相同位置的幾何正確對應"
+     }
+    },
+    {
+     "id": "g4-G019",
+     "title": "座標參考系統與投影・G019",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "座標參考系統與投影"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "講義所述臺灣政府地圖座標系統使用趨勢為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 10 頁",
+     "explain": "教材指出 1980–2000 年間多使用 TWD67；2000 年後逐漸改用 TWD97。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "2000年後主要改用 TWD67",
+      "1980–2000多用 TWD67，之後逐漸轉用 TWD97",
+      "所有年代都只用 EPSG:3857",
+      "TWD97 比 TWD67 更早全面採用"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "留意講義上方的歷史時間敘述。",
+      "H2": "2000 年前後有一個主要系統轉換。",
+      "H3": "教材：GISDataModel.pdf 第 10 頁。",
+      "H4": "答案的開頭是「198」。",
+      "H5": "答案：1980–2000多用 TWD67，之後逐漸轉用 TWD97"
+     }
+    },
+    {
+     "id": "g4-G020",
+     "title": "座標參考系統與投影・G020",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "座標參考系統與投影"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "若要用講義表格中的臺灣常用平面座標以「公尺」呈現 x/y，應優先辨識哪一組？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 10 頁",
+     "explain": "TWD97 TM2 Zone 121（EPSG:3826）在講義中為公尺單位的平面座標。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "EPSG:4326 經緯度",
+      "EPSG:3826 TWD97 TM2",
+      "GeoJSON 的文字屬性",
+      "OSM 的 relation ID"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "區分度與公尺。",
+      "H2": "不是 WGS84 經緯度 EPSG:4326。",
+      "H3": "教材：GISDataModel.pdf 第 10 頁。",
+      "H4": "答案的開頭是「EPS」。",
+      "H5": "答案：EPSG:3826 TWD97 TM2"
+     }
+    },
+    {
+     "id": "g4-G021",
+     "title": "DEM／DSM／Raster 格式・G021",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "DEM／DSM／Raster 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "依據本週講義，DEM 與 DSM 最大的區別是什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 11 頁",
+     "explain": "DEM 不包含植物與建物等地表物件；DSM 包含植物與建物等地物表面。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "DEM 包含建物而 DSM 沒有",
+      "DEM 為地表、DSM 含地物",
+      "兩者只差顏色",
+      "DSM 不能用格網表示"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "比較地面與樹冠/屋頂高度。",
+      "H2": "第11頁兩張示例分別顯示地表與地物。",
+      "H3": "教材：GISDataModel.pdf 第 11 頁。",
+      "H4": "答案的開頭是「DEM」。",
+      "H5": "答案：DEM 為地表、DSM 含地物"
+     }
+    },
+    {
+     "id": "g4-G022",
+     "title": "DEM／DSM／Raster 格式・G022",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "DEM／DSM／Raster 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材將 DTM（Digital Terrain Model）與 DEM/DSM 如何關聯？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 11 頁",
+     "explain": "講義第11頁將 DTM 作為包含 DEM 與 DSM 的總類來介紹。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "DTM 在講義中包含 DEM 與 DSM",
+      "DTM 只代表 CSV 表格",
+      "DTM 與 GIS 完全無關",
+      "DTM 只能用 Vector"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "此題以本週講義用語為準。",
+      "H2": "看 DTM 標題下的第一個條列。",
+      "H3": "教材：GISDataModel.pdf 第 11 頁。",
+      "H4": "答案的開頭是「DTM」。",
+      "H5": "答案：DTM 在講義中包含 DEM 與 DSM"
+     }
+    },
+    {
+     "id": "g4-G023",
+     "title": "DEM／DSM／Raster 格式・G023",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "DEM／DSM／Raster 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "臺灣 30m DEM 範例主要呈現哪一種變數？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 12 頁",
+     "explain": "DEM 每個 cell 對應地表高程，可形成連續的地形表面。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "建築物的地址",
+      "地面高程",
+      "道路速限",
+      "地籍權屬"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "照片中的灰階起伏不是道路名稱。",
+      "H2": "「E」代表 Elevation。",
+      "H3": "教材：GISDataModel.pdf 第 12 頁。",
+      "H4": "答案的開頭是「地面高」。",
+      "H5": "答案：地面高程"
+     }
+    },
+    {
+     "id": "g4-G024",
+     "title": "DEM／DSM／Raster 格式・G024",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "DEM／DSM／Raster 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材 GRD 規則格網案例，同時出現 .hdr 與 .grd；其中 .hdr 主要是哪種角色？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 13 頁",
+     "explain": "教材示範 .hdr 提供格網的描述資訊，而 .grd 記錄網格值或座標與值。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "圖例圖片",
+      "描述格網的 header 資訊",
+      "網頁程式碼",
+      "OSM tag"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "英文 hdr 通常是 header 的縮寫。",
+      "H2": "思考哪個檔案說明欄列數與格網定義。",
+      "H3": "教材：GISDataModel.pdf 第 13 頁。",
+      "H4": "答案的開頭是「描述格」。",
+      "H5": "答案：描述格網的 header 資訊"
+     }
+    },
+    {
+     "id": "g4-G025",
+     "title": "DEM／DSM／Raster 格式・G025",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "DEM／DSM／Raster 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "第13頁內政部公開資料範例所稱的規則格網 DTM 格網解析度是？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 13 頁",
+     "explain": "講義範例為內政部 20 公尺網格數值地形模型。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "20公尺",
+      "500公尺",
+      "1公里",
+      "256像素"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "看資料集標題與網址附近的中文字。",
+      "H2": "這是網格間距，不是地圖縮放等級。",
+      "H3": "教材：GISDataModel.pdf 第 13 頁。",
+      "H4": "答案的開頭是「20公」。",
+      "H5": "答案：20公尺"
+     }
+    },
+    {
+     "id": "g4-G026",
+     "title": "DEM／DSM／Raster 格式・G026",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "DEM／DSM／Raster 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下列哪一項在講義列出的 DEM Raster 格式中？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 17 頁",
+     "explain": "教材展示 GeoTIFF、USGS DEM、ASCII Grid、Floating Point Raster 等格式。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Shapefile .shp",
+      "GeoTIFF .tif",
+      "HTML .html",
+      "SVG path only"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "找出名稱本身是影像/格網格式的選項。",
+      "H2": "GeoTIFF 是常見的地理參照 Raster 格式。",
+      "H3": "教材：GISDataModel.pdf 第 17 頁。",
+      "H4": "答案的開頭是「Geo」。",
+      "H5": "答案：GeoTIFF .tif"
+     }
+    },
+    {
+     "id": "g4-G027",
+     "title": "DEM／DSM／Raster 格式・G027",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "DEM／DSM／Raster 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下列哪個副檔名在第17頁被當作 ASCII Grid 範例？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 17 頁",
+     "explain": "講義第17頁將 ASCII Grid 列為文字型格網格式（.txt 範例）。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      ".dbf",
+      ".shx",
+      ".txt",
+      ".html"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "與 GeoTIFF 或 Shapefile 比較。",
+      "H2": "ASCII 指純文字編碼。",
+      "H3": "教材：GISDataModel.pdf 第 17 頁。",
+      "H4": "答案的開頭是「.tx」。",
+      "H5": "答案：.txt"
+     }
+    },
+    {
+     "id": "g4-G028",
+     "title": "Vector 與 Shapefile 格式・G028",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "Vector 與 Shapefile 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材中臺灣河川的 Vector 實例使用哪一種來源格式？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 19 頁",
+     "explain": "第19頁以臺灣河川的 KML 檔作為 Vector 實例。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "GeoTIFF",
+      "KML",
+      "PNG",
+      "GRD"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "看第19頁圖片下方的來源註記。",
+      "H2": "副檔名是 Google Earth 常見的格式。",
+      "H3": "教材：GISDataModel.pdf 第 19 頁。",
+      "H4": "答案的開頭是「KML」。",
+      "H5": "答案：KML"
+     }
+    },
+    {
+     "id": "g4-G029",
+     "title": "Vector 與 Shapefile 格式・G029",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "Vector 與 Shapefile 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Shapefile 的資料儲存形式是？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 22 頁",
+     "explain": "教材明確指出 ESRI Shapefile 為 binary format 而非純文字。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "二進位格式",
+      "純 HTML",
+      "JSON 字串",
+      "影像 PNG"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "分辨 binary 與 human-readable text。",
+      "H2": "不是把 GeoJSON 換個副檔名。",
+      "H3": "教材：GISDataModel.pdf 第 22 頁。",
+      "H4": "答案的開頭是「二進位」。",
+      "H5": "答案：二進位格式"
+     }
+    },
+    {
+     "id": "g4-G030",
+     "title": "Vector 與 Shapefile 格式・G030",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "Vector 與 Shapefile 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "一個 Shapefile 圖層可以混用 Point、Line、Polygon 三種 geometry 嗎？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 22 頁",
+     "explain": "教材第22頁說每個 Shapefile layer 僅能容納一種 geometry type。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "可以，同個圖層任意混用",
+      "不可以，每層僅一種幾何類型",
+      "只能放 Raster",
+      "只能放 point"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "注意對象是「單一 layer」。",
+      "H2": "混合幾何必須區分圖層。",
+      "H3": "教材：GISDataModel.pdf 第 22 頁。",
+      "H4": "答案的開頭是「不可以」。",
+      "H5": "答案：不可以，每層僅一種幾何類型"
+     }
+    },
+    {
+     "id": "g4-G031",
+     "title": "Vector 與 Shapefile 格式・G031",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "Vector 與 Shapefile 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Shapefile 的 .shp 檔主要記錄哪一類內容？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 23 頁",
+     "explain": "第23頁示意 .shp 代表 geometry 幾何資料。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "影像金字塔",
+      "幾何形狀",
+      "網路圖磚快取",
+      "文字格式的 HTML"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "將 geometry 與 attributes 分別對應副檔名。",
+      "H2": "它不是主要的屬性表檔。",
+      "H3": "教材：GISDataModel.pdf 第 23 頁。",
+      "H4": "答案的開頭是「幾何形」。",
+      "H5": "答案：幾何形狀"
+     }
+    },
+    {
+     "id": "g4-G032",
+     "title": "Vector 與 Shapefile 格式・G032",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "Vector 與 Shapefile 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Shapefile 的 .dbf 檔主要記錄哪一類內容？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 23 頁",
+     "explain": "第23頁示意 .dbf 為 attributes 屬性資料。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "幾何形狀",
+      "投影參數",
+      "屬性表",
+      "圖磚 URL"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "圖上的表格含行政區名稱等欄位。",
+      "H2": "這是資料表，不是幾何座標。",
+      "H3": "教材：GISDataModel.pdf 第 23 頁。",
+      "H4": "答案的開頭是「屬性表」。",
+      "H5": "答案：屬性表"
+     }
+    },
+    {
+     "id": "g4-G033",
+     "title": "Vector 與 Shapefile 格式・G033",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "Vector 與 Shapefile 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Shapefile 的 .shx 檔在該結構中的典型角色為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 23 頁",
+     "explain": "第23頁將 .shx 放在幾何與屬性表之間，作為形狀索引檔。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "形狀索引",
+      "DEM 高程",
+      "服務器密碼",
+      "影像樣式"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "x 可聯想 index。",
+      "H2": "區別主要 geometry 檔與索引檔。",
+      "H3": "教材：GISDataModel.pdf 第 23 頁。",
+      "H4": "答案的開頭是「形狀索」。",
+      "H5": "答案：形狀索引"
+     }
+    },
+    {
+     "id": "g4-G034",
+     "title": "Vector 與 Shapefile 格式・G034",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "Vector 與 Shapefile 格式"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下列哪個是第20頁列出的 Vector 交換格式？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 20 頁",
+     "explain": "講義列出 GeoJSON 等 Vector GIS 資料格式。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "JPEG",
+      "TIFF",
+      "GeoJSON",
+      "PNG"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "不要把影像格式與幾何資料格式混淆。",
+      "H2": "GeoJSON 由 JSON 表示地理幾何與屬性。",
+      "H3": "教材：GISDataModel.pdf 第 20 頁。",
+      "H4": "答案的開頭是「Geo」。",
+      "H5": "答案：GeoJSON"
+     }
+    },
+    {
+     "id": "g4-G035",
+     "title": "QGIS Vector 實作・G035",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "第24頁列出的 QGIS 課堂練習，不包含哪一項？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 24 頁",
+     "explain": "第24頁包含加入 Vector、加入 CSV 與建立新 Vector（如 Polygon）；並未要求訓練深度學習模型。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "加入 Vector Layer",
+      "加入 CSV Text Layer",
+      "建立 SHP/GeoJSON Polygon",
+      "訓練影像辨識神經網路"
+     ],
+     "answer": 3,
+     "hints": {
+      "H1": "仔細看練習總覽的三項。",
+      "H2": "找出和 Vector 資料處理無關的任務。",
+      "H3": "教材：GISDataModel.pdf 第 24 頁。",
+      "H4": "答案的開頭是「訓練影」。",
+      "H5": "答案：訓練影像辨識神經網路"
+     }
+    },
+    {
+     "id": "g4-G036",
+     "title": "QGIS Vector 實作・G036",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "要在 QGIS 開啟既有 SHP，教材使用哪個功能？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 25 頁",
+     "explain": "第25頁示範 Layer → Add Layer → Add Vector Layer。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Add Raster Layer",
+      "Add Vector Layer",
+      "Add WMS/WMTS Layer",
+      "New Print Layout"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "不是用加入影像或新增圖磚服務。",
+      "H2": "找 Add Vector Layer。",
+      "H3": "教材：GISDataModel.pdf 第 25 頁。",
+      "H4": "答案的開頭是「Add」。",
+      "H5": "答案：Add Vector Layer"
+     }
+    },
+    {
+     "id": "g4-G037",
+     "title": "QGIS Vector 實作・G037",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "在 QGIS 把具有 X/Y 欄位的 CSV 轉成地圖上的點，應使用哪個加入圖層方式？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 26 頁",
+     "explain": "第26頁示範 Layer → Add Layer → Add Delimited Text Layer，並指定座標欄位。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Add Delimited Text Layer",
+      "Add Raster Layer",
+      "Add WMS/WMTS Layer",
+      "Add Mesh Layer"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "CSV 首先仍是文字資料表。",
+      "H2": "功能名稱包含 Delimited Text。",
+      "H3": "教材：GISDataModel.pdf 第 26 頁。",
+      "H4": "答案的開頭是「Add」。",
+      "H5": "答案：Add Delimited Text Layer"
+     }
+    },
+    {
+     "id": "g4-G038",
+     "title": "QGIS Vector 實作・G038",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "載入 CSV 點位時，除了 X 與 Y 欄位，還應留意什麼設定？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 26 頁",
+     "explain": "第26頁圖示顯示需設定與座標欄位對應的 CRS，以便位置正確。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "螢幕亮度",
+      "圖層座標參考系統（CRS）",
+      "電腦音量",
+      "網頁標題"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "X/Y 數值要與實際參考系統一致。",
+      "H2": "參照第10頁經緯度與投影座標的差別。",
+      "H3": "教材：GISDataModel.pdf 第 26 頁。",
+      "H4": "答案的開頭是「圖層座」。",
+      "H5": "答案：圖層座標參考系統（CRS）"
+     }
+    },
+    {
+     "id": "g4-G039",
+     "title": "QGIS Vector 實作・G039",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "要自行數化一塊建物 Polygon，建立 Shapefile 時的 geometry type 應設為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 28 頁",
+     "explain": "第28頁建立 SHP 時設 Polygon geometry，然後於第29頁數化建物邊界。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Point",
+      "Line",
+      "Polygon",
+      "Raster Band"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "想像建物外框要形成封閉面。",
+      "H2": "不是 Point 或 Line。",
+      "H3": "教材：GISDataModel.pdf 第 28 頁。",
+      "H4": "答案的開頭是「Pol」。",
+      "H5": "答案：Polygon"
+     }
+    },
+    {
+     "id": "g4-G040",
+     "title": "QGIS Vector 實作・G040",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "新建 Polygon SHP 後，開始畫建物範圍前要先開啟哪個模式？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 29 頁",
+     "explain": "第29頁先 Toggle Editing，再使用 Add Polygon Feature。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Toggle Editing",
+      "Open Browser",
+      "Generate Contours",
+      "Save Map as Image"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "幾何編輯必須進入可編輯狀態。",
+      "H2": "看工具列的鉛筆/編輯切換。",
+      "H3": "教材：GISDataModel.pdf 第 29 頁。",
+      "H4": "答案的開頭是「Tog」。",
+      "H5": "答案：Toggle Editing"
+     }
+    },
+    {
+     "id": "g4-G041",
+     "title": "QGIS Vector 實作・G041",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "在 QGIS 將 SHP 轉為 GeoJSON，講義示範的主要操作是？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 30 頁",
+     "explain": "第30頁示範圖層 Export → Save Features As，並指定 GeoJSON 格式。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Copy Map URL",
+      "Save Features As → GeoJSON",
+      "Print Layout",
+      "Add Raster Layer"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "不是重新手畫一次。",
+      "H2": "看右鍵圖層的 Export 選項。",
+      "H3": "教材：GISDataModel.pdf 第 30 頁。",
+      "H4": "答案的開頭是「Sav」。",
+      "H5": "答案：Save Features As → GeoJSON"
+     }
+    },
+    {
+     "id": "g4-G042",
+     "title": "QGIS Vector 實作・G042",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "透過 QGIS 匯出資料時，講義指出除了格式還可以設定哪項重要資訊？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 30 頁",
+     "explain": "第30頁同時示範可轉換為其他座標系統。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "顯示器解析度",
+      "資料集使用者密碼",
+      "目標 CRS",
+      "瀏覽器預設字體"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "參照第10頁不同 CRS 正確疊合的必要性。",
+      "H2": "輸出設定可選目標 CRS。",
+      "H3": "教材：GISDataModel.pdf 第 30 頁。",
+      "H4": "答案的開頭是「目標 」。",
+      "H5": "答案：目標 CRS"
+     }
+    },
+    {
+     "id": "g4-G043",
+     "title": "QGIS Vector 實作・G043",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "GeoJSON 中用於表示幾何點類型的 type 字串通常為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 31 頁",
+     "explain": "第31頁 GeoJSON 範例顯示 geometry.type 為 Point。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "point_feature",
+      "POINTS",
+      "Point",
+      "Raster"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "注意大小寫。",
+      "H2": "它位於 geometry 物件裡。",
+      "H3": "教材：GISDataModel.pdf 第 31 頁。",
+      "H4": "答案的開頭是「Poi」。",
+      "H5": "答案：Point"
+     }
+    },
+    {
+     "id": "g4-G044",
+     "title": "QGIS Vector 實作・G044",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材第31頁的 GeoJSON 範例中，最外層若容納多筆 Feature，其 type 是？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 31 頁",
+     "explain": "第31頁圖片示範 GeoJSON FeatureCollection，內有 features 陣列。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "FeatureCollection",
+      "Polygon",
+      "CoordinatesList",
+      "VectorLayer"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "先分清單筆 Feature 與多筆 features。",
+      "H2": "名稱字尾帶 Collection。",
+      "H3": "教材：GISDataModel.pdf 第 31 頁。",
+      "H4": "答案的開頭是「Fea」。",
+      "H5": "答案：FeatureCollection"
+     }
+    },
+    {
+     "id": "g4-G045",
+     "title": "QGIS Vector 實作・G045",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "第32頁同一份 GeoJSON 同時有 Point 與 Polygon，QGIS 載入時特別提醒什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 32 頁",
+     "explain": "教材提醒要指定或選取所要載入的 geometry type。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "先清空全部 attributes",
+      "指定要新增哪種 geometry type",
+      "只能另存為 PNG",
+      "必須用 EPSG:3857 才能打開"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "看看第32頁上方的紅色提醒。",
+      "H2": "因資料含不同 geometry 類型，匯入時需選擇。",
+      "H3": "教材：GISDataModel.pdf 第 32 頁。",
+      "H4": "答案的開頭是「指定要」。",
+      "H5": "答案：指定要新增哪種 geometry type"
+     }
+    },
+    {
+     "id": "g4-G046",
+     "title": "QGIS Vector 實作・G046",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "請寫出將含經緯度欄位的 CSV 匯入 QGIS 為點位的基本步驟。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 26 頁",
+     "explain": "操作要點：Add Delimited Text Layer、指定檔案/欄位、設定 X/Y 與 CRS、加入圖層。",
+     "tests": [],
+     "type": "code",
+     "qtype": "coding_scratch",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "",
+     "sample": "Layer → Add Layer → Add Delimited Text Layer → 選擇 CSV → 選擇 X(經度)/Y(緯度) 欄位 → 設定對應 CRS（若為 WGS84 經緯度，可設 EPSG:4326）→ Add。",
+     "checklist": [
+      "操作要點：Add Delimited Text Layer、指定檔案/欄位、設定 X/Y 與 CRS、加入圖層。"
+     ],
+     "hints": {
+      "H1": "先找對文字資料加入功能。",
+      "H2": "必須讓 X/Y 欄位與輸入 CRS 一致。",
+      "H3": "教材：GISDataModel.pdf 第 26 頁。",
+      "H4": "參考答案的前半：\nLayer → Add Layer → Add Delimited Text Layer → 選擇 CSV → 選擇…",
+      "H5": "完整參考答案：\nLayer → Add Layer → Add Delimited Text Layer → 選擇 CSV → 選擇 X(經度)/Y(緯度) 欄位 → 設定對應 CRS（若為 WGS84 經緯度，可設 EPSG:4326）→ Add。"
+     }
+    },
+    {
+     "id": "g4-G047",
+     "title": "QGIS Vector 實作・G047",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "請寫出在 QGIS 建立建物 Polygon SHP 並畫出範圍的主要流程。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 28 頁",
+     "explain": "主要步驟：New Shapefile Layer 設 Polygon、設定欄位/CRS、Toggle Editing、Add Polygon Feature、儲存編輯。",
+     "tests": [],
+     "type": "code",
+     "qtype": "coding_scratch",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "",
+     "sample": "Create Layer → New Shapefile Layer（Geometry: Polygon，設定 CRS/欄位）→ 建立檔案 → Toggle Editing → Add Polygon Feature → 畫出封閉邊界並填屬性 → 儲存編輯。",
+     "checklist": [
+      "主要步驟：New Shapefile Layer 設 Polygon、設定欄位/CRS、Toggle Editing、Add Polygon Feature、儲存編輯。"
+     ],
+     "hints": {
+      "H1": "從建立新 Vector Layer 開始。",
+      "H2": "畫幾何前需啟用編輯模式。",
+      "H3": "教材：GISDataModel.pdf 第 28 頁。",
+      "H4": "參考答案的前半：\nCreate Layer → New Shapefile Layer（Geometry: Polygon，設定 CRS/欄位）→…",
+      "H5": "完整參考答案：\nCreate Layer → New Shapefile Layer（Geometry: Polygon，設定 CRS/欄位）→ 建立檔案 → Toggle Editing → Add Polygon Feature → 畫出封閉邊界並填屬性 → 儲存編輯。"
+     }
+    },
+    {
+     "id": "g4-G048",
+     "title": "QGIS Vector 實作・G048",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "請寫出把既有 SHP 匯出成 GeoJSON，並在輸出時指定 CRS 的操作順序。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 30 頁",
+     "explain": "操作核心：圖層 Export → Save Features As、Format 選 GeoJSON、指定 CRS。",
+     "tests": [],
+     "type": "code",
+     "qtype": "coding_scratch",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "",
+     "sample": "右鍵 SHP 圖層 → Export → Save Features As… → Format 選 GeoJSON → 設定檔名與目標 CRS → OK/Save。",
+     "checklist": [
+      "操作核心：圖層 Export → Save Features As、Format 選 GeoJSON、指定 CRS。"
+     ],
+     "hints": {
+      "H1": "先從已有的 Vector Layer 右鍵選單開始。",
+      "H2": "記得輸出 CRS 也可以改。",
+      "H3": "教材：GISDataModel.pdf 第 30 頁。",
+      "H4": "參考答案的前半：\n右鍵 SHP 圖層 → Export → Save Features As… → …",
+      "H5": "完整參考答案：\n右鍵 SHP 圖層 → Export → Save Features As… → Format 選 GeoJSON → 設定檔名與目標 CRS → OK/Save。"
+     }
+    },
+    {
+     "id": "g4-G049",
+     "title": "QGIS Vector 實作・G049",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "請寫出一筆 GeoJSON Point Feature，包含名稱屬性 name 與座標 [121.5, 25.0]。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 31 頁",
+     "explain": "第31頁示範 GeoJSON 的 Feature、properties 與 geometry / coordinates 結構。",
+     "tests": [],
+     "type": "code",
+     "qtype": "coding_scratch",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "",
+     "sample": "{\"type\":\"Feature\",\"properties\":{\"name\":\"sample\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.5,25.0]}}",
+     "checklist": [
+      "第31頁示範 GeoJSON 的 Feature、properties 與 geometry / coordinates 結構。"
+     ],
+     "hints": {
+      "H1": "三個關鍵欄位：type、properties、geometry。",
+      "H2": "geometry 裡面是 type: Point 與 coordinates。",
+      "H3": "教材：GISDataModel.pdf 第 31 頁。",
+      "H4": "參考答案的前半：\n{\"type\":\"Feature\",\"properties\":{\"name\":\"sample\"},\"ge…",
+      "H5": "完整參考答案：\n{\"type\":\"Feature\",\"properties\":{\"name\":\"sample\"},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.5,25.0]}}"
+     }
+    },
+    {
+     "id": "g4-G050",
+     "title": "QGIS Vector 實作・G050",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下列 GeoJSON FeatureCollection 的外層鍵名拼錯了，請修正使它正確使用 features 陣列。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 31 頁",
+     "explain": "GeoJSON FeatureCollection 的成員集合鍵名是 features。",
+     "tests": [],
+     "type": "code",
+     "qtype": "debugging",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "{\"type\":\"FeatureCollection\",\"feature\":[{\"type\":\"Feature\",\"properties\":{},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.5,25.0]}}]}",
+     "sample": "{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"properties\":{},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.5,25.0]}}]}",
+     "checklist": [
+      "GeoJSON FeatureCollection 的成員集合鍵名是 features。"
+     ],
+     "hints": {
+      "H1": "單筆叫 Feature；多筆放 features。",
+      "H2": "檢查外層陣列鍵名，不必改動每筆 Point。",
+      "H3": "教材：GISDataModel.pdf 第 31 頁。",
+      "H4": "參考答案的前半：\n{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"proper…",
+      "H5": "完整參考答案：\n{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"properties\":{},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.5,25.0]}}]}"
+     }
+    },
+    {
+     "id": "g4-G051",
+     "title": "QGIS Vector 實作・G051",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS Vector 實作"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "以下 GeoJSON Point 的 type 值拼字/大小寫錯誤，請修正。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 31 頁",
+     "explain": "GeoJSON Point 的 geometry.type 應為區分大小寫的 Point。",
+     "tests": [],
+     "type": "code",
+     "qtype": "debugging",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "{\"type\":\"Feature\",\"properties\":{},\"geometry\":{\"type\":\"point\",\"coordinates\":[121.5,25.0]}}",
+     "sample": "{\"type\":\"Feature\",\"properties\":{},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.5,25.0]}}",
+     "checklist": [
+      "GeoJSON Point 的 geometry.type 應為區分大小寫的 Point。"
+     ],
+     "hints": {
+      "H1": "GeoJSON geometry.type 使用特定拼字。",
+      "H2": "比較第31頁的 Point 字樣。",
+      "H3": "教材：GISDataModel.pdf 第 31 頁。",
+      "H4": "參考答案的前半：\n{\"type\":\"Feature\",\"properties\":{},\"geometry\"…",
+      "H5": "完整參考答案：\n{\"type\":\"Feature\",\"properties\":{},\"geometry\":{\"type\":\"Point\",\"coordinates\":[121.5,25.0]}}"
+     }
+    },
+    {
+     "id": "g4-G052",
+     "title": "OSM 與開放地理資料・G052",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材將 OpenStreetMap（OSM）描述為什麼類型的資料庫？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 33 頁",
+     "explain": "OSM 是由志工社群共同更新與維護的開放地理資料庫。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "由單一商業公司封閉更新的資料庫",
+      "志工共同維護的開放地理資料庫",
+      "只有地籍圖資料的政府網站",
+      "只儲存氣象 Raster 的系統"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "想想資料由誰維護。",
+      "H2": "核心概念是 VGI 與開放協作。",
+      "H3": "教材：GISDataModel.pdf 第 33 頁。",
+      "H4": "答案的開頭是「志工共」。",
+      "H5": "答案：志工共同維護的開放地理資料庫"
+     }
+    },
+    {
+     "id": "g4-G053",
+     "title": "OSM 與開放地理資料・G053",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "OSM 創立於哪一年？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 33 頁",
+     "explain": "第33頁說明 OSM founded in 2004。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "1994",
+      "2004",
+      "2014",
+      "2024"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "可在 OSM 介紹條列找到年份。",
+      "H2": "與 VGI 的歷史背景一起記。",
+      "H3": "教材：GISDataModel.pdf 第 33 頁。",
+      "H4": "答案的開頭是「200」。",
+      "H5": "答案：2004"
+     }
+    },
+    {
+     "id": "g4-G054",
+     "title": "OSM 與開放地理資料・G054",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "VGI 的全名為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 33 頁",
+     "explain": "講義將 OSM 歸為 Volunteered Geographic Information（志願地理資訊）。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Vector Grid Index",
+      "Volunteered Geographic Information",
+      "Virtual Geography Interface",
+      "Verified Global Imagery"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "重點是參與者自願貢獻資料。",
+      "H2": "V 對應 Volunteered。",
+      "H3": "教材：GISDataModel.pdf 第 33 頁。",
+      "H4": "答案的開頭是「Vol」。",
+      "H5": "答案：Volunteered Geographic Information"
+     }
+    },
+    {
+     "id": "g4-G055",
+     "title": "OSM 與開放地理資料・G055",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "OSM 基本的三類 element 是什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 33 頁",
+     "explain": "OSM 使用 node、way、relation 作為基本元素。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "raster、band、pixel",
+      "row、column、value",
+      "node、way、relation",
+      "shp、shx、dbf"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "不是 Point/Line/Polygon 的完全同名分類。",
+      "H2": "關鍵字在第33頁中段。",
+      "H3": "教材：GISDataModel.pdf 第 33 頁。",
+      "H4": "答案的開頭是「nod」。",
+      "H5": "答案：node、way、relation"
+     }
+    },
+    {
+     "id": "g4-G056",
+     "title": "OSM 與開放地理資料・G056",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "OSM 中屬性以什麼方式表示？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 33 頁",
+     "explain": "OSM attributes 是 key:value 成對表示，例如 building:yes。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "key:value",
+      "x/y/z only",
+      "row/column",
+      "JPEG metadata only"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "注意屬性不是存入像素的顏色值。",
+      "H2": "記得中間有冒號概念。",
+      "H3": "教材：GISDataModel.pdf 第 33 頁。",
+      "H4": "答案的開頭是「key」。",
+      "H5": "答案：key:value"
+     }
+    },
+    {
+     "id": "g4-G057",
+     "title": "OSM 與開放地理資料・G057",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "OSM 社群持續修改地圖時，講義指出會如何處理編輯歷史？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 33 頁",
+     "explain": "教材指出 sequential/collaborative edits are recorded。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "不保留任何修改資訊",
+      "依序編輯記錄會保存",
+      "每次都把 OSM 改成 PNG",
+      "只能由單一使用者修改"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "思考協作維護如何保留變更軌跡。",
+      "H2": "講義最後一個條列強調編輯有記錄。",
+      "H3": "教材：GISDataModel.pdf 第 33 頁。",
+      "H4": "答案的開頭是「依序編」。",
+      "H5": "答案：依序編輯記錄會保存"
+     }
+    },
+    {
+     "id": "g4-G058",
+     "title": "OSM 與開放地理資料・G058",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Overpass Turbo 的主要用途是什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 35 頁",
+     "explain": "Overpass Turbo 是瀏覽器中的 OSM 資料查詢／data mining 工具。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "建立 HTML/CSS 樣式",
+      "查詢/擷取 OSM 地理資料",
+      "將 Raster 變成 DEM",
+      "建立 WMTS 伺服器"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "它不是瀏覽器 JavaScript 動畫套件。",
+      "H2": "第35頁稱為 web based data mining tool。",
+      "H3": "教材：GISDataModel.pdf 第 35 頁。",
+      "H4": "答案的開頭是「查詢/」。",
+      "H5": "答案：查詢/擷取 OSM 地理資料"
+     }
+    },
+    {
+     "id": "g4-G059",
+     "title": "OSM 與開放地理資料・G059",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Geofabrik 在講義中的用途是？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 38 頁",
+     "explain": "第38–39頁示範 Geofabrik 提供 OSM 資料集下載。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "OSM 資料集下載",
+      "網頁 CSS 壓縮",
+      "JSON 除錯工具",
+      "臺灣高程測量儀"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "與 Overpass Turbo 的線上查詢比較。",
+      "H2": "想像要下載整個區域的 OSM 資料。",
+      "H3": "教材：GISDataModel.pdf 第 38 頁。",
+      "H4": "答案的開頭是「OSM」。",
+      "H5": "答案：OSM 資料集下載"
+     }
+    },
+    {
+     "id": "g4-G060",
+     "title": "OSM 與開放地理資料・G060",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "第36頁 Overpass Turbo 示範查詢的主要 OSM tag 是什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 36 頁",
+     "explain": "第36頁畫面以 building 作為標籤篩選示例。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "highway:motorway only",
+      "building",
+      "amenity:school only",
+      "natural:water only"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "留意 Overpass 工具左側查詢框。",
+      "H2": "畫面中的關鍵文字是 building。",
+      "H3": "教材：GISDataModel.pdf 第 36 頁。",
+      "H4": "答案的開頭是「bui」。",
+      "H5": "答案：building"
+     }
+    },
+    {
+     "id": "g4-G061",
+     "title": "OSM 與開放地理資料・G061",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "用 OSM 基本元素描述建物面狀資料，哪一個說法最適當？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 33 頁",
+     "explain": "第33頁示意 node、way（可封閉形成 polygon）、relation（可組織複雜幾何）。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "每一棟建物只能用一個 pixel",
+      "封閉 way 可以表示 polygon",
+      "OSM 沒有 node",
+      "relation 等同 GeoTIFF"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "way 不只可表示道路線。",
+      "H2": "封閉 way 可以表示面，relation 可組合多個成員。",
+      "H3": "教材：GISDataModel.pdf 第 33 頁。",
+      "H4": "答案的開頭是「封閉 」。",
+      "H5": "答案：封閉 way 可以表示 polygon"
+     }
+    },
+    {
+     "id": "g4-G062",
+     "title": "OSM 與開放地理資料・G062",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "OSM 與開放地理資料"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "若只想查詢特定地區符合 building tag 的 OSM 要素，哪個工具較直接？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 35 頁",
+     "explain": "Overpass Turbo 提供依 tag 和地區條件查詢 OSM 的功能。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Overpass Turbo",
+      "QGIS Print Layout",
+      "Google Docs",
+      "Raster calculator"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "想是「選條件後擷取」，不是「整區批次下載」。",
+      "H2": "與 Geofabrik 的用途區分。",
+      "H3": "教材：GISDataModel.pdf 第 35 頁。",
+      "H4": "答案的開頭是「Ove」。",
+      "H5": "答案：Overpass Turbo"
+     }
+    },
+    {
+     "id": "g4-G063",
+     "title": "OGC 與 WMS／WFS／WMTS・G063",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "OGC 的英文全名為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 41 頁",
+     "explain": "Open Geospatial Consortium，講義中稱開放地理空間協會。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Open Global Coordinates",
+      "Open Geospatial Consortium",
+      "Online GeoJSON Converter",
+      "Official GIS Center"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "記住縮寫三個字母依序。",
+      "H2": "它負責推動地理資訊互通標準。",
+      "H3": "教材：GISDataModel.pdf 第 41 頁。",
+      "H4": "答案的開頭是「Ope」。",
+      "H5": "答案：Open Geospatial Consortium"
+     }
+    },
+    {
+     "id": "g4-G064",
+     "title": "OGC 與 WMS／WFS／WMTS・G064",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材使用 FAIR 形容地理資訊及服務，其四個字為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 41 頁",
+     "explain": "FAIR = Findable、Accessible、Interoperable、Reusable。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Fast、Accurate、Integrated、Remote",
+      "Findable、Accessible、Interoperable、Reusable",
+      "File、Array、Index、Raster",
+      "Format、Algorithm、Image、Route"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "這四項著重資料可被找到、取得、互通、再利用。",
+      "H2": "I 代表 Interoperable。",
+      "H3": "教材：GISDataModel.pdf 第 41 頁。",
+      "H4": "答案的開頭是「Fin」。",
+      "H5": "答案：Findable、Accessible、Interoperable、Reusable"
+     }
+    },
+    {
+     "id": "g4-G065",
+     "title": "OGC 與 WMS／WFS／WMTS・G065",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "為什麼 OpenGIS 標準對跨平台 WebGIS 特別重要？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 45 頁",
+     "explain": "第45頁顯示不同資料格式可經共同服務標準讓網路端取得地圖或要素。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "讓所有地圖只能用一種商用軟體",
+      "讓異質資料經共同服務介面互通",
+      "強制所有資料改成 PNG",
+      "禁止跨平台資料分享"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "看資料來源多樣化與服務介面的關係。",
+      "H2": "關鍵在 interoperability。",
+      "H3": "教材：GISDataModel.pdf 第 45 頁。",
+      "H4": "答案的開頭是「讓異質」。",
+      "H5": "答案：讓異質資料經共同服務介面互通"
+     }
+    },
+    {
+     "id": "g4-G066",
+     "title": "OGC 與 WMS／WFS／WMTS・G066",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "OGC WMS（Web Map Service）主要回傳什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 46 頁",
+     "explain": "講義：WMS 回傳具地理參照的地圖影像，例如 JPEG、PNG。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "地圖影像（PNG/JPEG 等）",
+      "每一筆 vector 的原始幾何與欄位",
+      "Windows 系統設定",
+      "網頁 CSS 檔案"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "重點是伺服器回傳已渲染的地圖。",
+      "H2": "不等同直接取得可編輯的 feature 幾何。",
+      "H3": "教材：GISDataModel.pdf 第 46 頁。",
+      "H4": "答案的開頭是「地圖影」。",
+      "H5": "答案：地圖影像（PNG/JPEG 等）"
+     }
+    },
+    {
+     "id": "g4-G067",
+     "title": "OGC 與 WMS／WFS／WMTS・G067",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "OGC WFS（Web Feature Service）主要回傳什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 46 頁",
+     "explain": "WFS 服務回傳點、線、面等 geographical features。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "固定比例尺的 PNG 圖磚",
+      "地理要素／feature",
+      "只有 JPEG 照片",
+      "只有地圖標題"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "與 WMS 的圖片輸出比較。",
+      "H2": "想像要讀取可供操作的地理要素。",
+      "H3": "教材：GISDataModel.pdf 第 46 頁。",
+      "H4": "答案的開頭是「地理要」。",
+      "H5": "答案：地理要素／feature"
+     }
+    },
+    {
+     "id": "g4-G068",
+     "title": "OGC 與 WMS／WFS／WMTS・G068",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "OGC WMTS（Web Map Tile Service）設計時特別重視什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 46 頁",
+     "explain": "WMTS 以固定比例尺的圖磚金字塔支援高使用量、可擴展的地圖展示。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "只能下載 Shapefile",
+      "大量使用者的高效率圖磚供應",
+      "只能儲存單點資訊",
+      "取消所有縮放層級"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "想想地圖網站如何快速取得多張小影像。",
+      "H2": "看 heavy use / high scalability 的描述。",
+      "H3": "教材：GISDataModel.pdf 第 46 頁。",
+      "H4": "答案的開頭是「大量使」。",
+      "H5": "答案：大量使用者的高效率圖磚供應"
+     }
+    },
+    {
+     "id": "g4-G069",
+     "title": "OGC 與 WMS／WFS／WMTS・G069",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "如果網頁只需要展示一張由伺服器生成的地理參照地圖影像，最符合哪個服務？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 46 頁",
+     "explain": "WMS 返回地圖影像，是教材提供的典型用途。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "WFS",
+      "WMS",
+      "CSV",
+      "GeoJSON"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "先問收到的是圖片還是 features。",
+      "H2": "不是需要編輯點線面屬性的情況。",
+      "H3": "教材：GISDataModel.pdf 第 46 頁。",
+      "H4": "答案的開頭是「WMS」。",
+      "H5": "答案：WMS"
+     }
+    },
+    {
+     "id": "g4-G070",
+     "title": "OGC 與 WMS／WFS／WMTS・G070",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "如果網站需要取得點線面要素及其資料供後續操作，最符合哪個服務？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 46 頁",
+     "explain": "WFS 是地理 feature 服務。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "WMS",
+      "WMTS",
+      "WFS",
+      "XYZ raster tile only"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "題目要的是「資料要素」而非「渲染影像」。",
+      "H2": "名稱裡的 F 是 Feature。",
+      "H3": "教材：GISDataModel.pdf 第 46 頁。",
+      "H4": "答案的開頭是「WFS」。",
+      "H5": "答案：WFS"
+     }
+    },
+    {
+     "id": "g4-G071",
+     "title": "OGC 與 WMS／WFS／WMTS・G071",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "地圖底圖需要大量使用者反覆平移縮放，哪個 OGC 服務較適合？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 46 頁",
+     "explain": "WMTS 提供可重複請求的圖磚與固定縮放層級，支援可擴展性。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "WMTS",
+      "WFS",
+      "DBF",
+      "KML"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "觀察重複請求固定大小區塊的需求。",
+      "H2": "講義以 tile pyramid 解釋此機制。",
+      "H3": "教材：GISDataModel.pdf 第 46 頁。",
+      "H4": "答案的開頭是「WMT」。",
+      "H5": "答案：WMTS"
+     }
+    },
+    {
+     "id": "g4-G072",
+     "title": "OGC 與 WMS／WFS／WMTS・G072",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下列 WMS/WFS 的比較何者正確？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 45 頁",
+     "explain": "第45–46頁以 WMS=image、WFS=vector/feature 做主要區別。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "WMS 與 WFS 都只能回傳 HTML",
+      "WMS 回傳地圖影像；WFS 回傳地理要素",
+      "WFS 只能回傳 JPEG",
+      "WMS 只能回傳 CSV"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "請依資料回傳型態判斷。",
+      "H2": "WMS 偏地圖影像；WFS 偏資料要素。",
+      "H3": "教材：GISDataModel.pdf 第 45 頁。",
+      "H4": "答案的開頭是「WMS」。",
+      "H5": "答案：WMS 回傳地圖影像；WFS 回傳地理要素"
+     }
+    },
+    {
+     "id": "g4-G073",
+     "title": "OGC 與 WMS／WFS／WMTS・G073",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "OGC 與 WMS／WFS／WMTS"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "請用一段話比較 WMS、WFS、WMTS 的核心用途。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 46 頁",
+     "explain": "WMS＝地理參照地圖影像；WFS＝地理要素；WMTS＝固定縮放層級圖磚。",
+     "tests": [],
+     "type": "code",
+     "qtype": "coding_scratch",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "",
+     "sample": "WMS 提供地理參照的地圖影像（例如 PNG/JPEG）；WFS 提供點線面等可用於查詢或操作的地理要素；WMTS 提供固定縮放層級的地圖圖磚，適合高頻率的底圖展示。",
+     "checklist": [
+      "WMS＝地理參照地圖影像；WFS＝地理要素；WMTS＝固定縮放層級圖磚。"
+     ],
+     "hints": {
+      "H1": "先辨識三種服務的輸出形態。",
+      "H2": "再說明 WMTS 為何有利於大量使用者地圖展示。",
+      "H3": "教材：GISDataModel.pdf 第 46 頁。",
+      "H4": "參考答案的前半：\nWMS 提供地理參照的地圖影像（例如 PNG/JPEG）；WFS 提供點線面等可用…",
+      "H5": "完整參考答案：\nWMS 提供地理參照的地圖影像（例如 PNG/JPEG）；WFS 提供點線面等可用於查詢或操作的地理要素；WMTS 提供固定縮放層級的地圖圖磚，適合高頻率的底圖展示。"
+     }
+    },
+    {
+     "id": "g4-G074",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G074",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "XYZ 圖磚網址中的 z、x、y 分別表示？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "z 是 zoom level；x、y 是 tile 在該縮放層級的索引。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "z=欄、x=列、y=色彩",
+      "z=縮放、x/y=圖磚索引",
+      "z=投影、x=時間、y=高程",
+      "全部是 GPS 經緯度"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "先思考 z 控制的是範圍或縮放？",
+      "H2": "其餘兩個定位圖磚在網格上的位置。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "答案的開頭是「z=縮」。",
+      "H5": "答案：z=縮放、x/y=圖磚索引"
+     }
+    },
+    {
+     "id": "g4-G075",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G075",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材列出的 OpenStreetMap XYZ 圖磚路徑結構為哪個？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "第49頁示範 {z}/{x}/{y}.png。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "/{x}/{y}/{z}.csv",
+      "/{z}/{x}/{y}.png",
+      "/{y}/{z}/{x}.shp",
+      "/{z}/{y}/{x}.dbf"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "路徑中要保留三個 placeholder。",
+      "H2": "順序先 z，後 x，最後 y。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "答案的開頭是「/{z」。",
+      "H5": "答案：/{z}/{x}/{y}.png"
+     }
+    },
+    {
+     "id": "g4-G076",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G076",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "在教材介紹下，XYZ 和 TMS 最主要的索引方向差異為？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "第49頁指出 XYZ 與 TMS 差別為 y-axis 方向相反。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "x 軸方向相反",
+      "y 軸方向相反",
+      "XYZ 沒有縮放",
+      "TMS 必須是 Vector Tile"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "兩者都與圖磚位置相關。",
+      "H2": "不要把 z 放大倍數誤當唯一差別。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "答案的開頭是「y 軸」。",
+      "H5": "答案：y 軸方向相反"
+     }
+    },
+    {
+     "id": "g4-G077",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G077",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Map Tile Image Pyramid 代表什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 50 頁",
+     "explain": "影像金字塔以多個縮放層級的格網圖磚組織地圖。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "每一筆地理要素的屬性表",
+      "按縮放層級組織的地圖圖磚",
+      "地形三角網的唯一形式",
+      "網頁標題索引"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "想像 zoom 變大時圖磚數量。",
+      "H2": "第50頁由小到大畫出多層網格。",
+      "H3": "教材：GISDataModel.pdf 第 50 頁。",
+      "H4": "答案的開頭是「按縮放」。",
+      "H5": "答案：按縮放層級組織的地圖圖磚"
+     }
+    },
+    {
+     "id": "g4-G078",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G078",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材示範一張典型 Raster map tile 的像素大小是？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 50 頁",
+     "explain": "第50–51頁使用 256×256 pixels 作為範例。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "128×128",
+      "256×256",
+      "500×500",
+      "1000×1000"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "看 Map Tiles 旁的每張圖磚規格。",
+      "H2": "不是以公尺或經緯度表示圖片尺寸。",
+      "H3": "教材：GISDataModel.pdf 第 50 頁。",
+      "H4": "答案的開頭是「256」。",
+      "H5": "答案：256×256"
+     }
+    },
+    {
+     "id": "g4-G079",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G079",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材影像金字塔示意圖中，zoom=0 有幾張圖磚？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 51 頁",
+     "explain": "zoom=0 是 1 張（0,0）圖磚。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "1",
+      "2",
+      "4",
+      "16"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "看第51頁左下角的單格示意。",
+      "H2": "這是金字塔最小的層級。",
+      "H3": "教材：GISDataModel.pdf 第 51 頁。",
+      "H4": "答案的開頭是「1」。",
+      "H5": "答案：1"
+     }
+    },
+    {
+     "id": "g4-G080",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G080",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材影像金字塔示意圖中，zoom=1 有幾張圖磚？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 51 頁",
+     "explain": "zoom=1 有 2×2=4 張圖磚。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "第51頁右下角可見四個索引格。",
+      "H2": "每個方向有 2 格。",
+      "H3": "教材：GISDataModel.pdf 第 51 頁。",
+      "H4": "答案的開頭是「4」。",
+      "H5": "答案：4"
+     }
+    },
+    {
+     "id": "g4-G081",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G081",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "依據每縮放一級圖磚在 x/y 各分成兩份的金字塔示意，zoom=2 共有幾張？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 50 頁",
+     "explain": "從 zoom=0 的1張、zoom=1 的4張，可推得 zoom=2 的4×4=16張。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "每升一級，x 與 y 的格數都加倍。",
+      "H2": "zoom=2 是 4×4。",
+      "H3": "教材：GISDataModel.pdf 第 50 頁。",
+      "H4": "答案的開頭是「16」。",
+      "H5": "答案：16"
+     }
+    },
+    {
+     "id": "g4-G082",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G082",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "如果 zoom=1 的圖磚索引在第51頁從左上方 (0,0) 起算，右下方索引是哪組？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 51 頁",
+     "explain": "第51頁示意右下方是 (1,1)。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "(0,0)",
+      "(0,1)",
+      "(1,0)",
+      "(1,1)"
+     ],
+     "answer": 3,
+     "hints": {
+      "H1": "先區分 x/y 是圖磚索引而非經緯度。",
+      "H2": "圖有2列2欄，從0開始編號。",
+      "H3": "教材：GISDataModel.pdf 第 51 頁。",
+      "H4": "答案的開頭是「(1,」。",
+      "H5": "答案：(1,1)"
+     }
+    },
+    {
+     "id": "g4-G083",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G083",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "Vector Tile 與 Raster 圖磚的主要差別之一是？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 53 頁",
+     "explain": "Vector Tile 傳遞地理向量資料封包，客戶端可調整樣式。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Vector Tile 永遠是 JPEG",
+      "Vector Tile 可包含向量要素並可調整樣式",
+      "Vector Tile 不能使用 zoom",
+      "Raster Tile 一定是 GeoJSON"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "比較「已渲染像素」與「向量要素」。",
+      "H2": "第53頁強調 style is adjustable。",
+      "H3": "教材：GISDataModel.pdf 第 53 頁。",
+      "H4": "答案的開頭是「Vec」。",
+      "H5": "答案：Vector Tile 可包含向量要素並可調整樣式"
+     }
+    },
+    {
+     "id": "g4-G084",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G084",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下列哪個是第53頁列舉的 Vector Tile 相關資料表示？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 53 頁",
+     "explain": "第53頁列出 GeoJSON、TopoJSON 與 Mapbox Vector Tile (MVT)。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "JPEG EXIF",
+      "PDF Slides",
+      "Mapbox Vector Tile（MVT）",
+      "HTML iframe"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "避開一般圖片格式。",
+      "H2": "注意 MVT 是向量圖磚常見格式名稱。",
+      "H3": "教材：GISDataModel.pdf 第 53 頁。",
+      "H4": "答案的開頭是「Map」。",
+      "H5": "答案：Mapbox Vector Tile（MVT）"
+     }
+    },
+    {
+     "id": "g4-G085",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G085",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "教材指出 QGIS 可透過哪個外掛讀取 Vector Tile？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 53 頁",
+     "explain": "第53頁提到 Vector Tiles Reader plug-in。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Vector Tiles Reader",
+      "Print Composer Only",
+      "Photo Editor",
+      "DBF Compiler"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "以「教材示例」的插件名稱作答。",
+      "H2": "不是 Add Delimited Text Layer。",
+      "H3": "教材：GISDataModel.pdf 第 53 頁。",
+      "H4": "答案的開頭是「Vec」。",
+      "H5": "答案：Vector Tiles Reader"
+     }
+    },
+    {
+     "id": "g4-G086",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G086",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "請寫出 OSM XYZ 圖磚 URL 樣板（保留 z、x、y 佔位符）。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "第49頁提供 OSM XYZ 範例。",
+     "tests": [],
+     "type": "code",
+     "qtype": "coding_scratch",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "",
+     "sample": "http://tile.openstreetmap.org/{z}/{x}/{y}.png",
+     "checklist": [
+      "第49頁提供 OSM XYZ 範例。"
+     ],
+     "hints": {
+      "H1": "使用 {z}、{x}、{y}。",
+      "H2": "圖磚檔案為 .png。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "參考答案的前半：\nhttp://tile.openstreet…",
+      "H5": "完整參考答案：\nhttp://tile.openstreetmap.org/{z}/{x}/{y}.png"
+     }
+    },
+    {
+     "id": "g4-G087",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G087",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "下面 XYZ 樣板把 z 與 x 放反，請修正成第49頁的標準順序。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "教材路徑示例為 /{z}/{x}/{y}.png。",
+     "tests": [],
+     "type": "code",
+     "qtype": "debugging",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "http://tile.openstreetmap.org/{x}/{z}/{y}.png",
+     "sample": "http://tile.openstreetmap.org/{z}/{x}/{y}.png",
+     "checklist": [
+      "教材路徑示例為 /{z}/{x}/{y}.png。"
+     ],
+     "hints": {
+      "H1": "z 應在圖磚路徑第一段。",
+      "H2": "檢查最前面的兩個 placeholder。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "參考答案的前半：\nhttp://tile.openstreet…",
+      "H5": "完整參考答案：\nhttp://tile.openstreetmap.org/{z}/{x}/{y}.png"
+     }
+    },
+    {
+     "id": "g4-G088",
+     "title": "地圖圖磚、XYZ、TMS、Vector Tile・G088",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "地圖圖磚、XYZ、TMS、Vector Tile"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "如果學生誤以為 TMS 的 y 座標與 XYZ 完全一致，請指出並修正概念錯誤。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "教材第49頁：XYZ 與 TMS 的 y-axis 方向相反。",
+     "tests": [],
+     "type": "code",
+     "qtype": "debugging",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "「XYZ 和 TMS 的 x、y、z 定義完全一樣，圖磚座標可直接互換。」",
+     "sample": "應修正為：「依教材，XYZ 與 TMS 的主要差別是 y 軸方向相反；相同圖磚位置的 y 索引不能直接視為相同。」",
+     "checklist": [
+      "教材第49頁：XYZ 與 TMS 的 y-axis 方向相反。"
+     ],
+     "hints": {
+      "H1": "先思考兩者的 x/z 是否為主要差異。",
+      "H2": "講義直接寫 the y-axis is flipped。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "參考答案的前半：\n應修正為：「依教材，XYZ 與 TMS 的主要差別是 y…",
+      "H5": "完整參考答案：\n應修正為：「依教材，XYZ 與 TMS 的主要差別是 y 軸方向相反；相同圖磚位置的 y 索引不能直接視為相同。」"
+     }
+    },
+    {
+     "id": "g4-G089",
+     "title": "QGIS 網路服務與 url.txt・G089",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "第54頁在 QGIS 建立 WMTS 連線，主要使用哪個功能？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 54 頁",
+     "explain": "講義示範使用 Add WMS/WMTS Layer 建立伺服器連線。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Add WMS/WMTS Layer",
+      "New Shapefile Layer",
+      "Add Delimited Text Layer",
+      "Add CSV-only plugin"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "從 Layer → Add Layer 的服務類別找。",
+      "H2": "名稱同時包含 WMS 與 WMTS。",
+      "H3": "教材：GISDataModel.pdf 第 54 頁。",
+      "H4": "答案的開頭是「Add」。",
+      "H5": "答案：Add WMS/WMTS Layer"
+     }
+    },
+    {
+     "id": "g4-G090",
+     "title": "QGIS 網路服務與 url.txt・G090",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "第55頁 QGIS WMTS 練習使用哪個臺灣政府圖資服務？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 55 頁",
+     "explain": "教材提供 NLSC（內政部國土測繪中心）WMTS。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "NLSC WMTS",
+      "Google Forms",
+      "GitHub Pages",
+      "GeoJSON.io"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "看第55頁 Example: NLSC。",
+      "H2": "不是 Geofabrik。",
+      "H3": "教材：GISDataModel.pdf 第 55 頁。",
+      "H4": "答案的開頭是「NLS」。",
+      "H5": "答案：NLSC WMTS"
+     }
+    },
+    {
+     "id": "g4-G091",
+     "title": "QGIS 網路服務與 url.txt・G091",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "在課堂 url.txt 中，哪一個網址是 NLSC 的 WMTS 服務端點？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 55 頁",
+     "explain": "url.txt 列出 maps.nlsc.gov.tw/S_Maps/wmts。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "https://overpass-turbo.eu/",
+      "http://maps.nlsc.gov.tw/S_Maps/wmts",
+      "http://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      "https://geojson.io/"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "與臺北市歷史圖資的 WMTS 分開。",
+      "H2": "網址主機是 maps.nlsc.gov.tw。",
+      "H3": "教材：GISDataModel.pdf 第 55 頁。",
+      "H4": "答案的開頭是「htt」。",
+      "H5": "答案：http://maps.nlsc.gov.tw/S_Maps/wmts"
+     }
+    },
+    {
+     "id": "g4-G092",
+     "title": "QGIS 網路服務與 url.txt・G092",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "在課堂 url.txt 中，哪一個服務提供臺北市政府都市發展局歷史圖資的 WMTS？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 55 頁",
+     "explain": "url.txt 列出 historygis.udd.gov.taipei/WMTS/。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "https://www.historygis.udd.gov.taipei/WMTS/",
+      "https://overpass-turbo.eu/",
+      "https://download.geofabrik.de/",
+      "https://maps.openrouteservice.org/"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "看 URL 主機中的 historygis。",
+      "H2": "臺北市都市發展局網址結尾是 /WMTS/。",
+      "H3": "教材：GISDataModel.pdf 第 55 頁。",
+      "H4": "答案的開頭是「htt」。",
+      "H5": "答案：https://www.historygis.udd.gov.taipei/WMTS/"
+     }
+    },
+    {
+     "id": "g4-G093",
+     "title": "QGIS 網路服務與 url.txt・G093",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "課堂 url.txt 中的 Google XYZ 連結以哪些參數表示圖磚座標？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "url.txt 的 Google 中文/英文 XYZ 都包含 x={x}&y={y}&z={z}。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "row/col/scale",
+      "x={x}&y={y}&z={z}",
+      "long={z}&lat={x}",
+      "epsg=3826"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "仔細看 URL query string。",
+      "H2": "這次 xyz 以 URL 參數表示，而非路徑。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "答案的開頭是「x={」。",
+      "H5": "答案：x={x}&y={y}&z={z}"
+     }
+    },
+    {
+     "id": "g4-G094",
+     "title": "QGIS 網路服務與 url.txt・G094",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "url.txt 的 Google map layers 中，lyrs=m 代表哪種地圖？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "url.txt 定義 m = standard roadmap。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "Satellite only",
+      "Standard roadmap",
+      "Terrain only",
+      "Hybrid"
+     ],
+     "answer": 1,
+     "hints": {
+      "H1": "找圖層類型列表。",
+      "H2": "m 與 map 的標準道路圖有關。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "答案的開頭是「Sta」。",
+      "H5": "答案：Standard roadmap"
+     }
+    },
+    {
+     "id": "g4-G095",
+     "title": "QGIS 網路服務與 url.txt・G095",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "在 url.txt 的 Google lyrs 對照中，衛星影像（satellite only）用哪個字母？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "url.txt 列出 s = satellite only。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "p",
+      "h",
+      "s",
+      "t"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "注意 s 與 y（hybrid）不同。",
+      "H2": "不要選 m（roadmap）。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "答案的開頭是「s」。",
+      "H5": "答案：s"
+     }
+    },
+    {
+     "id": "g4-G096",
+     "title": "QGIS 網路服務與 url.txt・G096",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "在 url.txt 的 Google lyrs 對照中，lyrs=y 代表什麼？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "url.txt 將 y 對應 hybrid。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "道路標準圖",
+      "地形 only",
+      "Hybrid",
+      "道路 only"
+     ],
+     "answer": 2,
+     "hints": {
+      "H1": "y 是附加標示的混合圖。",
+      "H2": "與 s 的 satellite only 區分。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "答案的開頭是「Hyb」。",
+      "H5": "答案：Hybrid"
+     }
+    },
+    {
+     "id": "g4-G097",
+     "title": "QGIS 網路服務與 url.txt・G097",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "課堂 url.txt 最後提供的 openrouteservice 連結，網址對應哪個功能關鍵字？",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 55 頁",
+     "explain": "url.txt 中的 openrouteservice 連結標示 isochrones，教材沒有提供操作步驟。",
+     "tests": [],
+     "type": "quiz",
+     "qtype": "definition",
+     "format": "choice",
+     "options": [
+      "isochrones",
+      "geofabrik",
+      "WMTS",
+      "GeoTIFF"
+     ],
+     "answer": 0,
+     "hints": {
+      "H1": "此題只考辨認課堂提供的連結名稱。",
+      "H2": "看 url.txt 最後兩行的英文關鍵字。",
+      "H3": "教材：GISDataModel.pdf 第 55 頁。",
+      "H4": "答案的開頭是「iso」。",
+      "H5": "答案：isochrones"
+     }
+    },
+    {
+     "id": "g4-G098",
+     "title": "QGIS 網路服務與 url.txt・G098",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "請寫出在 QGIS 中連接 NLSC WMTS 的流程（含服務 URL）。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 55 頁",
+     "explain": "第55頁提供 NLSC 端點，並示範以 WMS/WMTS 連線加入地圖。",
+     "tests": [],
+     "type": "code",
+     "qtype": "coding_scratch",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "",
+     "sample": "Layer → Add Layer → Add WMS/WMTS Layer → New（建立連線）→ 輸入名稱 NLSC 與 URL http://maps.nlsc.gov.tw/S_Maps/wmts → Connect → 選可用圖層 → Add。",
+     "checklist": [
+      "第55頁提供 NLSC 端點，並示範以 WMS/WMTS 連線加入地圖。"
+     ],
+     "hints": {
+      "H1": "從 Add WMS/WMTS Layer 開始。",
+      "H2": "服務 URL 可直接參照 url.txt。",
+      "H3": "教材：GISDataModel.pdf 第 55 頁。",
+      "H4": "參考答案的前半：\nLayer → Add Layer → Add WMS/WMTS Layer → New（建立連線）→ 輸入名稱 NLSC 與 …",
+      "H5": "完整參考答案：\nLayer → Add Layer → Add WMS/WMTS Layer → New（建立連線）→ 輸入名稱 NLSC 與 URL http://maps.nlsc.gov.tw/S_Maps/wmts → Connect → 選可用圖層 → Add。"
+     }
+    },
+    {
+     "id": "g4-G099",
+     "title": "QGIS 網路服務與 url.txt・G099",
+     "difficulty": 1,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "以下 Google XYZ URL 遺漏 y 圖磚索引，請依 url.txt 補齊。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 49 頁",
+     "explain": "課堂連結需同時帶 x、y、z。",
+     "tests": [],
+     "type": "code",
+     "qtype": "debugging",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "https://mt1.google.com/vt/lyrs=m&x={x}&z={z}",
+     "sample": "https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}",
+     "checklist": [
+      "課堂連結需同時帶 x、y、z。"
+     ],
+     "hints": {
+      "H1": "三個索引必須全存在。",
+      "H2": "正確的 query string 包含 &y={y}。",
+      "H3": "教材：GISDataModel.pdf 第 49 頁。",
+      "H4": "參考答案的前半：\nhttps://mt1.google.com/vt…",
+      "H5": "完整參考答案：\nhttps://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}"
+     }
+    },
+    {
+     "id": "g4-G100",
+     "title": "QGIS 網路服務與 url.txt・G100",
+     "difficulty": 2,
+     "tags": [
+      "gis",
+      "QGIS 網路服務與 url.txt"
+     ],
+     "skills": [
+      "GIS.MODEL"
+     ],
+     "prompt": "學生在 QGIS 選了 Add Vector Layer 並填入 NLSC 的 WMTS 網址，請指出介面選擇上的錯誤。",
+     "version": 1,
+     "review": "pack-w4",
+     "origin": "pack",
+     "source": "GISDataModel.pdf 第 55 頁",
+     "explain": "網路圖磚服務應從 WMS/WMTS Layer 建立連線，而不是把端點當作 Vector 檔。",
+     "tests": [],
+     "type": "code",
+     "qtype": "debugging",
+     "format": "selfcheck",
+     "lang": "text",
+     "starter": "「NLSC WMTS URL 應直接在 Add Vector Layer 當成本地 .shp 檔開啟。」",
+     "sample": "應改用 Layer → Add Layer → Add WMS/WMTS Layer，建立包含 NLSC WMTS URL 的連線，再選取服務圖層加入地圖。",
+     "checklist": [
+      "網路圖磚服務應從 WMS/WMTS Layer 建立連線，而不是把端點當作 Vector 檔。"
+     ],
+     "hints": {
+      "H1": "區分開啟本地 .shp 與連結網路服務。",
+      "H2": "第55頁操作明確使用 Add WMS/WMTS Layer。",
+      "H3": "教材：GISDataModel.pdf 第 55 頁。",
+      "H4": "參考答案的前半：\n應改用 Layer → Add Layer → Add WMS/WMTS La…",
+      "H5": "完整參考答案：\n應改用 Layer → Add Layer → Add WMS/WMTS Layer，建立包含 NLSC WMTS URL 的連線，再選取服務圖層加入地圖。"
+     }
+    }
+   ]
+  }
+ ]
+}

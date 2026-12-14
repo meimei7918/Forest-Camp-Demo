@@ -1,0 +1,1146 @@
+{
+ "week": 9,
+ "label": "本週：GIS 資料模型與 OpenGIS",
+ "sample": false,
+ "title": "GIS 資料模型、OpenGIS 與圖磚",
+ "start": "2026-10-29",
+ "handout": "GISDataModel.pdf（2026-10-29 講義）與 url.txt（圖磚服務網址）",
+ "concepts": [
+  "柵格與向量",
+  "座標系統（EPSG）",
+  "DEM 與 DSM",
+  "Shapefile 與 GeoJSON",
+  "OpenStreetMap",
+  "OGC 服務（WMS／WFS／WMTS）",
+  "XYZ 圖磚與影像金字塔"
+ ],
+ "practice": {
+  "id": "wk09-practice",
+  "title": "第 9 週 練習",
+  "questions": [
+   {
+    "id": "w09-p01",
+    "title": "兩大類空間資料",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "地理空間資料傳統上分成哪兩大類？",
+    "options": [
+     "平面與立體",
+     "點資料與線資料",
+     "柵格（raster）與向量（vector）",
+     "文字與圖片"
+    ],
+    "answer": 2,
+    "explain": "傳統上分為 raster 與 vector，兩者互轉叫做 rasterization 與 vectorization。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想資料是「格子」還是「點線面」。",
+     "H2": "一種是網格，一種是座標與線段。",
+     "H3": "教材：GISDataModel.pdf 第 5 頁。",
+     "H4": "答案的兩個英文字：raster 和 vector。",
+     "H5": "答案：柵格（raster）與向量（vector）"
+    }
+   },
+   {
+    "id": "w09-p02",
+    "title": "柵格怎麼定位",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "柵格（raster）資料裡，每個儲存格（pixel）靠什麼定位？",
+    "options": [
+     "檔案名稱",
+     "經度與緯度",
+     "它在陣列中的列與欄（row、column）",
+     "它的顏色"
+    ],
+    "answer": 2,
+    "explain": "柵格是格子陣列，每格用列號和欄號定位，格子的值是 pixel value。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "柵格像一張方格紙。",
+     "H2": "方格紙上要說「第幾列第幾欄」。",
+     "H3": "教材：GISDataModel.pdf 第 6 頁。",
+     "H4": "定位用的是格子在陣列裡的位置。",
+     "H5": "答案：它在陣列中的列與欄（row、column）"
+    }
+   },
+   {
+    "id": "w09-p03",
+    "title": "DEM 是連續還是離散",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "高程（DEM，數值高程模型）屬於哪一種柵格資料？",
+    "options": [
+     "連續型（continuous）",
+     "向量型",
+     "離散型（discrete）",
+     "文字型"
+    ],
+    "answer": 0,
+    "explain": "講義：連續型如高程；離散型如土地利用這類主題資料。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "高程是一路平滑變化的。",
+     "H2": "土地利用分類才是一格一類別。",
+     "H3": "教材：GISDataModel.pdf 第 6 頁。",
+     "H4": "連續和離散，選連續。",
+     "H5": "答案：連續型（continuous）"
+    }
+   },
+   {
+    "id": "w09-p04",
+    "title": "土地利用屬於",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "柵格化的「土地利用」分類資料，屬於哪一種？",
+    "options": [
+     "向量型",
+     "連續型（continuous）",
+     "地形模型",
+     "離散型（discrete）"
+    ],
+    "answer": 3,
+    "explain": "土地利用是一格一個類別（主題資料），屬於離散型。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "每格是一個類別，不是平滑的數值。",
+     "H2": "和高程相反。",
+     "H3": "教材：GISDataModel.pdf 第 6 頁。",
+     "H4": "離散。",
+     "H5": "答案：離散型（discrete）"
+    }
+   },
+   {
+    "id": "w09-p05",
+    "title": "向量裡的點",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "向量（vector）資料中，一個「點」怎麼表示？",
+    "options": [
+     "一個多邊形",
+     "只要給一個座標",
+     "一整排格子",
+     "一張影像"
+    ],
+    "answer": 1,
+    "explain": "點就是一個座標；線是一串線段；面由邊界（許多向量）構成。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "向量資料用座標描述形狀。",
+     "H2": "點最簡單，只需要「位置」。",
+     "H3": "教材：GISDataModel.pdf 第 7 頁。",
+     "H4": "一個座標就夠。",
+     "H5": "答案：只要給一個座標"
+    }
+   },
+   {
+    "id": "w09-p06",
+    "title": "向量的優缺點",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "講義提到向量資料相較於柵格，儲存上的特色是？",
+    "options": [
+     "儲存較有效率，因為只存感興趣的點",
+     "一定比較大",
+     "無法表示面",
+     "一定比較慢"
+    ],
+    "answer": 0,
+    "explain": "向量只存需要的點，較省空間；缺點是假設硬邊界，不一定符合真實世界。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想一條直線要存幾個點。",
+     "H2": "向量不用像柵格一樣存每個格子。",
+     "H3": "教材：GISDataModel.pdf 第 7 頁。",
+     "H4": "效率較好。",
+     "H5": "答案：儲存較有效率，因為只存感興趣的點"
+    }
+   },
+   {
+    "id": "w09-p07",
+    "title": "WGS84 的 EPSG",
+    "type": "quiz",
+    "qtype": "execution_tracing",
+    "format": "short",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "WGS84 地理座標（度）的 EPSG 代碼是多少？（只填數字）",
+    "answer": "4326",
+    "verify": "auto",
+    "explain": "WGS84 球面（地理）座標是 EPSG:4326；網路地圖用的 Pseudo Mercator 是 3857。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "看講義那張座標系統比較表。",
+     "H2": "地理座標單位是度。",
+     "H3": "教材：GISDataModel.pdf 第 10 頁。",
+     "H4": "四位數，4 開頭。",
+     "H5": "答案：4326"
+    }
+   },
+   {
+    "id": "w09-p08",
+    "title": "TWD97 的 EPSG",
+    "type": "quiz",
+    "qtype": "execution_tracing",
+    "format": "short",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "TWD97 TM2（Zone 121）的 EPSG 代碼是多少？（只填數字）",
+    "answer": "3826",
+    "verify": "auto",
+    "explain": "TWD97TM2 是 EPSG:3826，目前台灣主要使用；TWD67TM2 是 3828。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "看講義那張座標系統比較表。",
+     "H2": "TWD97 與 TWD67 差在末兩碼。",
+     "H3": "教材：GISDataModel.pdf 第 10 頁。",
+     "H4": "3 開頭的四位數，目前主要使用的那個。",
+     "H5": "答案：3826"
+    }
+   },
+   {
+    "id": "w09-p09",
+    "title": "座標單位",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "下列哪一個座標系統的單位是「度」？",
+    "options": [
+     "WGS84（EPSG:4326）",
+     "TWD67TM2（EPSG:3828）",
+     "Pseudo Mercator（EPSG:3857）",
+     "TWD97TM2（EPSG:3826）"
+    ],
+    "answer": 0,
+    "explain": "WGS84 是球面（地理）座標，單位是度；其餘是平面座標，單位是公尺。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "地理座標與平面座標單位不同。",
+     "H2": "平面座標用公尺。",
+     "H3": "教材：GISDataModel.pdf 第 10 頁。",
+     "H4": "只有 WGS84 是球面座標。",
+     "H5": "答案：WGS84（EPSG:4326）"
+    }
+   },
+   {
+    "id": "w09-p10",
+    "title": "台灣現行座標系",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "政府機關 2000 年後逐步改用哪個坐標系統？",
+    "options": [
+     "TWD97",
+     "WGS72",
+     "TWD67",
+     "GRS1967"
+    ],
+    "answer": 0,
+    "explain": "1980–2000 年主要用 TWD67；2000 年後逐步改用 TWD97。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "年份越新，數字越新。",
+     "H2": "67 是舊的，另一個是新的。",
+     "H3": "教材：GISDataModel.pdf 第 10 頁。",
+     "H4": "97。",
+     "H5": "答案：TWD97"
+    }
+   },
+   {
+    "id": "w09-p11",
+    "title": "DEM 與 DSM",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "包含植物與建築物的高程模型是哪一種？",
+    "options": [
+     "DEM（數值高程模型）",
+     "TIN",
+     "DTM 一定不含地物",
+     "DSM（數值表面模型）"
+    ],
+    "answer": 3,
+    "explain": "DEM 不含植物與建築；DSM 含地物；DTM 包含 DEM 和 DSM。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "Surface 是「表面」。",
+     "H2": "表面上有什麼？樹、房子。",
+     "H3": "教材：GISDataModel.pdf 第 11 頁。",
+     "H4": "DSM。",
+     "H5": "答案：DSM（數值表面模型）"
+    }
+   },
+   {
+    "id": "w09-p12",
+    "title": "Shapefile 的屬性檔",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "ESRI Shapefile 的屬性資料存在哪個副檔名的檔案？",
+    "options": [
+     ".shx",
+     ".geojson",
+     ".shp",
+     ".dbf"
+    ],
+    "answer": 3,
+    "explain": ".shp 存幾何、.shx 是索引、.dbf 存屬性。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "Shapefile 其實是好幾個檔案。",
+     "H2": "幾何和屬性是分開放的。",
+     "H3": "教材：GISDataModel.pdf 第 23 頁。",
+     "H4": "d 開頭的那個。",
+     "H5": "答案：.dbf"
+    }
+   },
+   {
+    "id": "w09-p13",
+    "title": "Shapefile 的限制",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "一個 Shapefile 圖層可以包含幾種 geometry type？",
+    "options": [
+     "最多兩種",
+     "只能一種（點、線或面其中之一）",
+     "一定要三種都有",
+     "任意多種混合"
+    ],
+    "answer": 1,
+    "explain": "講義：每個圖層只能有一種幾何類型。這也是 QGIS 存 GeoJSON 時要指定的原因。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想 QGIS 新增圖層時要選什麼。",
+     "H2": "建立圖層時一定要先選型別。",
+     "H3": "教材：GISDataModel.pdf 第 22 頁。",
+     "H4": "一種。",
+     "H5": "答案：只能一種（點、線或面其中之一）"
+    }
+   },
+   {
+    "id": "w09-p14",
+    "title": "OSM 的三種元素",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "OpenStreetMap 用哪三種幾何基本元素來描述地圖要素？",
+    "options": [
+     "x、y、z",
+     "tile、layer、style",
+     "point、line、polygon",
+     "node、way、relation"
+    ],
+    "answer": 3,
+    "explain": "OSM 的要素是 node（點）、way（線／面）、relation（關係，選用）；屬性用 key:value。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想 OSM 自己的用詞。",
+     "H2": "點叫 node。",
+     "H3": "教材：GISDataModel.pdf 第 33 頁。",
+     "H4": "node、way，再加一個 relation。",
+     "H5": "答案：node、way、relation"
+    }
+   },
+   {
+    "id": "w09-p15",
+    "title": "OSM 屬性",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "OSM 的屬性（tag）用什麼形式表示？",
+    "options": [
+     "整張表格",
+     "一張圖片",
+     "key:value 成對",
+     "一段 XML 屬性檔"
+    ],
+    "answer": 2,
+    "explain": "屬性以 key:value 表示，例如 highway=primary。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "像字典、物件一樣的形式。",
+     "H2": "鍵加值。",
+     "H3": "教材：GISDataModel.pdf 第 33 頁。",
+     "H4": "key 加 value。",
+     "H5": "答案：key:value 成對"
+    }
+   },
+   {
+    "id": "w09-p16",
+    "title": "WMS 與 WFS",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "WMS 與 WFS 各回傳什麼？",
+    "options": [
+     "兩者都只回傳文字",
+     "WMS 回傳地圖影像；WFS 回傳點線面等向量要素",
+     "WMS 回傳向量；WFS 回傳影像",
+     "兩者都回傳影像"
+    ],
+    "answer": 1,
+    "explain": "WMS 回傳已定位的地圖影像（JPEG、PNG）；WFS 回傳地理要素（點、線、面）。WMTS 是切成圖磚的版本。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "M 是 Map，F 是 Feature。",
+     "H2": "Map 是畫面，Feature 是物件。",
+     "H3": "教材：GISDataModel.pdf 第 46 頁。",
+     "H4": "WMS 給圖片；WFS 給要素。",
+     "H5": "答案：WMS 回傳地圖影像；WFS 回傳點線面等向量要素"
+    }
+   },
+   {
+    "id": "w09-p17",
+    "title": "XYZ 與 TMS",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "XYZ 圖磚與 TMS 圖磚唯一的差別是？",
+    "options": [
+     "y 軸方向相反",
+     "x 軸方向相反",
+     "zoom 層級不同",
+     "圖磚大小不同"
+    ],
+    "answer": 0,
+    "explain": "講義：XYZ 與 TMS 唯一差別是 y 軸被翻轉。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "只差一個軸。",
+     "H2": "不是 x，也不是 z。",
+     "H3": "教材：GISDataModel.pdf 第 49 頁。",
+     "H4": "y 軸。",
+     "H5": "答案：y 軸方向相反"
+    }
+   },
+   {
+    "id": "w09-p18",
+    "title": "圖磚的大小",
+    "type": "quiz",
+    "qtype": "execution_tracing",
+    "format": "short",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "一張網路地圖的圖磚，邊長是幾個像素？（只填數字）",
+    "answer": "256",
+    "verify": "auto",
+    "explain": "每張圖磚是 256×256 像素。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "講義：Each tile is ...",
+     "H2": "正方形，邊長是 2 的 8 次方。",
+     "H3": "教材：GISDataModel.pdf 第 50 頁。",
+     "H4": "256。",
+     "H5": "答案：256"
+    }
+   },
+   {
+    "id": "w09-p19",
+    "title": "zoom 1 有幾張",
+    "type": "quiz",
+    "qtype": "execution_tracing",
+    "format": "short",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "zoom = 0 只有一張圖磚。zoom = 1 時整個世界一共有幾張圖磚？（只填數字）",
+    "answer": "4",
+    "verify": "auto",
+    "explain": "zoom 每加 1，寬高各變 2 倍，所以圖磚數變 4 倍：zoom 1 有 2×2 = 4 張。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "看講義圖，zoom 1 是 512 像素寬。",
+     "H2": "寬 2 張、高 2 張。",
+     "H3": "教材：GISDataModel.pdf 第 51 頁。",
+     "H4": "2 × 2。",
+     "H5": "答案：4"
+    }
+   },
+   {
+    "id": "w09-p20",
+    "title": "Overpass turbo",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "Overpass turbo 是什麼？",
+    "options": [
+     "一種座標系統",
+     "一種向量資料格式",
+     "一種圖磚格式",
+     "用來查詢 OSM 資料的網頁資料探勘工具"
+    ],
+    "answer": 3,
+    "explain": "講義：Overpass turbo 是 OSM 的網頁資料探勘工具，可以下查詢取得符合條件的 OSM 資料。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "名字裡有 turbo，但它是工具。",
+     "H2": "它的對象是 OSM 資料。",
+     "H3": "教材：GISDataModel.pdf 第 35 頁。",
+     "H4": "資料探勘（查詢）工具。",
+     "H5": "答案：用來查詢 OSM 資料的網頁資料探勘工具"
+    }
+   },
+   {
+    "id": "w09-p21",
+    "title": "向量圖磚",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "向量圖磚（Vector Tile）提供的資料可以是下列哪些格式？",
+    "options": [
+     "GeoJSON、TopoJSON、MapBox Vector Tile（MVT）",
+     "只有 JPEG",
+     "只有 PNG",
+     "只有 Shapefile"
+    ],
+    "answer": 0,
+    "explain": "向量圖磚把向量資料切塊傳輸，格式如 GeoJSON、TopoJSON、MVT，樣式還可以自己調整。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "它是向量，不是影像。",
+     "H2": "想想前面學過的向量格式。",
+     "H3": "教材：GISDataModel.pdf 第 53 頁。",
+     "H4": "GeoJSON、TopoJSON、MVT。",
+     "H5": "答案：GeoJSON、TopoJSON、MapBox Vector Tile（MVT）"
+    }
+   },
+   {
+    "id": "w09-c01",
+    "title": "寫函式 tileUrl",
+    "type": "code",
+    "qtype": "coding_scratch",
+    "format": "code",
+    "lang": "js",
+    "difficulty": 2,
+    "tags": [
+     "gis",
+     "tiles"
+    ],
+    "skills": [
+     "GIS.TILES"
+    ],
+    "prompt": "寫函式 tileUrl(z, x, y)，回傳 OSM 圖磚網址：http://tile.openstreetmap.org/{z}/{x}/{y}.png，把 z、x、y 換成傳入的數字。",
+    "starter": "function tileUrl(z, x, y){\n  \n}",
+    "tests": [
+     {
+      "kind": "fn",
+      "call": "tileUrl(3, 6, 3)",
+      "expect": "http://tile.openstreetmap.org/3/6/3.png"
+     },
+     {
+      "kind": "fn",
+      "call": "tileUrl(0, 0, 0)",
+      "expect": "http://tile.openstreetmap.org/0/0/0.png"
+     },
+     {
+      "kind": "fn",
+      "call": "tileUrl(10, 853, 441)",
+      "expect": "http://tile.openstreetmap.org/10/853/441.png"
+     }
+    ],
+    "explain": "字串加上變數。XYZ 的網址順序是 z、x、y。",
+    "hints": {
+     "H1": "字串可以用 + 或樣板字串（反引號）組起來。",
+     "H2": "順序要照網址：z/x/y。",
+     "H3": "教材：GISDataModel.pdf 第 49 頁。",
+     "H4": "用 + 把網址分段接起來，最後要有 \".png\"。",
+     "H5": "完整答案：\nfunction tileUrl(z, x, y){ return \"http://tile.openstreetmap.org/\" + z + \"/\" + x + \"/\" + y + \".png\"; }"
+    },
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides"
+   },
+   {
+    "id": "w09-c02",
+    "title": "寫函式 tileCount",
+    "type": "code",
+    "qtype": "coding_scratch",
+    "format": "code",
+    "lang": "js",
+    "difficulty": 2,
+    "tags": [
+     "gis",
+     "tiles"
+    ],
+    "skills": [
+     "GIS.TILES"
+    ],
+    "prompt": "寫函式 tileCount(z)，回傳 zoom = z 時整個世界的圖磚總數。（zoom 0 是 1 張，zoom 1 是 4 張）",
+    "starter": "function tileCount(z){\n  \n}",
+    "tests": [
+     {
+      "kind": "fn",
+      "call": "tileCount(0)",
+      "expect": 1
+     },
+     {
+      "kind": "fn",
+      "call": "tileCount(1)",
+      "expect": 4
+     },
+     {
+      "kind": "fn",
+      "call": "tileCount(3)",
+      "expect": 64
+     }
+    ],
+    "explain": "zoom 加 1，圖磚總數變 4 倍。",
+    "hints": {
+     "H1": "4 的 z 次方，或 2 的 z 次方再平方。",
+     "H2": "Math.pow(4, z) 或 4 ** z。",
+     "H3": "教材：GISDataModel.pdf 第 51 頁。",
+     "H4": "一行 return 就夠了。",
+     "H5": "完整答案：\nfunction tileCount(z){ return Math.pow(4, z); }"
+    },
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides"
+   },
+   {
+    "id": "w09-c03",
+    "title": "寫函式 flipY",
+    "type": "code",
+    "qtype": "coding_scratch",
+    "format": "code",
+    "lang": "js",
+    "difficulty": 2,
+    "tags": [
+     "gis",
+     "tiles"
+    ],
+    "skills": [
+     "GIS.TILES"
+    ],
+    "prompt": "寫函式 flipY(y, z)：把 XYZ 的 y 換成 TMS 的 y（只有 y 軸方向相反）。zoom = z 時 y 的範圍是 0 到 2^z − 1。",
+    "starter": "function flipY(y, z){\n  \n}",
+    "tests": [
+     {
+      "kind": "fn",
+      "call": "flipY(0, 1)",
+      "expect": 1
+     },
+     {
+      "kind": "fn",
+      "call": "flipY(2, 3)",
+      "expect": 5
+     },
+     {
+      "kind": "fn",
+      "call": "flipY(0, 0)",
+      "expect": 0
+     }
+    ],
+    "explain": "翻轉：最上面變最下面。",
+    "hints": {
+     "H1": "最大的 y 是 2^z − 1。",
+     "H2": "2^z − 1 − y。",
+     "H3": "教材：GISDataModel.pdf 第 49 頁。",
+     "H4": 3,
+     "H5": "完整答案：\nfunction flipY(y, z){ return Math.pow(2, z) - 1 - y; }"
+    },
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides"
+   }
+  ]
+ },
+ "quiz": {
+  "id": "wk09-quiz",
+  "title": "第 9 週 小考",
+  "questions": [
+   {
+    "id": "w09-q01",
+    "title": "分辨柵格與向量",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "「一張衛星影像，每個像素有一個亮度值」最接近哪種資料？",
+    "options": [
+     "座標系統",
+     "向量（vector）",
+     "屬性表",
+     "柵格（raster）"
+    ],
+    "answer": 3,
+    "explain": "像素陣列就是柵格。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想它的名稱代表什麼。",
+     "H2": "回到講義那一頁。",
+     "H3": "教材：GISDataModel.pdf 第 5 頁。",
+     "H4": "選項裡只有一個最完整。",
+     "H5": "答案：柵格（raster）"
+    }
+   },
+   {
+    "id": "w09-q02",
+    "title": "分辨柵格與向量",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "「一條道路用一串座標連成的線段表示」最接近哪種資料？",
+    "options": [
+     "柵格（raster）",
+     "DEM",
+     "向量（vector）",
+     "圖磚金字塔"
+    ],
+    "answer": 2,
+    "explain": "一串座標連成線段是向量。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想它的名稱代表什麼。",
+     "H2": "回到講義那一頁。",
+     "H3": "教材：GISDataModel.pdf 第 7 頁。",
+     "H4": "選項裡只有一個最完整。",
+     "H5": "答案：向量（vector）"
+    }
+   },
+   {
+    "id": "w09-q03",
+    "title": "座標單位",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "在 TWD97TM2（EPSG:3826）裡，座標 X 是 250000，單位是？",
+    "options": [
+     "英里",
+     "度",
+     "公尺",
+     "像素"
+    ],
+    "answer": 2,
+    "explain": "TWD97TM2 是平面座標，單位為公尺。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想它的名稱代表什麼。",
+     "H2": "回到講義那一頁。",
+     "H3": "教材：GISDataModel.pdf 第 10 頁。",
+     "H4": "選項裡只有一個最完整。",
+     "H5": "答案：公尺"
+    }
+   },
+   {
+    "id": "w09-q04",
+    "title": "要哪個服務",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "你想取得某縣市「道路」的屬性資料（名稱、路寬），應該用哪個 OGC 服務？",
+    "options": [
+     "WFS（Web Feature Service）",
+     "WMS（Web Map Service）",
+     "直接截圖",
+     "WMTS 的圖磚"
+    ],
+    "answer": 0,
+    "explain": "要向量要素和屬性資料就用 WFS；WMS 只給影像。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想它的名稱代表什麼。",
+     "H2": "回到講義那一頁。",
+     "H3": "教材：GISDataModel.pdf 第 46 頁。",
+     "H4": "選項裡只有一個最完整。",
+     "H5": "答案：WFS（Web Feature Service）"
+    }
+   },
+   {
+    "id": "w09-q05",
+    "title": "zoom 2 有幾張",
+    "type": "quiz",
+    "qtype": "execution_tracing",
+    "format": "short",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "zoom = 2 時，整個世界一共有幾張圖磚？（只填數字）",
+    "answer": "16",
+    "verify": "auto",
+    "explain": "zoom 2 是 4×4 = 16 張。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想它的名稱代表什麼。",
+     "H2": "回到講義那一頁。",
+     "H3": "教材：GISDataModel.pdf 第 51 頁。",
+     "H4": "選項裡只有一個最完整。",
+     "H5": "答案：16"
+    }
+   },
+   {
+    "id": "w09-q06",
+    "title": "分辨 shp 的檔案",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 1,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "Shapefile 的 .shp 與 .dbf，各存什麼？",
+    "options": [
+     "兩個都存屬性",
+     ".shp 存屬性，.dbf 存幾何",
+     ".shp 存幾何，.dbf 存屬性",
+     "兩個都存幾何"
+    ],
+    "answer": 2,
+    "explain": ".shp 幾何；.dbf 屬性；.shx 索引。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想它的名稱代表什麼。",
+     "H2": "回到講義那一頁。",
+     "H3": "教材：GISDataModel.pdf 第 23 頁。",
+     "H4": "選項裡只有一個最完整。",
+     "H5": "答案：.shp 存幾何，.dbf 存屬性"
+    }
+   },
+   {
+    "id": "w09-q07",
+    "title": "OSM 的道路",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "在 OpenStreetMap，一條道路最常是用哪種元素描述？",
+    "options": [
+     "node（單一點）",
+     "raster",
+     "way（由多個 node 連成）",
+     "tile"
+    ],
+    "answer": 2,
+    "explain": "道路是 way，由一連串 node 組成。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想它的名稱代表什麼。",
+     "H2": "回到講義那一頁。",
+     "H3": "教材：GISDataModel.pdf 第 33 頁。",
+     "H4": "選項裡只有一個最完整。",
+     "H5": "答案：way（由多個 node 連成）"
+    }
+   },
+   {
+    "id": "w09-q08",
+    "title": "地表含不含地物",
+    "type": "quiz",
+    "qtype": "definition",
+    "format": "choice",
+    "difficulty": 2,
+    "tags": [
+     "gis"
+    ],
+    "skills": [
+     "GIS.MODEL"
+    ],
+    "prompt": "要分析建築物對視線的遮擋，比較適合用哪種模型？",
+    "options": [
+     "DSM（含建築物與植被）",
+     "Shapefile 的 .dbf",
+     "DEM（不含地物）",
+     "土地利用分類"
+    ],
+    "answer": 0,
+    "explain": "遮擋與地物有關，要用包含建築物的 DSM。",
+    "tests": [],
+    "version": 1,
+    "review": "draft-ai",
+    "origin": "slides",
+    "hints": {
+     "H1": "想想它的名稱代表什麼。",
+     "H2": "回到講義那一頁。",
+     "H3": "教材：GISDataModel.pdf 第 11 頁。",
+     "H4": "選項裡只有一個最完整。",
+     "H5": "答案：DSM（含建築物與植被）"
+    }
+   }
+  ]
+ },
+ "homework": null,
+ "board": {
+  "headline": "本週重點：GIS 資料模型、OpenGIS 與圖磚服務",
+  "needs": [
+   "分清楚柵格與向量，以及各自的檔案格式",
+   "認得台灣常用座標系統與 EPSG（4326、3826、3857）",
+   "了解 WMS、WFS、WMTS 與 XYZ 圖磚",
+   "QGIS 課堂練習：加入向量圖層、CSV、WMTS 圖磚（網址在 url.txt）"
+  ],
+  "deliver": [
+   "這週講義沒有列出新的作業；有作業說明請交給 Claude，會拆成步驟貼在這裡"
+  ],
+  "order": [
+   "先做本週練習（24 題內建，含 3 題寫程式）",
+   "再看課堂書櫃的「GIS 資料模型與 OpenGIS」",
+   "最後用課堂小考檢查自己"
+  ]
+ }
+}

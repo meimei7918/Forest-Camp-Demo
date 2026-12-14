@@ -1,0 +1,47 @@
+{
+  "A1": {
+    "id": "boss-a1v", "family": "A1", "variant": "cave", "title": "迷你名片頁", "source": "洞穴迷你版（遊戲自編，不是老師作業）", "status": "variant",
+    "summary": "把正式作業縮成一頁名片：只練 HTML 結構、圖片、清單、連結和一點 RWD。做完再回去寫完整的個人首頁會順很多。",
+    "requirements": [
+      { "id": "r1", "text": "一個 h1 標題和一段 p 自我介紹", "dom": "h1" },
+      { "id": "r2", "text": "一張有 alt 的圖片", "dom": "img[alt]:not([alt=''])" },
+      { "id": "r3", "text": "一個清單（興趣）", "dom": "ul li, ol li" },
+      { "id": "r4", "text": "一個超連結", "dom": "a[href]" },
+      { "id": "r5", "text": "用 link 引入外部 CSS", "dom": "link[rel~=stylesheet]" },
+      { "id": "r6", "text": "一段 @media 讓手機版面不同", "re": "@media" }
+    ]
+  },
+  "A2": {
+    "id": "boss-a2v", "family": "A2", "variant": "cave", "title": "三題小測驗", "source": "洞穴迷你版（遊戲自編，不是老師作業）", "status": "variant",
+    "summary": "只做三題的問答：資料放陣列、一個函式判分、按鈕事件更新畫面與分數。是正式問答遊戲的骨架。",
+    "requirements": [
+      { "id": "r1", "text": "用陣列裝三個題目物件", "re": "\\[\\s*\\{" },
+      { "id": "r2", "text": "至少一個函式（判斷答對）", "re": "function\\s+\\w+|=>" },
+      { "id": "r3", "text": "按鈕事件（click）", "re": "addEventListener|onclick|\\.on\\(" },
+      { "id": "r4", "text": "用 JS 改畫面文字或樣式", "re": "textContent|innerHTML|classList|\\.text\\(" },
+      { "id": "r5", "text": "答對才加分（score++ 或 +=）", "re": "score\\w*\\s*(\\+\\+|\\+=)" }
+    ]
+  },
+  "A3": {
+    "id": "boss-a3v", "family": "A3", "variant": "cave", "title": "螢光留言板", "source": "洞穴迷你版（遊戲自編，不是老師作業）", "status": "variant",
+    "summary": "用 jQuery 做一塊會發光的留言板：選取、點擊、新增與淡出刪除。",
+    "requirements": [
+      { "id": "r1", "text": "用 $() 選到一個元素", "re": "\\$\\(|jQuery\\(" },
+      { "id": "r2", "text": "點擊事件 .on('click') 或 .click()", "re": "\\.(on|click)\\(" },
+      { "id": "r3", "text": "用 .append() 或 .prepend() 新增留言", "re": "\\.(append|prepend|after|before)\\(" },
+      { "id": "r4", "text": "用 .fadeOut() 之後 .remove()", "re": "\\.(fadeOut|slideUp|remove)\\(" },
+      { "id": "r5", "text": "用 .addClass() 或 .toggleClass() 改樣式", "re": "\\.(addClass|toggleClass|css)\\(" }
+    ]
+  },
+  "A4": {
+    "id": "boss-a4v", "family": "A4", "variant": "cave", "title": "三個地標", "source": "洞穴迷你版（候選草案，之後依老師的作業調整）", "status": "variant",
+    "summary": "替營地做一份很小的 GeoJSON：一個點、一條線、一個面，並確認座標順序。",
+    "requirements": [
+      { "id": "r1", "text": "一個 Point（營火的位置）", "re": "\"Point\"" },
+      { "id": "r2", "text": "一個 LineString（河或小路）", "re": "\"LineString\"" },
+      { "id": "r3", "text": "一個 Polygon（湖或營地範圍），頭尾座標相同", "re": "\"Polygon\"" },
+      { "id": "r4", "text": "座標是 [經度, 緯度]，我自己確認過順序" },
+      { "id": "r5", "text": "用 geojson.io 或程式載入後看得到" }
+    ]
+  }
+}

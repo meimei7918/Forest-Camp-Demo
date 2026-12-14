@@ -1,0 +1,320 @@
+{
+ "id": "intro",
+ "title": "課程簡介：Web GIS Introduction",
+ "date": "2026-10-08",
+ "pdf": null,
+ "pages": 30,
+ "packs": [],
+ "cards": [
+  {
+   "page": 1,
+   "title": "Web Geographic Information Syste",
+   "points": [
+    "Introduction Dr. Chiao-Ling Kuo, Associate Professor",
+    "Dept. of Geography, National Taiwan University",
+    "Oct. 8, 2026"
+   ],
+   "qs": []
+  },
+  {
+   "page": 2,
+   "title": "About me",
+   "points": [
+    " Office Phone:",
+    "(02) 27898161",
+    " Office Location: Room 304 (3F, Dept. of Geography)",
+    " Email: kuo@chiaoling.co"
+   ],
+   "qs": []
+  },
+  {
+   "page": 3,
+   "title": "Teaching assistant",
+   "points": [
+    "Name: 張佑瑜",
+    " Email: alvinttel@gmail.co"
+   ],
+   "qs": []
+  },
+  {
+   "page": 4,
+   "title": "Course information on NTU COOL",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 5,
+   "title": "What you will know and learn in this class",
+   "points": [
+    "Theory",
+    "WebGIS framework, GIS components, GIS data model, GIS",
+    "algorithms, OpenGIS technologies, etc.",
+    "Skill",
+    "Web design language: HTML, CSS",
+    "Web programming languages: JavaScript, jQuery, PHP"
+   ],
+   "qs": []
+  },
+  {
+   "page": 6,
+   "title": "Textbooks",
+   "points": [
+    "Textbooks",
+    "Matt Duckham, Qian (Chayn) Sun, Michael F. Worboys,",
+    "GIS: A Computing Perspective, Third Edition,",
+    "Publisher: CRC Press, 2023. ISBN-13: 9780429168093",
+    "Robin Nixon, Learning PHP, MySQL & JavaScript: With",
+    "jQuery, CSS & HTML5, fifth Edition, Publisher: O'Reilly"
+   ],
+   "qs": []
+  },
+  {
+   "page": 7,
+   "title": "Syllabus",
+   "points": [
+    "Week",
+    "No.",
+    "Date",
+    "10/8",
+    "development language－CSS (part II), Web Assignment 2",
+    "10/15 Web"
+   ],
+   "qs": []
+  },
+  {
+   "page": 8,
+   "title": "Syllabus",
+   "points": [
+    "Week",
+    "No.",
+    "Date",
+    "Subject",
+    "Note",
+    "11/19 Web programming language (backend)－PHP"
+   ],
+   "qs": []
+  },
+  {
+   "page": 9,
+   "title": "Course Grading",
+   "points": [
+    "Categories",
+    "Weight",
+    "Attendance & Participation",
+    "Assignments* (ten)",
+    "40%",
+    "Final examination"
+   ],
+   "qs": []
+  },
+  {
+   "page": 10,
+   "title": "Introduction- GIS",
+   "points": [
+    "The definition of GIS",
+    "A Geographic information",
+    "system (GIS) is a",
+    "computer-based",
+    "information system that",
+    "enables capture, modeling,"
+   ],
+   "qs": []
+  },
+  {
+   "page": 11,
+   "title": "Introduction- Five components of GIS",
+   "points": [
+    "hardware",
+    "people",
+    "GIS",
+    "ethod",
+    "software",
+    "data"
+   ],
+   "qs": []
+  },
+  {
+   "page": 12,
+   "title": "Introduction- Web GIS",
+   "points": [
+    "Raw data",
+    "Existing",
+    "resources/APIs",
+    "request",
+    "Server",
+    "Client"
+   ],
+   "qs": []
+  },
+  {
+   "page": 13,
+   "title": "Examples of WebGIS",
+   "points": [
+    "Google maps (https://www.google.com.tw/maps)",
+    "空氣品質(https://aqicn.org/map/taiwan/hk/)",
+    "氣候地圖(https://www.windy.com/)",
+    "NTPC iMAP (https://map.ntpc.gov.tw/, https://map2.ntpc.gov.tw/Map)",
+    "臺北市歷史圖資展示系統(https://www.historygis.udd.gov.taipei/urban/)",
+    "內政部不動產交易實價查詢服務網 (http://lvr.land.moi.gov.tw/)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 14,
+   "title": "Examples of WebGIS",
+   "points": [
+    "(Google Maps, https://www.google.com.tw/maps/)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 15,
+   "title": "Examples of WebGIS",
+   "points": [
+    "(北市好停車, https://itaipeiparking.pma.gov.taipei/)",
+    "(Ubike, https://www.youbike.com.tw/region/main/stations/)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 16,
+   "title": "Examples of WebGIS",
+   "points": [
+    "不動產交易實價查詢服務網, https://lvr.land.moi.gov.tw/"
+   ],
+   "qs": []
+  },
+  {
+   "page": 17,
+   "title": "Radio Garden (https://radio.garden/)",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 18,
+   "title": "Examples of WebGIS and Services",
+   "points": [
+    "Taiwan Mortality Rate Map (http://me.geohealth.tw/,",
+    "全面攻蚊 (https://am.geohealth.tw/)",
+    " Intuitive Navigation Syste",
+    " POI/ROI information",
+    "Discover Point of Interest (POI) and Region of Interest (ROI)",
+    "by using Flickr geotagged data"
+   ],
+   "qs": []
+  },
+  {
+   "page": 19,
+   "title": "Examples of WebGISMortality Rate Map",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 20,
+   "title": "Examples of WebGISintuitive navigation syste",
+   "points": [
+    "(周涵娟、郭巧玲, 2018)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 21,
+   "title": "Examples of WebGIS- POI/ROI discovery",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 22,
+   "title": "Examples of WebGIS- Linked address",
+   "points": [],
+   "qs": []
+  },
+  {
+   "page": 23,
+   "title": "Examples of WebGIS",
+   "points": [
+    "SiniGIS",
+    "時空資訊整合研究平台",
+    "時空圖資檢索",
+    "語意檢索",
+    "線上對位、數化",
+    "地圖協作"
+   ],
+   "qs": []
+  },
+  {
+   "page": 24,
+   "title": "Products of WebGIS course",
+   "points": [
+    "空拍機分享地圖 (劉品吟 ,饒孝天,林靜儀, 2019)",
+    "阿伯拖起來 (李季陽, 蔡士寬, 李杰臨, 2019 )",
+    "(杜承軒, 吳杰恩, 2019)",
+    "河濱自行車道交通節點",
+    "與服務設施查詢系統"
+   ],
+   "qs": []
+  },
+  {
+   "page": 25,
+   "title": "Products of WebGIS course",
+   "points": [
+    "台灣高速公路路殺地圖 (呂明陽, 田梓伶, 2019)",
+    "中華民國107年",
+    "全國性公民投票概況地圖 (游博翔, 何承諭, 2019 )"
+   ],
+   "qs": []
+  },
+  {
+   "page": 26,
+   "title": "Products of WebGIS course",
+   "points": [
+    "美術館展覽資訊室內地圖",
+    " 環境友善店家地圖",
+    " 戲水地圖",
+    " 國道車流量地圖",
+    " 社區長照服務平台",
+    " 台大校園登革熱孳生源紀錄即時呈現平台"
+   ],
+   "qs": []
+  },
+  {
+   "page": 27,
+   "title": "雲林旅遊網",
+   "points": [
+    "(顏廷龍, 李睿莆, 游育瑞, 黎穎禎, 2022)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 28,
+   "title": "Topics of WebGIS/Geospatial Information",
+   "points": [
+    "Spatiotemporal Data Acquisition,",
+    "Modelling, and Analysis",
+    "Location Based Services and Mobile",
+    "GI Applications",
+    "Way Finding, Routing and Indoor",
+    "Navigation"
+   ],
+   "qs": []
+  },
+  {
+   "page": 29,
+   "title": "You can develop and create what you want !",
+   "points": [
+    "Term project",
+    "政府資料開放平台(https://data.gov.tw/)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 30,
+   "title": "Important!",
+   "points": [
+    "Reference!",
+    "Understand!"
+   ],
+   "qs": []
+  }
+ ]
+}

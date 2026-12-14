@@ -1,0 +1,241 @@
+{
+ "note": "教學用資料集：位置與規模取自 FC-016 礦物圖層（15 個礦脈），屬性名稱刻意做成兩種寫法。",
+ "coordinateConvention": "local game coordinates: x = pixel x / 100 (east), y = (map height - pixel y) / 100 (north); not WGS84 / RFC 7946",
+ "noraSurvey": {
+  "type": "FeatureCollection",
+  "name": "nora_survey",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "西坡礦脈 01",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.33,
+      20.33
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "西坡礦脈 02",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      10.87,
+      19.9
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "西坡礦脈 03",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      12.8,
+      20.16
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "西坡礦脈 04",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      13.64,
+      19.95
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "西坡礦脈 05",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      14.12,
+      19.96
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "中谷礦脈 06",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      15.3,
+      18.71
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "中谷礦脈 07",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      15.4,
+      18.97
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "中谷礦脈 08",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      18.93,
+      19.68
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "中谷礦脈 09",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      19.62,
+      20.74
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "東坡礦脈 10",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      20.35,
+      21.34
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "東坡礦脈 11",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      21.36,
+      18.79
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "name": "東坡礦脈 12",
+     "size": "中",
+     "source": "諾拉 FC-016 測量"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      22.3,
+      19.99
+     ]
+    }
+   }
+  ]
+ },
+ "oldMiner": {
+  "type": "FeatureCollection",
+  "name": "old_miner",
+  "features": [
+   {
+    "type": "Feature",
+    "properties": {
+     "礦點名稱": "老礦坑口",
+     "規模": "大",
+     "source": "老礦工手記"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      11.77,
+      19.96
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "礦點名稱": "斷崖下礦堆",
+     "規模": "大",
+     "source": "老礦工手記"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      14.6,
+      17.29
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "礦點名稱": "東坡大礦脈",
+     "規模": "大",
+     "source": "老礦工手記"
+    },
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      16.4,
+      17.47
+     ]
+    }
+   }
+  ]
+ }
+}

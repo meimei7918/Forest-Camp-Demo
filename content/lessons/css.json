@@ -1,0 +1,384 @@
+{
+ "id": "css",
+ "title": "CSS",
+ "date": "2026-10-15",
+ "pdf": "CSS",
+ "pages": 32,
+ "packs": [
+  "css-1"
+ ],
+ "cards": [
+  {
+   "page": 1,
+   "title": "Web Geographic Information Syste",
+   "points": [
+    "CSS Dr. Chiao-Ling Kuo, Associate Professor",
+    "Dept. of Geography, National Taiwan University",
+    "Oct. 8,15, 2026"
+   ],
+   "qs": []
+  },
+  {
+   "page": 2,
+   "title": "Introduction to CSS",
+   "points": [
+    "Ch18-Ch19",
+    "Cascading Style Sheets (CSS) is a style sheet language that",
+    "describes the style of an HTML document and is used to",
+    "format the layout of web pages."
+   ],
+   "qs": [
+    "bk-C001"
+   ]
+  },
+  {
+   "page": 3,
+   "title": "Introduction to CSS",
+   "points": [
+    "Cascading Style Sheets (CSS) is a style sheet language that",
+    "describes the style of an HTML document and is used to",
+    "format the layout of web pages.",
+    "How to apply CSS",
+    "Inline style: style",
+    "<img style=\"width:600px;height:450px;\" />"
+   ],
+   "qs": [
+    "bk-C002",
+    "bk-C003",
+    "bk-C004",
+    "bk-C005"
+   ]
+  },
+  {
+   "page": 4,
+   "title": "HTML Style- examples to inline style",
+   "points": [
+    "Syntax of the HTML style attribute",
+    "<tagname style=\"property:value;\">",
+    "e.g.,",
+    "<img src=\"DeptGeography.jpg\"",
+    "alt=\"Dept. of Geography, NTU\"",
+    "style=\"width:600px;height:450px;\" />"
+   ],
+   "qs": []
+  },
+  {
+   "page": 5,
+   "title": "HTML Style- examples to inline style",
+   "points": [
+    "Syntax of the HTML style attribute",
+    "<tagname style=\"property:value;\">",
+    "The background-color property",
+    "The color property",
+    "The font-family property",
+    "The font-size property"
+   ],
+   "qs": [
+    "bk-C011",
+    "bk-C012",
+    "bk-C020",
+    "bk-C021"
+   ]
+  },
+  {
+   "page": 6,
+   "title": "HTML Style- examples to font-size",
+   "points": [
+    "value",
+    "syntax",
+    "result"
+   ],
+   "qs": []
+  },
+  {
+   "page": 7,
+   "title": "HTML Style- examples to colors",
+   "points": [
+    "Syntax of the HTML style attribute",
+    "<tagname style=\"property:value;\">",
+    "The background-color property",
+    "The color property"
+   ],
+   "qs": []
+  },
+  {
+   "page": 8,
+   "title": "HTML Style- examples to colors",
+   "points": [
+    "Syntax of the HTML style attribute",
+    "<tagname style=\"property:value;\">",
+    "colors can also be specified using RGB values, RGBA values, HEX",
+    "values, HSL values, and HSLA values"
+   ],
+   "qs": [
+    "bk-C022",
+    "bk-C023"
+   ]
+  },
+  {
+   "page": 9,
+   "title": "HTML Style- examples to colors",
+   "points": [
+    "Syntax of the HTML style attribute",
+    "<tagname style=\"property:value;\">",
+    "colors can also be specified using RGB values, RGBA values, HEX",
+    "values, HSL values, and HSLA values",
+    "(fro",
+    "e=trycss_color_values)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 11,
+   "title": "CSS Syntax",
+   "points": [
+    "A CSS rule-set consists of a selector and a declaration block",
+    "Internal style sheet: <style>",
+    "External style sheet: link",
+    "property: value",
+    "selector",
+    "declaration"
+   ],
+   "qs": [
+    "bk-C008",
+    "bk-C009",
+    "bk-C010"
+   ]
+  },
+  {
+   "page": 12,
+   "title": "CSS to HTML id, class attributes",
+   "points": [
+    "The id attribute specifies a unique id for an HTML element",
+    "The class attribute specifies one or more class names for an",
+    "HTML element.",
+    "idclassStyle.html"
+   ],
+   "qs": [
+    "bk-C013",
+    "bk-C014",
+    "bk-C018",
+    "bk-C019"
+   ]
+  },
+  {
+   "page": 13,
+   "title": "CSS Selector",
+   "points": [
+    "※practice",
+    "a#btn1 is different from a #btn1."
+   ],
+   "qs": [
+    "bk-C015",
+    "bk-C016",
+    "bk-C017"
+   ]
+  },
+  {
+   "page": 14,
+   "title": "CSS Margin and Padding",
+   "points": [
+    "The CSS margin properties are used to create space around",
+    "elements, outside of any defined borders.",
+    "p.html",
+    "argin: 20px 150px 100px 80px;"
+   ],
+   "qs": [
+    "bk-C025",
+    "bk-C027"
+   ]
+  },
+  {
+   "page": 15,
+   "title": "CSS Margin and Padding",
+   "points": [
+    "The CSS padding properties are used to generate space",
+    "around an element's content, inside of any defined borders.",
+    "p.html",
+    "padding: 20px 150px 100px 80px;"
+   ],
+   "qs": [
+    "bk-C026",
+    "bk-C028",
+    "bk-C029"
+   ]
+  },
+  {
+   "page": 16,
+   "title": "CSS Position Property",
+   "points": [
+    "The position property specifies the type of positioning method",
+    "used for an element. Elements are positioned using the top,",
+    "bottom, left, and right properties.",
+    "Static (default): is not positioned in any special way.",
+    "relative: is positioned relative to its normal (static) position.",
+    "fixed: is positioned relative to the viewport, which means it always"
+   ],
+   "qs": [
+    "bk-C030",
+    "bk-C031",
+    "bk-C032",
+    "bk-C034"
+   ]
+  },
+  {
+   "page": 17,
+   "title": "CSS Position Property",
+   "points": [
+    "position.html",
+    "sticky",
+    "static",
+    "(default)",
+    "fixed",
+    "relative"
+   ],
+   "qs": []
+  },
+  {
+   "page": 18,
+   "title": "CSS Position Property",
+   "points": [
+    "Overlapping Elements",
+    "When elements are positioned, they can overlap other elements. The",
+    "z-index property specifies the stack order of an element. An element",
+    "can have a positive or negative stack order."
+   ],
+   "qs": [
+    "bk-C033"
+   ]
+  },
+  {
+   "page": 19,
+   "title": "CSS file",
+   "points": [
+    "Example",
+    "style.css"
+   ],
+   "qs": []
+  },
+  {
+   "page": 20,
+   "title": "CSS Specificity",
+   "points": [
+    "Inline stylesheet >",
+    "Embedded stylesheet >",
+    "Imported stylesheet >",
+    "Linked stylesheet >",
+    "Browser's own stylesheet",
+    "The latter rule is always applied."
+   ],
+   "qs": [
+    "bk-C036",
+    "bk-C037"
+   ]
+  },
+  {
+   "page": 21,
+   "title": "Responsive web design (RWD)",
+   "points": [
+    "Responsive web design (RWD) makes your web page look",
+    "good on all devices."
+   ],
+   "qs": [
+    "bk-C038"
+   ]
+  },
+  {
+   "page": 22,
+   "title": "Bootstrap",
+   "points": [
+    "Get started with Bootstrap, the world’s most popular",
+    "framework for building responsive, mobile-first sites, with",
+    "jsDelivr and a template starter page.",
+    "jsDelivr - A free, fast, and reliable CDN for open source",
+    "Bootstrap version: 5.3.8"
+   ],
+   "qs": []
+  },
+  {
+   "page": 23,
+   "title": "RWD- Bootstrap",
+   "points": [
+    "How to use",
+    "<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css\"",
+    "rel=\"stylesheet\" integrity=\"sha384sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB\"",
+    "crossorigin=\"anonymous\">",
+    "<script src=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js\"",
+    "integrity=\"sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI\""
+   ],
+   "qs": []
+  },
+  {
+   "page": 24,
+   "title": "RWD- Bootstrap",
+   "points": [
+    "Grid syste",
+    "Bootstrap's grid system allows up to 12 columns across the page.",
+    ".container",
+    ".row",
+    ".col",
+    "div"
+   ],
+   "qs": [
+    "bk-C039",
+    "bk-C040",
+    "bk-C041"
+   ]
+  },
+  {
+   "page": 25,
+   "title": "RWD- Bootstrap",
+   "points": [
+    "Grid syste",
+    "rwd.html"
+   ],
+   "qs": []
+  },
+  {
+   "page": 26,
+   "title": "RWD- Bootstrap",
+   "points": [
+    "The Bootstrap grid system has four classes:",
+    "xs (for phones - screens less than 768px wide)",
+    "sm (for tablets - screens equal to or greater than 768px wide)",
+    "d (for small laptops - screens equal to or greater than 992px wide)",
+    "lg (for laptops and desktops - screens equal to or greater than 1200px",
+    "wide)"
+   ],
+   "qs": []
+  },
+  {
+   "page": 30,
+   "title": "Tips for fast editing styles",
+   "points": [
+    "Chrome- Tools for web developer-> inspector",
+    "odify here!!!"
+   ],
+   "qs": [
+    "bk-C042"
+   ]
+  },
+  {
+   "page": 31,
+   "title": "References",
+   "points": [
+    "W3Schools: https://www.w3schools.com/",
+    "TechTerms: https://techterms.com/",
+    "Bootstrap: http://getbootstrap.com/"
+   ],
+   "qs": []
+  },
+  {
+   "page": 32,
+   "title": "Practice",
+   "points": [
+    "Please change the approach of applying CSS from inline styles",
+    "to external styles.",
+    "practice.html"
+   ],
+   "qs": [
+    "bk-C043"
+   ]
+  }
+ ]
+}
