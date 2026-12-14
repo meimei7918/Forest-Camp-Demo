@@ -9,3 +9,4 @@ Nora 在此版本使用離線知識庫與規則式提示，不呼叫 Gemini；�
 
 ## 素材
 美術素材屬各原作者，僅作為本遊戲的一部分使用，**不授權另行擷取、再利用或以素材包形式散布**。詳見 ATTRIBUTION.md。fish.png 來自 Cozy Fishing 免費版，僅用於本次非商業教育展示。
+GitHub Pages Demo
